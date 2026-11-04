@@ -2,8 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ACADEX | GK Weapon</title><meta name="description" content="ACADEX GK Weapon free study resources for medical admission.">
+<title>ACADEX | GK Weapon</title><meta name="description" content="ACADEX GK Weapon: Bangladesh affairs, international affairs and admission GK for medical admission.">
 <link rel="stylesheet" href="style.css">
+<style>
+/* GK Weapon dashboard (scoped with gk- prefix) */
+.gk-dash{padding:28px;margin:24px 0;border-radius:18px;background:linear-gradient(135deg,#081626,#102b45);border:1px solid #d4af3755;box-shadow:0 12px 32px rgba(8,22,38,.10);color:#fff}
+.gk-dash h2{color:#fff;margin:0 0 8px}
+.gk-dash p{color:#c9d4df;line-height:1.7;margin:0 0 16px}
+.gk-actions{display:flex;flex-wrap:wrap;gap:10px}
+.gk-btn{display:inline-block;padding:13px 22px;border-radius:9px;background:#d4af37;color:#081626;text-decoration:none;font-weight:800}
+.gk-btn.ghost{background:transparent;color:#d4af37;border:1px solid #d4af37}
+.gk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:18px}
+.gk-stat{padding:12px;border-radius:10px;background:#ffffff12;border:1px solid #d4af3733}
+.gk-stat b{display:block;color:#d4af37;font-size:15px}
+.gk-stat span{color:#aebdcb;font-size:12px}
+.gk-topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gk-topic{padding:20px;border-radius:14px;background:#fff;border:1px solid #d4af3755;box-shadow:0 8px 22px rgba(8,22,38,.08);color:#081626}
+.gk-topic .symbol{font-size:28px}
+.gk-topic h3{margin:8px 0 6px;color:#081626}
+.gk-topic ul{margin:0;padding-left:18px;color:#3b4b5c;line-height:1.7;font-size:14px}
+.gk-badge{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#d4af3726;color:#7a5f0c}
+.gk-upcoming{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gk-up{padding:20px;border-radius:14px;background:#f6f8fb;border:1px dashed #d4af37;color:#081626}
+.gk-up h3{margin:8px 0 6px}
+.gk-up p{margin:0;color:#3b4b5c;font-size:14px;line-height:1.6}
+</style>
 </head>
 <body>
 <header><div class="container">
@@ -17,66 +40,76 @@
 </div></header>
 <main class="container">
   <section class="hero"><div class="eyebrow">ACADEX SUBJECT HUB</div><h1>🌍 GK Weapon</h1><p class="intro">Bangladesh • International Affairs • Admission GK</p></section>
+
+  <!-- GK DASHBOARD -->
+  <section class="section" id="gk-dashboard">
+    <div class="gk-dash">
+      <h2>🎯 GK Weapon Dashboard</h2>
+      <p>মেডিকেল ভর্তি পরীক্ষার GK এক জায়গায়: টপিক পড়ো, MCQ প্র্যাকটিস করো, ভুলগুলো ঝালাই করো।</p>
+      <div class="gk-actions">
+        <a class="gk-btn" href="gk-mcq.html">GK MCQ Practice শুরু করো</a>
+        <a class="gk-btn ghost" href="#gk-topics">টপিক দেখো</a>
+        <a class="gk-btn ghost" href="#pdfs">PDF Books</a>
+      </div>
+      <div class="gk-stats">
+        <div class="gk-stat"><b>6 বিভাগ</b><span>Topic categories</span></div>
+        <div class="gk-stat"><b>2 মোড</b><span>Practice &amp; Exam</span></div>
+        <div class="gk-stat"><b>Free</b><span>সবার জন্য উন্মুক্ত</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPIC CATEGORIES -->
+  <section class="section" id="gk-topics"><h2>🗂️ Topic Categories</h2><p class="intro">ভর্তি পরীক্ষার গুরুত্বপূর্ণ GK বিভাগগুলো।</p>
+    <div class="gk-topics">
+      <article class="gk-topic"><div class="symbol">🇧🇩</div><h3>Bangladesh Affairs</h3>
+        <ul><li>মুক্তিযুদ্ধ ও ইতিহাস</li><li>সংবিধান ও রাষ্ট্রব্যবস্থা</li><li>অর্থনীতি ও উন্নয়ন</li><li>জেলা, নদী ও ভূগোল-সংক্রান্ত তথ্য</li></ul>
+        <span class="gk-badge">Topic notes আসছে</span></article>
+      <article class="gk-topic"><div class="symbol">🌐</div><h3>International Affairs</h3>
+        <ul><li>জাতিসংঘ ও আন্তর্জাতিক সংস্থা</li><li>দেশ, রাজধানী ও মুদ্রা</li><li>চলমান বিশ্ব ঘটনা</li><li>চুক্তি ও সম্মেলন</li></ul>
+        <span class="gk-badge">Topic notes আসছে</span></article>
+      <article class="gk-topic"><div class="symbol">🔬</div><h3>Science &amp; Technology</h3>
+        <ul><li>আবিষ্কার ও আবিষ্কারক</li><li>দৈনন্দিন বিজ্ঞান</li><li>তথ্যপ্রযুক্তি ও মহাকাশ</li><li>স্বাস্থ্য ও চিকিৎসা-সংক্রান্ত GK</li></ul>
+        <span class="gk-badge">Topic notes আসছে</span></article>
+      <article class="gk-topic"><div class="symbol">🗺️</div><h3>Geography</h3>
+        <ul><li>মহাদেশ, মহাসাগর, পর্বত</li><li>নদী, হ্রদ, মরুভূমি</li><li>জলবায়ু ও প্রাকৃতিক সম্পদ</li><li>বাংলাদেশের ভৌগোলিক অবস্থান</li></ul>
+        <span class="gk-badge">Topic notes আসছে</span></article>
+      <article class="gk-topic"><div class="symbol">📖</div><h3>Literature</h3>
+        <ul><li>বাংলা সাহিত্যিক ও তাঁদের রচনা</li><li>বিশ্বসাহিত্য</li><li>পুরস্কারপ্রাপ্ত সাহিত্যকর্ম</li><li>উক্তি ও ছদ্মনাম</li></ul>
+        <span class="gk-badge">Topic notes আসছে</span></article>
+      <article class="gk-topic"><div class="symbol">🏅</div><h3>Awards</h3>
+        <ul><li>নোবেল পুরস্কার</li><li>একুশে পদক ও স্বাধীনতা পুরস্কার</li><li>আন্তর্জাতিক সম্মাননা</li><li>খেলাধুলার পুরস্কার</li></ul>
+        <span class="gk-badge">Topic notes আসছে</span></article>
+    </div>
+  </section>
+
+  <!-- UPCOMING MODULES -->
+  <section class="section" id="gk-upcoming"><h2>🚧 Upcoming Modules</h2><p class="intro">এগুলো শীঘ্রই যুক্ত হবে।</p>
+    <div class="gk-upcoming">
+      <article class="gk-up"><div class="symbol">🃏</div><h3>GK Flashcards</h3><p>গুরুত্বপূর্ণ তথ্য কার্ডে দ্রুত মুখস্থ ও রিভিশন।</p><span class="gk-badge">Coming soon</span></article>
+      <article class="gk-up"><div class="symbol">⚡</div><h3>Daily Challenge</h3><p>প্রতিদিন নতুন কুইজ, ধারাবাহিকতা ধরে রাখতে।</p><span class="gk-badge">Coming soon</span></article>
+      <article class="gk-up"><div class="symbol">📈</div><h3>Progress Tracker</h3><p>নিজের স্কোর ও উন্নতির হিসাব এক জায়গায়।</p><span class="gk-badge">Coming soon</span></article>
+      <article class="gk-up"><div class="symbol">🔁</div><h3>Wrong Answer Revision</h3><p>ভুল করা প্রশ্নগুলো আবার অনুশীলনের সুযোগ।</p><span class="gk-badge">Coming soon</span></article>
+    </div>
+  </section>
+
   <section class="section" id="pdfs"><h2>📚 PDF Books &amp; Notes</h2><p class="intro">Open the study-material folder to view available PDFs.</p>
     <div class="grid"><article class="card"><div class="symbol">📂</div><h3>GK Weapon Resources</h3><p>PDF books, notes, guidelines and question banks.</p><a class="button gold" href="https://drive.google.com/drive/folders/1X-pMhhYz1aP-l-3RjnCiIfjlMD-bjDs_" target="_blank" rel="noopener noreferrer">Open PDF Folder ↗</a></article></div>
     <p class="note">Note: This starter version uses your current Drive folder link. For separate subject folders, replace this link with the matching subject-specific Google Drive folder URL.</p>
   </section>
 
-  
   <!-- ACADEX GK MCQ PRACTICE -->
   <section class="section" id="gk-mcq">
-    <div style="
-      padding:30px;
-      margin:24px 0;
-      border-radius:18px;
-      background:linear-gradient(135deg,#081626,#102b45);
-      border:1px solid #d4af3755;
-      box-shadow:0 12px 32px rgba(8,22,38,.10);
-      color:#ffffff;
-      text-align:center;
-    ">
-      <div style="
-        color:#d4af37;
-        font-size:12px;
-        font-weight:800;
-        letter-spacing:3px;
-      ">
-        ACADEX PRACTICE SERIES
-      </div>
-
-      <h2 style="color:#ffffff;margin:12px 0">
-        🌍 GK Weapon MCQ Practice
-      </h2>
-
-      <p style="color:#c9d4df;line-height:1.8">
-        Practise Bangladesh affairs, international affairs
-        and important general knowledge questions for medical admission.
-      </p>
-
-      <a href="gk-mcq.html" style="
-        display:inline-block;
-        margin-top:12px;
-        padding:14px 24px;
-        border-radius:9px;
-        background:#d4af37;
-        color:#081626;
-        text-decoration:none;
-        font-weight:800;
-      ">
-        START GK MCQ PRACTICE →
-      </a>
-
-      <p style="
-        color:#aebdcb;
-        font-size:12px;
-        margin:18px 0 0;
-      ">
-        PRACTICE MODE · EXAM MODE
-      </p>
+    <div style="padding:30px;margin:24px 0;border-radius:18px;background:linear-gradient(135deg,#081626,#102b45);border:1px solid #d4af3755;box-shadow:0 12px 32px rgba(8,22,38,.10);color:#ffffff;text-align:center;">
+      <div style="color:#d4af37;font-size:12px;font-weight:800;letter-spacing:3px;">ACADEX PRACTICE SERIES</div>
+      <h2 style="color:#ffffff;margin:12px 0">🌍 GK Weapon MCQ Practice</h2>
+      <p style="color:#c9d4df;line-height:1.8">Practise Bangladesh affairs, international affairs and important general knowledge questions for medical admission.</p>
+      <a href="gk-mcq.html" style="display:inline-block;margin-top:12px;padding:14px 24px;border-radius:9px;background:#d4af37;color:#081626;text-decoration:none;font-weight:800;">START GK MCQ PRACTICE →</a>
+      <p style="color:#aebdcb;font-size:12px;margin:18px 0 0;">PRACTICE MODE · EXAM MODE</p>
     </div>
   </section>
   <!-- END ACADEX GK MCQ PRACTICE -->
-  
+
   <section class="section" id="videos"><h2>▶️ YouTube Video Library</h2><p class="intro">Watch selected ACADEX study videos.</p><div class="grid">
       <article class="card">
         <div class="symbol">▶️</div><h3>GK Weapon</h3>
