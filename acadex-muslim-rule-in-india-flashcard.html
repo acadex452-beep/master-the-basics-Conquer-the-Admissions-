@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141a4a">
+<title>ভারতবর্ষে মুসলিম শাসন | ACADEX GK Weapon</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1338;--deep:#171d52;--panel:#20286a;--edge:#3b449a;--text:#eeecff;--soft:#b3b4e6;--clay:#e8734a;--clay2:#a8432a;--gold:#f6c662;--gold2:#b98526;--jade:#36d6a4;--rose:#ff5f7e;--m-sea:#14376b;--m-ind:#3b4a86;--m-oth:#2c356b;--m-bd:#1f9276;--m-bdline:#b9ffe6;--m-line:#8e9be0;--m-riv:#7fd8ff;--m-text:#fff;--m-edge:#0c2450;--m-edge2:#07112c;--head:"Tiro Bangla","Noto Serif Bengali",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(120% 60% at 80% 0,#35287a 0,transparent 60%),radial-gradient(90% 50% at 0 45%,#163d6e 0,transparent 60%),var(--ink);color:var(--text);font-family:"Hind Siliguri","Noto Sans Bengali","Nirmala UI",system-ui,sans-serif;line-height:1.7;min-height:100vh;padding-bottom:96px;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.3}
+h2{font-size:clamp(1.7rem,6vw,2.3rem);margin:8px 0 6px}
+h3{font-size:1.3rem}
+.soft{color:var(--soft)}
+/* header */
+.top{display:flex;align-items:center;gap:10px;padding:16px 0}
+.top b{letter-spacing:.14em;font-size:1.05rem}.top small{display:block;color:var(--soft);font-size:.72rem;line-height:1.2}
+.goback{padding:6px 12px;border-radius:12px;font-weight:700;background:var(--panel);box-shadow:0 4px 0 var(--m-edge2)}.goback[hidden]{display:none}.ring{margin-left:auto;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) var(--p,0%),#2b327a 0);font-size:.72rem;font-weight:700}
+.ring span{width:36px;height:36px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:12px;padding:14px 0 26px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.9rem);text-shadow:0 2px 0 #6b3fa0,0 4px 0 #4a2c7d,0 10px 24px #0008}
+.hero p{margin-top:12px;color:var(--soft);max-width:46ch}
+.stage{text-align:center;cursor:pointer;width:100%}
+.stage svg{height:270px;max-width:100%;overflow:visible}
+.hs{fill:#8f3521}.ht{fill:#e8734a;stroke:#ffd9a0;stroke-width:4;stroke-linejoin:round}
+.hd circle{fill:#fff3c4;opacity:.55;transition:.3s}.hd g.on circle{opacity:1;fill:#fff}
+.hd .wave{fill:none;stroke:#fff;stroke-width:5;opacity:0}.hd g.on .wave{animation:wave 1.4s ease-out infinite}
+@keyframes wave{0%{r:12px;opacity:1}100%{r:60px;opacity:0}}
+.hname{display:block;font:400 2.1rem/1.3 var(--head);margin-top:6px}.hplace{display:block;color:var(--soft);font-size:.95rem;min-height:1.7em}
+/* panels */
+.panel{display:none}.panel.on{display:block;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:perspective(900px) rotateX(-8deg) translateY(18px)}}
+.sec{margin:28px 0}
+/* 3d buttons */
+.btn{display:inline-block;padding:12px 22px;border-radius:14px;font-weight:700;background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 6px 0 var(--gold2),0 12px 20px #0006;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--gold2)}
+.btn.alt{background:var(--panel);color:var(--text);box-shadow:0 6px 0 #11163f,inset 0 0 0 1px var(--edge)}
+.btn:disabled{opacity:.4;cursor:default}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.flip{perspective:900px;text-align:left;display:block;width:100%}
+.flip>span{display:grid;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.flip.on>span{transform:rotateY(180deg)}
+.side{grid-area:1/1;border-radius:20px;padding:20px;min-height:185px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 0 #0b0e2c,0 18px 30px #0005}
+.front{background:linear-gradient(145deg,var(--c1),var(--c2));justify-content:space-between}
+.front em{font-style:normal;font-family:var(--head);font-size:1.9rem;line-height:1.3}
+.back{background:#f5f1ff;color:#191c48;transform:rotateY(180deg);justify-content:center}
+.note{border-radius:18px;background:var(--deep);border:1px solid var(--edge);padding:16px 18px;margin:16px 0}
+.note.gold{background:linear-gradient(135deg,#4a3566,#2a2a6b);border-color:var(--gold2)}
+/* map */
+.mapbox{perspective:1200px;padding:18px 8% 34px;touch-action:pan-y;user-select:none}
+.map{position:relative;width:100%;max-width:470px;margin:auto;aspect-ratio:586/640;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateZ(var(--rz));transition:transform .5s}
+.drag .map{transition:none}
+#svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px;overflow:hidden;font-family:"Hind Siliguri",sans-serif}
+.land{position:absolute;inset:0;border-radius:18px}.under{transform:translateZ(-12px);background:var(--m-edge)}.under2{transform:translateZ(-24px);background:var(--m-edge2);box-shadow:0 30px 45px #0008}
+.sea{fill:var(--m-sea)}.ind{fill:var(--m-ind);stroke:var(--m-line);stroke-width:1.5}.oth{fill:var(--m-oth);stroke:var(--m-line)}.bd{fill:var(--m-bd);stroke:var(--m-bdline);stroke-width:3;stroke-linejoin:round}
+.riv{fill:none;stroke:var(--m-riv);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.blob{fill:#ffcc4d;fill-opacity:.5;stroke:#ffe39a;stroke-width:3;stroke-dasharray:8 6}
+.cn{fill:var(--m-text);font-size:19px;opacity:.75}.cn.sm{font-size:15px}.city{fill:var(--m-text);font-size:16px;font-weight:600}.ct{fill:var(--m-text)}
+.pin{position:absolute;pointer-events:none;transform-style:preserve-3d;width:0;height:0}
+.pin button{pointer-events:auto;position:absolute;left:0;bottom:0;transform-origin:50% 100%;transform:translateX(-50%) rotateZ(var(--urz,8deg)) rotateX(var(--urx,-42deg));display:flex;flex-direction:column;align-items:center;transition:transform .3s}
+.pin b{white-space:nowrap;font-weight:700;font-size:.76rem;background:#f5f1ff;color:#191c48;padding:2px 10px;border-radius:9px;box-shadow:0 3px 0 #9d97cc}
+.pin s{width:4px;height:var(--h,8px);background:linear-gradient(var(--clay),var(--clay2));transition:height .3s}
+.pin.on b{background:var(--gold);box-shadow:0 3px 0 var(--gold2),0 0 22px var(--gold)}
+.pin.on s{height:30px;background:var(--gold)}
+.pin.on{z-index:3}
+.info{scroll-margin-bottom:100px;border-radius:20px;background:linear-gradient(145deg,#2b347f,#1a205a);border:1px solid var(--edge);padding:18px 20px;box-shadow:0 8px 0 #0b0e2c;min-height:170px}
+.info h3{color:var(--gold);font-size:1.7rem}
+.info dt{font-size:.8rem;color:var(--soft);margin-top:8px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tools .btn{padding:7px 15px;font-size:.88rem}
+details{margin-top:18px;background:var(--deep);border:1px solid var(--edge);border-radius:16px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700}
+.row{padding:12px 0;border-top:1px solid var(--edge)}.row:first-of-type{margin-top:10px}.row b{color:var(--gold)}
+/* sites */
+.tilt{transform-style:preserve-3d;transition:transform .15s;border-radius:22px;padding:22px;box-shadow:0 10px 0 #0b0e2c,0 24px 36px #0006;background:linear-gradient(145deg,var(--c1),var(--c2))}
+.tilt h3{font-size:1.8rem;transform:translateZ(35px)}.tilt p{transform:translateZ(18px);margin-top:6px}
+.time{border-left:3px solid var(--gold2);padding-left:20px;margin-left:6px}
+.time>div{position:relative;margin:20px 0}
+.time>div:before{content:"";position:absolute;left:-28px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--ink)}
+/* quiz */
+.start,.qcard,.result{border-radius:26px;background:linear-gradient(160deg,#2c357f,#1a2059);border:1px solid var(--edge);padding:22px 18px;box-shadow:0 10px 0 #0b0e2c,0 30px 45px #0007;margin-bottom:22px}
+.meta{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.92rem;margin-bottom:10px}
+.dots{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-bottom:18px}
+.dots i{height:7px;border-radius:5px;background:#10154a}.dots i.ok{background:var(--jade)}.dots i.no{background:var(--rose)}.dots i.cur{box-shadow:0 0 0 2px var(--gold)}
+.qcard{animation:deal .45s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes deal{from{opacity:0;transform:perspective(900px) rotateY(16deg) translateX(30px)}}
+.src{display:inline-block;font-size:.78rem;color:var(--gold);border:1px solid var(--gold2);border-radius:20px;padding:1px 11px}
+.qcard h3{font-size:1.35rem;margin:12px 0 18px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;margin-bottom:12px;border-radius:15px;background:#343d8e;box-shadow:0 5px 0 #171c52;font-weight:600;transition:transform .12s,background .2s}
+.opt:not(:disabled):hover{transform:translateY(-2px);background:#404aa3}
+.opt:not(:disabled):active{transform:translateY(4px);box-shadow:0 1px 0 #171c52}
+.opt:disabled{cursor:default}
+.opt k{flex:none;width:30px;height:30px;border-radius:9px;background:#161b50;display:grid;place-items:center}
+.opt.ok{background:#12825f;box-shadow:0 5px 0 #08503a}.opt.no{background:#b02a55;box-shadow:0 5px 0 #6e1433;animation:shake .4s}
+.opt .mk{margin-left:auto}
+@keyframes shake{25%{transform:translateX(-8px)}60%{transform:translateX(7px)}}
+.fb{scroll-margin-bottom:100px;border-radius:16px;padding:14px 16px;margin:6px 0 16px;background:#f5f1ff;color:#191c48;animation:in .4s}
+.fb strong{font-size:1.15rem;display:block}.fb .g{color:#0b7554}.fb .r{color:#b21e48}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.result{text-align:center}.big{font-family:var(--head);font-size:4rem;color:var(--gold);text-shadow:0 5px 0 var(--gold2),0 14px 22px #0007}
+.result .btn{margin:8px 4px}
+.spark{position:fixed;width:9px;height:14px;pointer-events:none;z-index:40}
+/* dock */
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:min(94%,520px);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:7px;border-radius:22px;background:#0b0e2cee;border:1px solid var(--edge);box-shadow:0 14px 30px #000a;z-index:30}
+.dock button{padding:9px 2px;border-radius:15px;font-weight:600;font-size:.9rem;color:var(--soft)}
+.dock button.on{background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 4px 0 var(--gold2)}
+footer{text-align:center;color:var(--soft);font-size:.8rem;padding:30px 0 10px}
+@media(max-width:620px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--ink:#e9f1fb;--deep:#fff;--panel:#fff;--edge:#c9d8ee;--text:#14213f;--soft:#52627f;--gold:#ffbf3c;--gold2:#c4850c;--jade:#10a574;--rose:#e0365f;--m-sea:#9fd3f5;--m-ind:#f4e3bd;--m-oth:#e3d8c4;--m-bd:#54c690;--m-bdline:#0d5e3f;--m-line:#a89263;--m-riv:#2388d8;--m-text:#10213a;--m-edge:#4b8fc0;--m-edge2:#2d628c}
+body{background:linear-gradient(#cfe3ff,#eef4fc 420px,#f7f4ff);padding-bottom:30px}
+.hero h1{text-shadow:0 2px 0 #b7c9ee,0 4px 0 #9cb2e2,0 12px 20px #1a337044}
+.hub{display:grid;grid-template-columns:1fr 1fr;gap:18px;perspective:900px;padding:8px 2px 24px}
+.tile{min-height:165px;border-radius:26px;padding:18px;text-align:left;color:#fff;background:linear-gradient(150deg,var(--c1),var(--c2));display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 12px 0 var(--c2),0 26px 30px #1b2b5a44;transform:rotateX(14deg);transition:transform .25s}
+.tile:hover{transform:rotateX(0) translateY(-6px)}.tile:active{transform:translateY(8px);box-shadow:0 3px 0 var(--c2)}
+.tile em{font:400 1.45rem/1.35 var(--head)}.tile small{opacity:.9}
+body:not([data-view=home]) .hero{display:none}
+.ring{background:conic-gradient(#6d4aff var(--p,0%),#cfdaf0 0)}.ring span{background:#fff}
+.note.gold{background:#fff5d8}
+.info,.start,.qcard,.result{background:#fff;box-shadow:0 10px 0 #c3d3ec,0 24px 34px #1b2b5a22}.info h3,.row b,.big{color:#4b2fd0}.big{text-shadow:0 4px 0 #cfc4ff}
+.btn.alt{box-shadow:0 6px 0 #bccbe6,inset 0 0 0 1px var(--edge)}.goback{box-shadow:0 4px 0 #bccbe6}
+.opt{background:#eef2fd;box-shadow:0 5px 0 #c3d0ee}.opt:not(:disabled):hover{background:#e2e9fd}.opt k{background:#fff}.opt.ok{color:#fff}.opt.no{color:#fff}.opt.ok k,.opt.no k{color:#14213f}
+.dots i{background:#d3ddf2}.src{color:#7a5200}.fb{background:#f1edff}.meta{color:var(--text)}
+.flips{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding:26px 14% 34px;perspective:900px}
+.flip{flex:0 0 100%;scroll-snap-align:center;transform-style:preserve-3d}.side{min-height:260px;box-shadow:0 10px 0 #22305a33,0 20px 30px #1b2b5a33}.front{color:#fff}.back.side,.side.back{background:#fff}
+.tilt{color:#fff}
+.sites{display:grid;grid-template-columns:1fr;gap:26px;margin:22px 0 34px}
+@media(min-width:700px){.sites{grid-template-columns:1fr 1fr}}
+.site{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #c3d3ec,0 20px 34px #1b2b5a22;display:flex;flex-direction:column}
+.site header{display:flex;align-items:center;gap:14px;padding:18px 20px;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.site header svg{flex:none;width:86px;height:118px;overflow:visible}
+.site header path{fill:#ffffff38;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.site header circle{fill:#ffdf6b;stroke:#fff;stroke-width:8}
+.site header .wave{fill:none;stroke:#ffdf6b;animation:wave 1.8s ease-out infinite}
+.site h3{font-size:1.75rem}.site header p{opacity:.9}
+.site dl{padding:6px 20px 14px}.site dl div{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:11px 0;border-top:1px solid #e3eaf7}
+.site dl div:first-child{border:0}.site dt{color:var(--soft);font-size:.9rem}.site dd{font-weight:600}
+
+.tile.wide{grid-column:1/-1;min-height:120px}
+.chain{display:block;width:100%;text-align:center;perspective:800px;padding:8px 0}
+.chain i{display:block;font-style:normal;font-weight:600;margin:0 auto 7px;padding:5px 10px;border-radius:12px;width:58%;color:#fff;background:var(--c);box-shadow:0 5px 0 #0003;opacity:.45;transform:rotateX(14deg);transition:.35s}
+.chain i.on{width:86%;opacity:1;font-size:1.3rem;box-shadow:0 8px 0 #0003,0 14px 24px var(--c)}
+.chain span{display:block;margin-top:12px;color:var(--soft);min-height:3.4em}
+.cards{display:grid;gap:18px;margin:18px 0 28px}@media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+.rc{background:#fff;border-radius:22px;padding:16px 18px;box-shadow:0 7px 0 #c3d3ec,0 16px 28px #1b2b5a1c;border-top:6px solid var(--c)}
+.rc h3{font-size:1.35rem}.rc small{display:inline-block;background:#eef2fd;border-radius:20px;padding:0 10px;color:var(--soft);font-weight:600}.rc p{margin-top:6px}
+.seq{display:flex;flex-wrap:wrap;gap:12px 9px;margin:14px 0 26px;counter-reset:s}
+.seq span{counter-increment:s;background:#fff;border-radius:12px;padding:5px 12px;font-weight:600;box-shadow:0 5px 0 var(--c)}
+.seq span:before{content:counter(s,bengali) ". ";color:var(--soft)}
+.sub{margin:24px 0 4px}.sec-title{color:var(--c)}
+.note.gold{margin:20px 0}
+.panel>.btn{margin-top:8px}
+.site header div{min-width:0}
+
+.chain button[aria-pressed]{display:block;width:74%;margin:0 auto 11px;padding:8px;border-radius:13px;font-weight:700;font-size:1.05rem;color:#fff;background:var(--c);box-shadow:0 7px 0 color-mix(in srgb,var(--c),#000 35%);transition:transform .12s,box-shadow .12s,width .25s}
+.chain button[aria-pressed]:active,.chain button[aria-pressed=true]{transform:translateY(6px);box-shadow:0 1px 0 color-mix(in srgb,var(--c),#000 35%),0 0 0 4px #fff,0 0 0 7px var(--c)}
+.chain button[aria-pressed=true]{width:92%;font-size:1.25rem}
+.kings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 18px}
+.kings div{background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 5px 0 var(--k);text-align:center}
+.kings small{display:block;color:var(--soft);font-weight:600}.kings b{font:400 1.25rem/1.4 var(--head)}.kings em{display:block;font-style:normal;font-size:.8rem;color:var(--soft);line-height:1.5}
+.kings .top1{grid-column:1/-1;background:linear-gradient(135deg,#ffe08a,#ffbf3c);box-shadow:0 6px 0 #c4850c}.kings .top1 *{color:#2a1a05}.kings .top1 b{font-size:1.6rem}
+.seq span[data-tag]{background:#fff3cc}.seq span[data-tag]:after{content:attr(data-tag);display:inline-block;margin-left:7px;font-size:.72rem;background:var(--c);color:#fff;border-radius:20px;padding:0 8px}
+
+.panel .flips{display:flex;margin:4px -16px 0;padding:14px 11% 26px}
+.flips .side{min-height:250px;text-align:center;justify-content:center;gap:12px}
+.flips .front{background:linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c),#000 45%));color:#fff}
+.flips .front em{font:400 2rem/1.35 var(--head)}.flips .back{background:#fff;border:3px solid var(--c);font-size:1.08rem}
+.deckbar{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 30px}.deckbar .btn{padding:8px 18px}.deckbar b{min-width:64px;text-align:center}
+.deckbar[hidden]{display:none}.seq span:before{content:none}.panel .flips{position:relative}
+.snd{margin-left:auto;width:42px;height:42px;border-radius:13px;background:#fff;box-shadow:0 4px 0 #bccbe6;font-size:1.2rem}.snd+.ring{margin-left:0}
+.all{display:none;margin:14px 0}.all.on{display:block}.all p{background:#fff;border-radius:12px;padding:9px 14px;margin-bottom:8px}.all b{display:block;color:#4b2fd0}
+.top{flex-wrap:nowrap}.goback{white-space:nowrap}body:not([data-view=home]) .top small{display:none}
+</style></head>
+<body><div class="wrap"><header class="top"><button id="back" class="goback" hidden aria-label="আগের পাতায় ফিরে যাও">‹ ফিরে যাও</button><svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="#f6c662" stroke-width="1.6"><ellipse cx="24" cy="15" rx="13" ry="5"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(60 24 15)"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(120 24 15)"/></g><circle cx="24" cy="15" r="3" fill="#e8734a"/><path d="M5 30q10-4 19 3 9-7 19-3v11q-10-3-19 3-9-6-19-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M24 33v11" stroke="currentColor" stroke-width="2"/></svg><div><b>ACADEX</b><small>GK Weapon</small></div><button class="snd" id="snd" aria-label="সাউন্ড চালু বা বন্ধ">🔊</button><div class="ring" id="ring"><span id="pct">০%</span></div></header>
+<section class="hero"><div><h1>ভারতবর্ষে মুসলিম শাসন</h1><p>সিন্ধু বিজয় থেকে পানিপথ: পাঁচটি রাজবংশ, শাসক, যুদ্ধ আর সাল।</p></div><div class="chain" id="chain"><button style="--c:#0e9f8a" aria-pressed="false">দাস</button><button style="--c:#d9622b" aria-pressed="false">খলজি</button><button style="--c:#2f7de0" aria-pressed="false">তুঘলক</button><button style="--c:#b0471f" aria-pressed="false">সৈয়দ</button><button style="--c:#d9567f" aria-pressed="false">লোদি</button><span id="fact" aria-live="polite">যে বংশ দেখতে চাও, সেটায় ট্যাপ করো</span><button class="btn" id="open" hidden></button></div></section>
+<main><section class="panel" id="home"><div class="hub"><button class="tile" data-go="p0" style="--c1:#6d4aff;--c2:#3b22a8"><em>প্রাথমিক অভিযান</em><small>সিন্ধু, গজনি, ঘুরি</small></button><button class="tile" data-go="p1" style="--c1:#0e9f8a;--c2:#05655c"><em>দাস বংশ</em><small>১২০৬–১২৯০</small></button><button class="tile" data-go="p2" style="--c1:#d9622b;--c2:#96380f"><em>খলজি বংশ</em><small>১২৯০–১৩২০</small></button><button class="tile" data-go="p3" style="--c1:#2f7de0;--c2:#173f8a"><em>তুঘলক বংশ</em><small>১৩২০–১৪১৩</small></button><button class="tile" data-go="p4" style="--c1:#b0471f;--c2:#6e2108"><em>সৈয়দ ও লোদি</em><small>১৪১৪–১৫২৬</small></button><button class="tile" data-go="p5" style="--c1:#d9567f;--c2:#8c2546"><em>রিভিশন কার্ড</em><small>PYQ ও সাল</small></button><button class="tile wide" data-go="p6" style="--c1:#e83e7a;--c2:#9c1650"><em>MCQ প্র্যাকটিস</em><small>১২টি প্রশ্ন</small></button></div></section><section class="panel" id="p0" style="--c:#6d4aff"><h2 class="sec-title">প্রাথমিক অভিযান</h2><h3 class="sub">সিন্ধু বিজয়</h3><div class="cards" style="--c:#6d4aff"><article class="rc"><h3>মুহাম্মদ বিন কাসিম</h3><small>৭১২ খ্রি.</small><p>উমাইয়া খলিফা আল-ওয়ালিদের আমলে সিন্ধু জয় করেন। সিন্ধুর রাজা তখন দাহির।</p></article></div><h3 class="sub">গজনির সুলতান মাহমুদ</h3><div class="cards" style="--c:#6d4aff"><article class="rc"><h3>সুলতান মাহমুদ</h3><small>৯৯৮–১০৩০ খ্রি.</small><p>প্রচলিত বিবরণে ১৭ বার ভারত অভিযান (১০০০–১০২৭)।</p></article><article class="rc"><h3>সোমনাথ অভিযান</h3><small>১০২৫ খ্রি.</small><p>গুজরাটের সোমনাথ মন্দিরে অভিযান চালান।</p></article><article class="rc"><h3>আল-বিরুনি</h3><small>পণ্ডিত</small><p>রচনা: ‘কিতাবুল হিন্দ’।</p></article><article class="rc"><h3>ফেরদৌসি</h3><small>ফারসি কবি</small><p>রচনা: ‘শাহনামা’ মহাকাব্য।</p></article></div><h3 class="sub">মুহাম্মদ ঘুরি</h3><div class="cards" style="--c:#6d4aff"><article class="rc"><h3>প্রথম তরাইনের যুদ্ধ</h3><small>১১৯১ খ্রি.</small><p>পৃথ্বীরাজ চৌহানের কাছে ঘুরি পরাজিত হন।</p></article><article class="rc"><h3>দ্বিতীয় তরাইনের যুদ্ধ</h3><small>১১৯২ খ্রি.</small><p>ঘুরি জয়ী হন। উত্তর ভারতে মুসলিম কর্তৃত্বের পথ খোলে।</p></article></div><h3 class="sub">দিল্লি সালতানাতের পাঁচ বংশ</h3><div class="seq" style="--c:#6d4aff"><span data-tag="১২০৬">দাস</span><span>খলজি</span><span>তুঘলক</span><span>সৈয়দ</span><span data-tag="১৫২৬">লোদি</span></div><button class="btn" data-next="1">পড়া শেষ, দাস বংশে যাই</button></section><section class="panel" id="p1" style="--c:#0e9f8a"><h2 class="sec-title">দাস বা মামলুক বংশ</h2><p>মুহাম্মদ ঘুরির মৃত্যুর পর তাঁর সেনাপতি কুতুবউদ্দিন আইবেক স্বাধীন শাসন শুরু করেন।</p><div class="kings" style="--k:#0e9f8a"><div class="top1"><small>শ্রেষ্ঠ সুলতান</small><b>ইলতুৎমিশ</b><em>প্রকৃত প্রতিষ্ঠাতা</em></div><div><small>প্রথম সুলতান</small><b>কুতুবউদ্দিন আইবেক</b><em>প্রতিষ্ঠাতা</em></div><div><small>শেষ সুলতান</small><b>কায়কোবাদ</b><em>পরে শিশুপুত্র কায়ুমার্স নামমাত্র</em></div></div><div class="seq" style="--c:#0e9f8a"><span data-tag="প্রথম">কুতুবউদ্দিন আইবেক</span><span data-tag="শ্রেষ্ঠ">ইলতুৎমিশ</span><span>রাজিয়া</span><span>নাসিরউদ্দিন মাহমুদ</span><span>বলবন</span><span>…</span><span data-tag="শেষ">কায়কোবাদ</span></div><div class="cards" style="--c:#0e9f8a"><article class="rc"><h3>কুতুবউদ্দিন আইবেক</h3><small>১২০৬–১২১০</small><p>কুতুব মিনারের কাজ শুরু করেন। ‘লাখবখশ’ নামে পরিচিত।</p></article><article class="rc"><h3>ইলতুৎমিশ</h3><small>১২১১–১২৩৬</small><p>প্রকৃত প্রতিষ্ঠাতা। চাহালগানি গঠন করেন, কুতুব মিনারের কাজ শেষ করেন।</p></article><article class="rc"><h3>সুলতানা রাজিয়া</h3><small>১২৩৬–১২৪০</small><p>ইলতুৎমিশের কন্যা। দিল্লির প্রথম ও একমাত্র নারী সুলতান।</p></article><article class="rc"><h3>নাসিরউদ্দিন মাহমুদ</h3><small>১২৪৬–১২৬৬</small><p>ইলতুৎমিশের পুত্র। তাঁর আমলে বলবন ছিলেন প্রভাবশালী।</p></article><article class="rc"><h3>গিয়াসউদ্দিন বলবন</h3><small>১২৬৬–১২৮৭</small><p>কঠোর শাসননীতি ও রাজকীয় মর্যাদা প্রতিষ্ঠা।</p></article></div><button class="btn" data-next="2">পড়া শেষ, খলজি বংশে যাই</button></section><section class="panel" id="p2" style="--c:#d9622b"><h2 class="sec-title">খলজি বংশ</h2><p>দিল্লি সালতানাতের দ্বিতীয় রাজবংশ, ১২৯০–১৩২০।</p><div class="kings" style="--k:#d9622b"><div class="top1"><small>শ্রেষ্ঠ সুলতান</small><b>আলাউদ্দিন খলজি</b><em>সিকান্দার-ই-সানি</em></div><div><small>প্রথম সুলতান</small><b>জালালউদ্দিন খলজি</b><em>প্রতিষ্ঠাতা</em></div><div><small>শেষ সুলতান</small><b>মুবারক খলজি</b><em>পরে খসরু খান অল্পকাল</em></div></div><div class="seq" style="--c:#d9622b"><span data-tag="প্রথম">জালালউদ্দিন</span><span data-tag="শ্রেষ্ঠ">আলাউদ্দিন</span><span>…</span><span data-tag="শেষ">মুবারক শাহ</span></div><div class="cards" style="--c:#d9622b"><article class="rc"><h3>বাজার নিয়ন্ত্রণ</h3><small>আলাউদ্দিন খলজি</small><p>দ্রব্যমূল্য ও পণ্যের সরবরাহ নিয়ন্ত্রণের ব্যবস্থা চালু করেন।</p></article><article class="rc"><h3>মালিক কাফুর</h3><small>সেনাপতি</small><p>দক্ষিণ ভারত অভিযানে গুরুত্বপূর্ণ ভূমিকা রাখেন।</p></article><article class="rc"><h3>সিকান্দার-ই-সানি</h3><small>উপাধি</small><p>অর্থ ‘দ্বিতীয় আলেকজান্ডার’। আলাউদ্দিন এ উপাধি নেন।</p></article><article class="rc"><h3>সামরিক শক্তি</h3><small>আলাউদ্দিন খলজি</small><p>সেনাবাহিনী শক্তিশালী করেন।</p></article></div><button class="btn" data-next="3">পড়া শেষ, তুঘলক বংশে যাই</button></section><section class="panel" id="p3" style="--c:#2f7de0"><h2 class="sec-title">তুঘলক বংশ</h2><p>দিল্লি সালতানাতের তৃতীয় রাজবংশ, ১৩২০–১৪১৩।</p><div class="kings" style="--k:#2f7de0"><div class="top1"><small>সবচেয়ে আলোচিত সুলতান</small><b>মুহাম্মদ বিন তুঘলক</b><em>জনকল্যাণে ফিরোজ শাহ</em></div><div><small>প্রথম সুলতান</small><b>গিয়াসউদ্দিন তুঘলক</b><em>প্রতিষ্ঠাতা</em></div><div><small>শেষ সুলতান</small><b>নাসিরউদ্দিন মাহমুদ</b><em>মাহমুদ শাহ তুঘলক</em></div></div><div class="seq" style="--c:#2f7de0"><span data-tag="প্রথম">গিয়াসউদ্দিন</span><span data-tag="আলোচিত">মুহাম্মদ বিন তুঘলক</span><span>ফিরোজ শাহ</span><span>…</span><span data-tag="শেষ">মাহমুদ শাহ</span></div><h3 class="sub">মুহাম্মদ বিন তুঘলকের পরিকল্পনা (১৩২৫–১৩৫১)</h3><div class="cards" style="--c:#2f7de0"><article class="rc"><h3>রাজধানী স্থানান্তর</h3><p>দিল্লি থেকে দৌলতাবাদে।</p></article><article class="rc"><h3>প্রতীকী মুদ্রা</h3><p>তামা ও পিতলের মুদ্রা চালু করেন।</p></article><article class="rc"><h3>দিওয়ান-ই-কোহি</h3><p>কৃষির উন্নয়নে কৃষি বিভাগ।</p></article><article class="rc"><h3>দোয়াবে কর</h3><p>গঙ্গা-যমুনা দোয়াবে কর বাড়ান।</p></article><article class="rc"><h3>ইবনে বতুতা</h3><small>মরক্কান পর্যটক</small><p>তাঁর আমলে ভারতে আসেন। গ্রন্থ ‘রিহলা’। বাংলায় আগমন ১৩৪৬ (প্রশ্নে ১৩৪৫-ও থাকতে পারে)।</p></article></div><h3 class="sub">ফিরোজ শাহ তুঘলক (১৩৫১–১৩৮৮)</h3><div class="cards" style="--c:#2f7de0"><article class="rc"><h3>সেচ ও খাল</h3><p>সেচব্যবস্থা ও খাল নির্মাণ করেন।</p></article><article class="rc"><h3>জনকল্যাণ</h3><p>জনকল্যাণমূলক স্থাপনা গড়েন। ফিরোজ শাহ কোটলা তাঁর নামের সঙ্গে যুক্ত।</p></article><article class="rc"><h3>অশোক স্তম্ভ</h3><p>দিল্লিতে নিয়ে আসেন।</p></article></div><button class="btn" data-next="4">পড়া শেষ, সৈয়দ ও লোদিতে যাই</button></section><section class="panel" id="p4" style="--c:#b0471f"><h2 class="sec-title">সৈয়দ ও লোদি বংশ</h2><h3 class="sub">সৈয়দ বংশ (১৪১৪–১৪৫১)</h3><div class="kings" style="--k:#b0471f"><div class="top1"><small>শ্রেষ্ঠ সুলতান</small><b>মুবারক শাহ</b></div><div><small>প্রথম সুলতান</small><b>খিজির খান</b><em>প্রতিষ্ঠাতা</em></div><div><small>শেষ সুলতান</small><b>আলম শাহ</b></div></div><div class="cards" style="--c:#b0471f"><article class="rc"><h3>খিজির খান</h3><small>১৪১৪–১৪২১</small><p>তুঘলকদের পতনের পর বংশ প্রতিষ্ঠা করেন।</p></article><article class="rc"><h3>মুবারক শাহ</h3><small>১৪২১–১৪৩৪</small><p>বংশের দ্বিতীয় শাসক।</p></article><article class="rc"><h3>মুহাম্মদ শাহ</h3><small>১৪৩৪–১৪৪৫</small><p>বংশের তৃতীয় শাসক।</p></article><article class="rc"><h3>আলম শাহ</h3><small>১৪৪৫–১৪৫১</small><p>বংশের শেষ শাসক।</p></article></div><h3 class="sub">লোদি বংশ (১৪৫১–১৫২৬)</h3><p>দিল্লি সালতানাতের শেষ বংশ, আফগান বংশোদ্ভূত।</p><div class="kings" style="--k:#d9567f"><div class="top1"><small>শ্রেষ্ঠ সুলতান</small><b>সিকান্দার লোদি</b></div><div><small>প্রথম সুলতান</small><b>বাহলুল লোদি</b><em>প্রতিষ্ঠাতা</em></div><div><small>শেষ সুলতান</small><b>ইব্রাহিম লোদি</b></div></div><div class="cards" style="--c:#d9567f"><article class="rc"><h3>বাহলুল লোদি</h3><small>১৪৫১–১৪৮৯</small><p>লোদি বংশের প্রতিষ্ঠাতা।</p></article><article class="rc"><h3>সিকান্দার লোদি</h3><small>১৪৮৯–১৫১৭</small><p>প্রশাসনিক দক্ষতা ও শাসনসংগঠনের জন্য পরিচিত।</p></article><article class="rc"><h3>ইব্রাহিম লোদি</h3><small>১৫১৭–১৫২৬</small><p>প্রথম পানিপথের যুদ্ধে বাবরের কাছে পরাজিত হন। সালতানাতের অবসান।</p></article></div><button class="btn" data-next="5">পড়া শেষ, রিভিশনে যাই</button></section><section class="panel" id="p5" style="--c:#d9567f"><h2 class="sec-title">রিভিশন কার্ড</h2><p class="soft">আগে নিজে উত্তর বলো, তারপর কার্ড উল্টে মিলাও।</p><h3 class="sub">বিগত বছরের প্রশ্ন</h3><div class="cards" style="--c:#d9567f"><button class="rc rev"><h3>‘সুলতান-ই-আজম’ উপাধি কার?</h3><small>DU ২০১২–১৩</small><p><b hidden>ইলতুৎমিশ</b></p></button><button class="rc rev"><h3>তুর্কান-ই-চাহালগানি কে প্রতিষ্ঠা করেন?</h3><small>DU ২০১২–১৩</small><p><b hidden>ইলতুৎমিশ</b></p></button><button class="rc rev"><h3>রক্তপাত ও কঠোর নীতি কার?</h3><small>DU ২০১২–১৩</small><p><b hidden>গিয়াসউদ্দিন বলবন</b></p></button><button class="rc rev"><h3>উপমহাদেশে স্থায়ী মুসলিম শাসনের সূচনা কোন শতকে?</h3><small>DU ২০১১–১২</small><p><b hidden>ত্রয়োদশ শতক</b></p></button><button class="rc rev"><h3>দিল্লি সালতানাতের প্রকৃত প্রতিষ্ঠাতা কে?</h3><small>DU ২০০৭–০৮</small><p><b hidden>ইলতুৎমিশ</b></p></button><button class="rc rev"><h3>ভারতে স্থায়ী মুসলিম শাসন প্রতিষ্ঠা করেন কে?</h3><small>CU (B) ২০০৪–০৫</small><p><b hidden>মুহাম্মদ ঘুরি</b></p></button><button class="rc rev"><h3>দিল্লির সিংহাসনে প্রথম মুসলিম নারী কে?</h3><small>JU ২০১৩–১৪</small><p><b hidden>সুলতানা রাজিয়া</b></p></button></div><h3 class="sub">গুরুত্বপূর্ণ সাল: কী ঘটেছিল?</h3><div class="cards" style="--c:#6d4aff"><button class="rc rev"><h3>৭১২ খ্রি.</h3><p><b hidden>সিন্ধু বিজয়</b></p></button><button class="rc rev"><h3>১০২৫ খ্রি.</h3><p><b hidden>সোমনাথ অভিযান</b></p></button><button class="rc rev"><h3>১১৯১ খ্রি.</h3><p><b hidden>প্রথম তরাইনের যুদ্ধ</b></p></button><button class="rc rev"><h3>১১৯২ খ্রি.</h3><p><b hidden>দ্বিতীয় তরাইনের যুদ্ধ</b></p></button><button class="rc rev"><h3>১২০৬ খ্রি.</h3><p><b hidden>দিল্লি সালতানাত ও দাস বংশ</b></p></button><button class="rc rev"><h3>১২৯০ খ্রি.</h3><p><b hidden>খলজি বংশ</b></p></button><button class="rc rev"><h3>১৩২০ খ্রি.</h3><p><b hidden>তুঘলক বংশ</b></p></button><button class="rc rev"><h3>১৪১৪ খ্রি.</h3><p><b hidden>সৈয়দ বংশ</b></p></button><button class="rc rev"><h3>১৪৫১ খ্রি.</h3><p><b hidden>লোদি বংশ</b></p></button><button class="rc rev"><h3>১৫২৬ খ্রি.</h3><p><b hidden>প্রথম পানিপথের যুদ্ধ</b></p></button></div><button class="btn alt" id="showall">সব উত্তর একসাথে দেখাও</button><div class="all" id="all"><p>‘সুলতান-ই-আজম’ উপাধি কার?<b>ইলতুৎমিশ</b></p><p>তুর্কান-ই-চাহালগানি কে প্রতিষ্ঠা করেন?<b>ইলতুৎমিশ</b></p><p>রক্তপাত ও কঠোর নীতি কার?<b>গিয়াসউদ্দিন বলবন</b></p><p>উপমহাদেশে স্থায়ী মুসলিম শাসনের সূচনা কোন শতকে?<b>ত্রয়োদশ শতক</b></p><p>দিল্লি সালতানাতের প্রকৃত প্রতিষ্ঠাতা কে?<b>ইলতুৎমিশ</b></p><p>ভারতে স্থায়ী মুসলিম শাসন প্রতিষ্ঠা করেন কে?<b>মুহাম্মদ ঘুরি</b></p><p>দিল্লির সিংহাসনে প্রথম মুসলিম নারী কে?<b>সুলতানা রাজিয়া</b></p><p>৭১২ খ্রি.<b>সিন্ধু বিজয়</b></p><p>১০২৫ খ্রি.<b>সোমনাথ অভিযান</b></p><p>১১৯১ খ্রি.<b>প্রথম তরাইনের যুদ্ধ</b></p><p>১১৯২ খ্রি.<b>দ্বিতীয় তরাইনের যুদ্ধ</b></p><p>১২০৬ খ্রি.<b>দিল্লি সালতানাত ও দাস বংশ</b></p><p>১২৯০ খ্রি.<b>খলজি বংশ</b></p><p>১৩২০ খ্রি.<b>তুঘলক বংশ</b></p><p>১৪১৪ খ্রি.<b>সৈয়দ বংশ</b></p><p>১৪৫১ খ্রি.<b>লোদি বংশ</b></p><p>১৫২৬ খ্রি.<b>প্রথম পানিপথের যুদ্ধ</b></p></div><br><button class="btn" data-next="6">এবার প্র্যাকটিস করি</button></section><section class="panel" id="p6"><h2>MCQ প্র্যাকটিস</h2><p class="soft sec" style="margin-top:0">একটি করে প্রশ্ন। উত্তর দিলেই ঠিক-ভুল আর ব্যাখ্যা দেখতে পাবে।</p><div id="quiz" aria-live="polite"></div></section></main>
+<footer>ACADEX<br>MASTER THE BASICS || CONQUER THE ADMISSIONS</footer></div>
+<script>
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* tabs + progress */
+const done=new Set(store.get('ax-ms-done')||[]);
+function progress(){const p=Math.round(done.size/7*100);$('#ring').style.setProperty('--p',p+'%');$('#pct').textContent=bn(p)+'%'}
+function mark(i){done.add(i);store.set('ax-ms-done',[...done]);progress()}
+const HOME='home';
+/* navigation with real history: phone back button, header back button */
+const ids=$$('.panel').map(p=>p.id);let stack=[HOME];
+function render(id){$$('.panel').forEach(p=>p.classList.toggle('on',p.id===id));$$('[data-go]').forEach(b=>b.classList.toggle('on',b.dataset.go===id));$('#back').hidden=stack.length<2;document.body.dataset.view=id;scrollTo({top:0,behavior:'smooth'})}
+function go(id){if(typeof id==='number')id='p'+id;if(id===stack[stack.length-1])return;stack.push(id);try{history.pushState({d:stack.length},'')}catch(e){}render(id)}
+function pop(){if(stack.length>1){stack.pop();render(stack[stack.length-1])}}
+let ownPop=false;
+$('#back').onclick=()=>{try{if(history.state&&history.state.d>1){history.back();return}}catch(e){}pop()};
+addEventListener('popstate',e=>{const d=(e.state&&e.state.d)||1;while(stack.length>d&&stack.length>1)stack.pop();render(stack[stack.length-1])});
+try{history.replaceState({d:1},'')}catch(e){}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+$$('[data-next]').forEach(b=>b.onclick=()=>{const n=+b.dataset.next;mark(n-1);go(n)});
+progress();render(HOME);
+
+
+const steps=$$('#chain button[aria-pressed]'),FACTS=["১২০৬–১২৯০, প্রতিষ্ঠাতা: আইবেক", "১২৯০–১৩২০, শ্রেষ্ঠ: আলাউদ্দিন", "১৩২০–১৪১৩, প্রতিষ্ঠাতা: গিয়াসউদ্দিন", "১৪১৪–১৪৫১, প্রতিষ্ঠাতা: খিজির খান", "১৪৫১–১৫২৬, শেষ সুলতান: ইব্রাহিম"],GOTO=[1, 2, 3, 4, 4];
+steps.forEach((b,n)=>b.onclick=()=>{steps.forEach((x,k)=>x.setAttribute('aria-pressed',k==n));$('#fact').textContent=FACTS[n];const o=$('#open');o.hidden=false;o.textContent=b.textContent+' বংশ পড়ো';o.onclick=()=>go(GOTO[n])});
+$('#showall').onclick=e=>{e.target.textContent=$('#all').classList.toggle('on')?'উত্তরগুলো লুকাও':'সব উত্তর একসাথে দেখাও'};
+/* flash card decks */
+const decks=[];
+$$('.panel .cards').forEach(rail=>{
+ const color=rail.style.getPropertyValue('--c'),rev=!!rail.querySelector('.rev');
+ const cards=[...rail.children].map(a=>{const h=a.querySelector('h3').textContent,tag=a.querySelector(':scope>small'),p=rev?a.querySelector('b').textContent:a.querySelector('p').textContent;
+  const b=document.createElement('button');b.className='flip';b.setAttribute('aria-pressed','false');
+  b.innerHTML=`<span><span class="side front"><em${rev?' style="font-size:1.45rem"':''}>${h}</em>${tag?`<span>${tag.textContent}</span>`:''}<small>${rev?'উত্তর দেখতে ট্যাপ করো':'বিস্তারিত দেখতে ট্যাপ করো'}</small></span><span class="side back"><b>${rev?'উত্তর':h}</b><span>${p}</span></span></span>`;
+  b.onclick=()=>b.setAttribute('aria-pressed',b.classList.toggle('on'));return b});
+ rail.className='flips';rail.style.setProperty('--c',color);rail.replaceChildren(...cards);
+ const bar=document.createElement('div');bar.className='deckbar';bar.innerHTML='<button class="btn alt" aria-label="আগের কার্ড">‹</button><b></b><button class="btn alt" aria-label="পরের কার্ড">›</button>';rail.after(bar);
+ const [pv,count,nx]=bar.children;if(cards.length<2)bar.hidden=true;
+ let at=0;
+ const flow=()=>{const m=rail.getBoundingClientRect();if(!m.width)return;const c=m.left+m.width/2;let best=1e9;
+  cards.forEach((f,i)=>{const r=f.getBoundingClientRect(),d=(r.left+r.width/2-c)/r.width,k=Math.max(-1,Math.min(1,d));if(Math.abs(d)<best){best=Math.abs(d);at=i}f.style.transform=still?'':`rotateY(${-k*38}deg) scale(${1-Math.abs(k)*.14})`});
+  count.textContent=bn(at+1)+'/'+bn(cards.length)};
+ const to=i=>{const f=cards[Math.max(0,Math.min(cards.length-1,i))];rail.scrollTo({left:f.offsetLeft-(rail.clientWidth-f.offsetWidth)/2,behavior:'smooth'})};
+ pv.onclick=()=>to(at-1);nx.onclick=()=>to(at+1);
+ rail.addEventListener('scroll',flow,{passive:true});decks.push(flow)});
+new MutationObserver(()=>setTimeout(()=>decks.forEach(f=>f()),80)).observe(document.body,{attributes:true,attributeFilter:['data-view']});
+addEventListener('resize',()=>decks.forEach(f=>f()));
+const L=['ক','খ','গ','ঘ'];
+const Q=[["সিন্ধু বিজয় করেন কে?", "", ["মাহমুদ গজনি", "মুহাম্মদ বিন কাসিম", "মুহাম্মদ ঘুরি", "কুতুবউদ্দিন আইবেক"], 1, "মুহাম্মদ বিন কাসিম ৭১২ খ্রিষ্টাব্দে সিন্ধু অভিযান পরিচালনা করেন।"], ["মাহমুদ গজনি সোমনাথ মন্দিরে অভিযান চালান কত সালে?", "", ["১০০১", "১০১৮", "১০২৫", "১০৩০"], 2, "সোমনাথ অভিযান ১০২৫ খ্রিষ্টাব্দে সংঘটিত হয়।"], ["প্রথম তরাইনের যুদ্ধে কে পরাজিত হন?", "", ["পৃথ্বীরাজ চৌহান", "মুহাম্মদ ঘুরি", "কুতুবউদ্দিন আইবেক", "জালালউদ্দিন খলজি"], 1, "১১৯১ খ্রিষ্টাব্দের প্রথম তরাইনের যুদ্ধে মুহাম্মদ ঘুরি পরাজিত হন।"], ["দিল্লি সালতানাতের প্রকৃত প্রতিষ্ঠাতা কে?", "", ["কুতুবউদ্দিন আইবেক", "ইলতুৎমিশ", "বলবন", "আলাউদ্দিন খলজি"], 1, "ইলতুৎমিশ দিল্লি সালতানাতকে সুসংহত করেন; তাঁকে প্রকৃত প্রতিষ্ঠাতা বলা হয়।"], ["তুর্কান-ই-চাহালগানি প্রতিষ্ঠা করেন কে?", "", ["রাজিয়া", "ইলতুৎমিশ", "বলবন", "নাসিরউদ্দিন মাহমুদ"], 1, "চল্লিশজন তুর্কি অভিজাতের দল ইলতুৎমিশ গঠন করেন।"], ["দিল্লির প্রথম নারী সুলতান কে?", "", ["নুরজাহান", "সুলতানা রাজিয়া", "মমতাজ", "জোধা বাই"], 1, "সুলতানা রাজিয়া দিল্লির প্রথম ও একমাত্র নারী সুলতান।"], ["রক্তপাত ও কঠোর নীতি কার শাসনের বৈশিষ্ট্য?", "", ["রাজিয়া", "নাসিরউদ্দিন মাহমুদ", "বলবন", "আলাউদ্দিন খলজি"], 2, "বলবন কঠোর শাসননীতি ও রাজকীয় কর্তৃত্ব প্রতিষ্ঠার জন্য পরিচিত।"], ["বাজার নিয়ন্ত্রণনীতি চালু করেন কে?", "", ["জালালউদ্দিন খলজি", "আলাউদ্দিন খলজি", "ইলতুৎমিশ", "ফিরোজ শাহ"], 1, "আলাউদ্দিন খলজি বাজারদর ও পণ্যের সরবরাহ নিয়ন্ত্রণের ব্যবস্থা নেন।"], ["দিওয়ান-ই-কোহি প্রতিষ্ঠা করেন কে?", "", ["গিয়াসউদ্দিন তুঘলক", "মুহাম্মদ বিন তুঘলক", "ফিরোজ শাহ তুঘলক", "ইব্রাহিম লোদি"], 1, "মুহাম্মদ বিন তুঘলক কৃষির উন্নয়নের জন্য দিওয়ান-ই-কোহি প্রতিষ্ঠা করেন।"], ["দিল্লি থেকে দৌলতাবাদে রাজধানী স্থানান্তরের উদ্যোগ নেন কে?", "", ["আলাউদ্দিন খলজি", "মুহাম্মদ বিন তুঘলক", "ফিরোজ শাহ তুঘলক", "বাহলুল লোদি"], 1, "রাজধানী স্থানান্তরের উদ্যোগ মুহাম্মদ বিন তুঘলকের সঙ্গে যুক্ত।"], ["দিল্লি সালতানাতের শেষ রাজবংশ কোনটি?", "", ["সৈয়দ", "খলজি", "তুঘলক", "লোদি"], 3, "লোদি বংশ ছিল দিল্লি সালতানাতের শেষ রাজবংশ।"], ["প্রথম পানিপথের যুদ্ধে বাবর কাকে পরাজিত করেন?", "", ["সিকান্দার লোদি", "ইব্রাহিম লোদি", "বাহলুল লোদি", "আলম শাহ"], 1, "১৫২৬ খ্রিষ্টাব্দে বাবর ইব্রাহিম লোদিকে পরাজিত করেন।"]];
+let set=[],cur=0,ans={},streak=0;
+const quiz=$('#quiz');
+function start(list){set=list;cur=0;ans={};streak=0;show()}
+function inRun(){return !!quiz.querySelector('.qcard,.result')}
+function intro(){const best=store.get('ax-ms-best');quiz.innerHTML=`<div class="start"><h3>${bn(Q.length)}টি গুরুত্বপূর্ণ প্রশ্ন</h3><p class="soft">${best!=null?`তোমার সেরা স্কোর: ${bn(best)}/${bn(Q.length)}`:'তাড়াহুড়ো নেই। ব্যাখ্যা পড়ে পড়ে এগোও।'}</p><p style="margin-top:18px"><button class="btn" id="go">প্র্যাকটিস শুরু</button> <button class="btn alt" id="mix">এলোমেলো ক্রমে</button>${set.length&&Object.keys(ans).length<set.length?' <button class="btn alt" id="resume">আগেরটা চালিয়ে যাও</button>':''}</p></div>`;
+if($('#resume'))$('#resume').onclick=show;$('#go').onclick=()=>start(Q.map((_,i)=>i));$('#mix').onclick=()=>{const a=Q.map((_,i)=>i);for(let i=a.length-1;i;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}start(a)}}
+function show(){const id=set[cur],[q,s,o,a,x]=Q[id],p=ans[id],has=p!==undefined;
+const right=set.filter(i=>ans[i]===Q[i][3]).length;
+quiz.innerHTML=`<div class="meta"><span>প্রশ্ন ${bn(cur+1)}/${bn(set.length)}</span><span>সঠিক ${bn(right)}${streak>1?` · টানা ${bn(streak)} 🔥`:''}</span></div>
+<div class="dots" style="grid-template-columns:repeat(${set.length},1fr)">${set.map((i,n)=>`<i class="${ans[i]===undefined?'':ans[i]===Q[i][3]?'ok':'no'} ${n==cur?'cur':''}"></i>`).join('')}</div>
+<div class="qcard">${s?`<span class="src">${s}</span>`:''}<h3>${q}</h3>
+${o.map((t,i)=>`<button class="opt ${has?(i==a?'ok':i==p?'no':''):''}" data-i="${i}" ${has?'disabled':''}><k>${L[i]}</k><span>${t}</span><span class="mk">${has?(i==a?'✓':i==p?'✗':''):''}</span></button>`).join('')}
+${has?`<div class="fb"><strong class="${p==a?'g':'r'}">${p==a?'ঠিক হয়েছে!':'ভুল হয়েছে'}</strong><b>সঠিক উত্তর: ${L[a]}. ${o[a]}</b><p>${x}</p></div>`:''}
+<div class="nav"><button class="btn alt" id="prev" ${cur?'':'disabled'}>আগেরটি</button><button class="btn" id="next" ${has?'':'disabled'}>${cur==set.length-1?'ফলাফল দেখো':'পরের প্রশ্ন'}</button></div></div>`;
+quiz.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[id]=+b.dataset.i;if(ans[id]===a){streak++;burst(b)}else{streak=0;navigator.vibrate&&navigator.vibrate(80)}show();const card=quiz.querySelector('.qcard');card.style.animation='none';quiz.querySelector('.fb').scrollIntoView({block:'nearest',behavior:'smooth'})});
+$('#prev').onclick=()=>{cur--;show()};
+$('#next').onclick=()=>{if(cur<set.length-1){cur++;show();quiz.scrollIntoView({behavior:'smooth'})}else finish()}}
+function finish(){const wrong=set.filter(i=>ans[i]!==Q[i][3]),sc=set.length-wrong.length;mark(5);
+if(set.length==Q.length)store.set('ax-ms-best',Math.max(sc,store.get('ax-ms-best')||0));
+quiz.innerHTML=`<div class="result"><div class="big">${bn(sc)}/${bn(set.length)}</div><h3>${wrong.length==0?'অসাধারণ! সব ঠিক।':sc/set.length>=.7?'দারুণ! ভুলগুলো আরেকবার দেখে নাও।':'আরেকবার রিভিশন দিলে আরও ভালো হবে।'}</h3><p style="margin-top:14px">${wrong.length?'<button class="btn" id="redo">ভুলগুলো আবার</button>':''}<button class="btn alt" id="again">নতুন করে শুরু</button></p></div>`;
+if(wrong.length)$('#redo').onclick=()=>start(wrong);$('#again').onclick=intro;quiz.scrollIntoView({behavior:'smooth'})}
+function burst(el){if(still)return;const r=el.getBoundingClientRect();for(let i=0;i<22;i++){const s=document.createElement('i');s.className='spark';s.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/2}px;background:${['#f6c662','#36d6a4','#e8734a','#fff'][i%4]}`;document.body.append(s);s.animate([{transform:'none',opacity:1},{transform:`translate(${(Math.random()-.5)*300}px,${(Math.random()-.7)*220}px) rotate3d(1,1,1,${Math.random()*700}deg)`,opacity:0}],{duration:900,easing:'cubic-bezier(.1,.8,.3,1)'}).onfinish=()=>s.remove()}}
+intro();
+
+/* sound effects (made in the browser, no audio files) */
+let ac,mute=!!store.get('ax-mute');
+function tone(list,type='sine'){if(mute)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();list.forEach(([f,t,d])=>{const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(.18,s+.015);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d+.02)})}catch(e){}}
+const sb=$('#snd'),paint=()=>{sb.textContent=mute?'🔇':'🔊';sb.setAttribute('aria-pressed',!mute)};paint();
+sb.onclick=()=>{mute=!mute;store.set('ax-mute',mute);paint();tone([[660,0,.12]])};
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t||t===sb)return;
+ if(t.classList.contains('opt')){const r=quiz.querySelector('.fb strong');if(r)r.classList.contains('g')?tone([[523,0,.14],[659,.1,.14],[784,.2,.28]]):tone([[220,0,.18],[165,.14,.3]],'triangle')}
+ else if(t.classList.contains('flip'))tone([[420,0,.07],[620,.05,.09]],'triangle');
+ else tone([[520,0,.06]])},false);
+</script></body></html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141a4a">
+<title>উপমহাদেশে ইংরেজ শাসন | ACADEX GK Weapon</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1338;--deep:#171d52;--panel:#20286a;--edge:#3b449a;--text:#eeecff;--soft:#b3b4e6;--clay:#e8734a;--clay2:#a8432a;--gold:#f6c662;--gold2:#b98526;--jade:#36d6a4;--rose:#ff5f7e;--m-sea:#14376b;--m-ind:#3b4a86;--m-oth:#2c356b;--m-bd:#1f9276;--m-bdline:#b9ffe6;--m-line:#8e9be0;--m-riv:#7fd8ff;--m-text:#fff;--m-edge:#0c2450;--m-edge2:#07112c;--head:"Tiro Bangla","Noto Serif Bengali",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(120% 60% at 80% 0,#35287a 0,transparent 60%),radial-gradient(90% 50% at 0 45%,#163d6e 0,transparent 60%),var(--ink);color:var(--text);font-family:"Hind Siliguri","Noto Sans Bengali","Nirmala UI",system-ui,sans-serif;line-height:1.7;min-height:100vh;padding-bottom:96px;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.3}
+h2{font-size:clamp(1.7rem,6vw,2.3rem);margin:8px 0 6px}
+h3{font-size:1.3rem}
+.soft{color:var(--soft)}
+/* header */
+.top{display:flex;align-items:center;gap:10px;padding:16px 0}
+.top b{letter-spacing:.14em;font-size:1.05rem}.top small{display:block;color:var(--soft);font-size:.72rem;line-height:1.2}
+.goback{padding:6px 12px;border-radius:12px;font-weight:700;background:var(--panel);box-shadow:0 4px 0 var(--m-edge2)}.goback[hidden]{display:none}.ring{margin-left:auto;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) var(--p,0%),#2b327a 0);font-size:.72rem;font-weight:700}
+.ring span{width:36px;height:36px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:12px;padding:14px 0 26px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.9rem);text-shadow:0 2px 0 #6b3fa0,0 4px 0 #4a2c7d,0 10px 24px #0008}
+.hero p{margin-top:12px;color:var(--soft);max-width:46ch}
+.stage{text-align:center;cursor:pointer;width:100%}
+.stage svg{height:270px;max-width:100%;overflow:visible}
+.hs{fill:#8f3521}.ht{fill:#e8734a;stroke:#ffd9a0;stroke-width:4;stroke-linejoin:round}
+.hd circle{fill:#fff3c4;opacity:.55;transition:.3s}.hd g.on circle{opacity:1;fill:#fff}
+.hd .wave{fill:none;stroke:#fff;stroke-width:5;opacity:0}.hd g.on .wave{animation:wave 1.4s ease-out infinite}
+@keyframes wave{0%{r:12px;opacity:1}100%{r:60px;opacity:0}}
+.hname{display:block;font:400 2.1rem/1.3 var(--head);margin-top:6px}.hplace{display:block;color:var(--soft);font-size:.95rem;min-height:1.7em}
+/* panels */
+.panel{display:none}.panel.on{display:block;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:perspective(900px) rotateX(-8deg) translateY(18px)}}
+.sec{margin:28px 0}
+/* 3d buttons */
+.btn{display:inline-block;padding:12px 22px;border-radius:14px;font-weight:700;background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 6px 0 var(--gold2),0 12px 20px #0006;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--gold2)}
+.btn.alt{background:var(--panel);color:var(--text);box-shadow:0 6px 0 #11163f,inset 0 0 0 1px var(--edge)}
+.btn:disabled{opacity:.4;cursor:default}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.flip{perspective:900px;text-align:left;display:block;width:100%}
+.flip>span{display:grid;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.flip.on>span{transform:rotateY(180deg)}
+.side{grid-area:1/1;border-radius:20px;padding:20px;min-height:185px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 0 #0b0e2c,0 18px 30px #0005}
+.front{background:linear-gradient(145deg,var(--c1),var(--c2));justify-content:space-between}
+.front em{font-style:normal;font-family:var(--head);font-size:1.9rem;line-height:1.3}
+.back{background:#f5f1ff;color:#191c48;transform:rotateY(180deg);justify-content:center}
+.note{border-radius:18px;background:var(--deep);border:1px solid var(--edge);padding:16px 18px;margin:16px 0}
+.note.gold{background:linear-gradient(135deg,#4a3566,#2a2a6b);border-color:var(--gold2)}
+/* map */
+.mapbox{perspective:1200px;padding:18px 8% 34px;touch-action:pan-y;user-select:none}
+.map{position:relative;width:100%;max-width:470px;margin:auto;aspect-ratio:586/640;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateZ(var(--rz));transition:transform .5s}
+.drag .map{transition:none}
+#svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px;overflow:hidden;font-family:"Hind Siliguri",sans-serif}
+.land{position:absolute;inset:0;border-radius:18px}.under{transform:translateZ(-12px);background:var(--m-edge)}.under2{transform:translateZ(-24px);background:var(--m-edge2);box-shadow:0 30px 45px #0008}
+.sea{fill:var(--m-sea)}.ind{fill:var(--m-ind);stroke:var(--m-line);stroke-width:1.5}.oth{fill:var(--m-oth);stroke:var(--m-line)}.bd{fill:var(--m-bd);stroke:var(--m-bdline);stroke-width:3;stroke-linejoin:round}
+.riv{fill:none;stroke:var(--m-riv);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.blob{fill:#ffcc4d;fill-opacity:.5;stroke:#ffe39a;stroke-width:3;stroke-dasharray:8 6}
+.cn{fill:var(--m-text);font-size:19px;opacity:.75}.cn.sm{font-size:15px}.city{fill:var(--m-text);font-size:16px;font-weight:600}.ct{fill:var(--m-text)}
+.pin{position:absolute;pointer-events:none;transform-style:preserve-3d;width:0;height:0}
+.pin button{pointer-events:auto;position:absolute;left:0;bottom:0;transform-origin:50% 100%;transform:translateX(-50%) rotateZ(var(--urz,8deg)) rotateX(var(--urx,-42deg));display:flex;flex-direction:column;align-items:center;transition:transform .3s}
+.pin b{white-space:nowrap;font-weight:700;font-size:.76rem;background:#f5f1ff;color:#191c48;padding:2px 10px;border-radius:9px;box-shadow:0 3px 0 #9d97cc}
+.pin s{width:4px;height:var(--h,8px);background:linear-gradient(var(--clay),var(--clay2));transition:height .3s}
+.pin.on b{background:var(--gold);box-shadow:0 3px 0 var(--gold2),0 0 22px var(--gold)}
+.pin.on s{height:30px;background:var(--gold)}
+.pin.on{z-index:3}
+.info{scroll-margin-bottom:100px;border-radius:20px;background:linear-gradient(145deg,#2b347f,#1a205a);border:1px solid var(--edge);padding:18px 20px;box-shadow:0 8px 0 #0b0e2c;min-height:170px}
+.info h3{color:var(--gold);font-size:1.7rem}
+.info dt{font-size:.8rem;color:var(--soft);margin-top:8px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tools .btn{padding:7px 15px;font-size:.88rem}
+details{margin-top:18px;background:var(--deep);border:1px solid var(--edge);border-radius:16px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700}
+.row{padding:12px 0;border-top:1px solid var(--edge)}.row:first-of-type{margin-top:10px}.row b{color:var(--gold)}
+/* sites */
+.tilt{transform-style:preserve-3d;transition:transform .15s;border-radius:22px;padding:22px;box-shadow:0 10px 0 #0b0e2c,0 24px 36px #0006;background:linear-gradient(145deg,var(--c1),var(--c2))}
+.tilt h3{font-size:1.8rem;transform:translateZ(35px)}.tilt p{transform:translateZ(18px);margin-top:6px}
+.time{border-left:3px solid var(--gold2);padding-left:20px;margin-left:6px}
+.time>div{position:relative;margin:20px 0}
+.time>div:before{content:"";position:absolute;left:-28px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--ink)}
+/* quiz */
+.start,.qcard,.result{border-radius:26px;background:linear-gradient(160deg,#2c357f,#1a2059);border:1px solid var(--edge);padding:22px 18px;box-shadow:0 10px 0 #0b0e2c,0 30px 45px #0007;margin-bottom:22px}
+.meta{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.92rem;margin-bottom:10px}
+.dots{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-bottom:18px}
+.dots i{height:7px;border-radius:5px;background:#10154a}.dots i.ok{background:var(--jade)}.dots i.no{background:var(--rose)}.dots i.cur{box-shadow:0 0 0 2px var(--gold)}
+.qcard{animation:deal .45s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes deal{from{opacity:0;transform:perspective(900px) rotateY(16deg) translateX(30px)}}
+.src{display:inline-block;font-size:.78rem;color:var(--gold);border:1px solid var(--gold2);border-radius:20px;padding:1px 11px}
+.qcard h3{font-size:1.35rem;margin:12px 0 18px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;margin-bottom:12px;border-radius:15px;background:#343d8e;box-shadow:0 5px 0 #171c52;font-weight:600;transition:transform .12s,background .2s}
+.opt:not(:disabled):hover{transform:translateY(-2px);background:#404aa3}
+.opt:not(:disabled):active{transform:translateY(4px);box-shadow:0 1px 0 #171c52}
+.opt:disabled{cursor:default}
+.opt k{flex:none;width:30px;height:30px;border-radius:9px;background:#161b50;display:grid;place-items:center}
+.opt.ok{background:#12825f;box-shadow:0 5px 0 #08503a}.opt.no{background:#b02a55;box-shadow:0 5px 0 #6e1433;animation:shake .4s}
+.opt .mk{margin-left:auto}
+@keyframes shake{25%{transform:translateX(-8px)}60%{transform:translateX(7px)}}
+.fb{scroll-margin-bottom:100px;border-radius:16px;padding:14px 16px;margin:6px 0 16px;background:#f5f1ff;color:#191c48;animation:in .4s}
+.fb strong{font-size:1.15rem;display:block}.fb .g{color:#0b7554}.fb .r{color:#b21e48}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.result{text-align:center}.big{font-family:var(--head);font-size:4rem;color:var(--gold);text-shadow:0 5px 0 var(--gold2),0 14px 22px #0007}
+.result .btn{margin:8px 4px}
+.spark{position:fixed;width:9px;height:14px;pointer-events:none;z-index:40}
+/* dock */
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:min(94%,520px);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:7px;border-radius:22px;background:#0b0e2cee;border:1px solid var(--edge);box-shadow:0 14px 30px #000a;z-index:30}
+.dock button{padding:9px 2px;border-radius:15px;font-weight:600;font-size:.9rem;color:var(--soft)}
+.dock button.on{background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 4px 0 var(--gold2)}
+footer{text-align:center;color:var(--soft);font-size:.8rem;padding:30px 0 10px}
+@media(max-width:620px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--ink:#e9f1fb;--deep:#fff;--panel:#fff;--edge:#c9d8ee;--text:#14213f;--soft:#52627f;--gold:#ffbf3c;--gold2:#c4850c;--jade:#10a574;--rose:#e0365f;--m-sea:#9fd3f5;--m-ind:#f4e3bd;--m-oth:#e3d8c4;--m-bd:#54c690;--m-bdline:#0d5e3f;--m-line:#a89263;--m-riv:#2388d8;--m-text:#10213a;--m-edge:#4b8fc0;--m-edge2:#2d628c}
+body{background:linear-gradient(#cfe3ff,#eef4fc 420px,#f7f4ff);padding-bottom:30px}
+.hero h1{text-shadow:0 2px 0 #b7c9ee,0 4px 0 #9cb2e2,0 12px 20px #1a337044}
+.hub{display:grid;grid-template-columns:1fr 1fr;gap:18px;perspective:900px;padding:8px 2px 24px}
+.tile{min-height:165px;border-radius:26px;padding:18px;text-align:left;color:#fff;background:linear-gradient(150deg,var(--c1),var(--c2));display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 12px 0 var(--c2),0 26px 30px #1b2b5a44;transform:rotateX(14deg);transition:transform .25s}
+.tile:hover{transform:rotateX(0) translateY(-6px)}.tile:active{transform:translateY(8px);box-shadow:0 3px 0 var(--c2)}
+.tile em{font:400 1.45rem/1.35 var(--head)}.tile small{opacity:.9}
+body:not([data-view=home]) .hero{display:none}
+.ring{background:conic-gradient(#6d4aff var(--p,0%),#cfdaf0 0)}.ring span{background:#fff}
+.note.gold{background:#fff5d8}
+.info,.start,.qcard,.result{background:#fff;box-shadow:0 10px 0 #c3d3ec,0 24px 34px #1b2b5a22}.info h3,.row b,.big{color:#4b2fd0}.big{text-shadow:0 4px 0 #cfc4ff}
+.btn.alt{box-shadow:0 6px 0 #bccbe6,inset 0 0 0 1px var(--edge)}.goback{box-shadow:0 4px 0 #bccbe6}
+.opt{background:#eef2fd;box-shadow:0 5px 0 #c3d0ee}.opt:not(:disabled):hover{background:#e2e9fd}.opt k{background:#fff}.opt.ok{color:#fff}.opt.no{color:#fff}.opt.ok k,.opt.no k{color:#14213f}
+.dots i{background:#d3ddf2}.src{color:#7a5200}.fb{background:#f1edff}.meta{color:var(--text)}
+.flips{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding:26px 14% 34px;perspective:900px}
+.flip{flex:0 0 100%;scroll-snap-align:center;transform-style:preserve-3d}.side{min-height:260px;box-shadow:0 10px 0 #22305a33,0 20px 30px #1b2b5a33}.front{color:#fff}.back.side,.side.back{background:#fff}
+.tilt{color:#fff}
+.sites{display:grid;grid-template-columns:1fr;gap:26px;margin:22px 0 34px}
+@media(min-width:700px){.sites{grid-template-columns:1fr 1fr}}
+.site{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #c3d3ec,0 20px 34px #1b2b5a22;display:flex;flex-direction:column}
+.site header{display:flex;align-items:center;gap:14px;padding:18px 20px;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.site header svg{flex:none;width:86px;height:118px;overflow:visible}
+.site header path{fill:#ffffff38;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.site header circle{fill:#ffdf6b;stroke:#fff;stroke-width:8}
+.site header .wave{fill:none;stroke:#ffdf6b;animation:wave 1.8s ease-out infinite}
+.site h3{font-size:1.75rem}.site header p{opacity:.9}
+.site dl{padding:6px 20px 14px}.site dl div{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:11px 0;border-top:1px solid #e3eaf7}
+.site dl div:first-child{border:0}.site dt{color:var(--soft);font-size:.9rem}.site dd{font-weight:600}
+
+.tile.wide{grid-column:1/-1;min-height:120px}
+.chain{display:block;width:100%;text-align:center;perspective:800px;padding:8px 0}
+.chain i{display:block;font-style:normal;font-weight:600;margin:0 auto 7px;padding:5px 10px;border-radius:12px;width:58%;color:#fff;background:var(--c);box-shadow:0 5px 0 #0003;opacity:.45;transform:rotateX(14deg);transition:.35s}
+.chain i.on{width:86%;opacity:1;font-size:1.3rem;box-shadow:0 8px 0 #0003,0 14px 24px var(--c)}
+.chain span{display:block;margin-top:12px;color:var(--soft);min-height:3.4em}
+.cards{display:grid;gap:18px;margin:18px 0 28px}@media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+.rc{background:#fff;border-radius:22px;padding:16px 18px;box-shadow:0 7px 0 #c3d3ec,0 16px 28px #1b2b5a1c;border-top:6px solid var(--c)}
+.rc h3{font-size:1.35rem}.rc small{display:inline-block;background:#eef2fd;border-radius:20px;padding:0 10px;color:var(--soft);font-weight:600}.rc p{margin-top:6px}
+.seq{display:flex;flex-wrap:wrap;gap:12px 9px;margin:14px 0 26px;counter-reset:s}
+.seq span{counter-increment:s;background:#fff;border-radius:12px;padding:5px 12px;font-weight:600;box-shadow:0 5px 0 var(--c)}
+.seq span:before{content:counter(s,bengali) ". ";color:var(--soft)}
+.sub{margin:24px 0 4px}.sec-title{color:var(--c)}
+.note.gold{margin:20px 0}
+.panel>.btn{margin-top:8px}
+.site header div{min-width:0}
+
+.chain button[aria-pressed]{display:block;width:74%;margin:0 auto 11px;padding:8px;border-radius:13px;font-weight:700;font-size:1.05rem;color:#fff;background:var(--c);box-shadow:0 7px 0 color-mix(in srgb,var(--c),#000 35%);transition:transform .12s,box-shadow .12s,width .25s}
+.chain button[aria-pressed]:active,.chain button[aria-pressed=true]{transform:translateY(6px);box-shadow:0 1px 0 color-mix(in srgb,var(--c),#000 35%),0 0 0 4px #fff,0 0 0 7px var(--c)}
+.chain button[aria-pressed=true]{width:92%;font-size:1.25rem}
+.kings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 18px}
+.kings div{background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 5px 0 var(--k);text-align:center}
+.kings small{display:block;color:var(--soft);font-weight:600}.kings b{font:400 1.25rem/1.4 var(--head)}.kings em{display:block;font-style:normal;font-size:.8rem;color:var(--soft);line-height:1.5}
+.kings .top1{grid-column:1/-1;background:linear-gradient(135deg,#ffe08a,#ffbf3c);box-shadow:0 6px 0 #c4850c}.kings .top1 *{color:#2a1a05}.kings .top1 b{font-size:1.6rem}
+.seq span[data-tag]{background:#fff3cc}.seq span[data-tag]:after{content:attr(data-tag);display:inline-block;margin-left:7px;font-size:.72rem;background:var(--c);color:#fff;border-radius:20px;padding:0 8px}
+
+.panel .flips{display:flex;margin:4px -16px 0;padding:14px 11% 26px}
+.flips .side{min-height:250px;text-align:center;justify-content:center;gap:12px}
+.flips .front{background:linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c),#000 45%));color:#fff}
+.flips .front em{font:400 2rem/1.35 var(--head)}.flips .back{background:#fff;border:3px solid var(--c);font-size:1.08rem}
+.deckbar{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 30px}.deckbar .btn{padding:8px 18px}.deckbar b{min-width:64px;text-align:center}
+.deckbar[hidden]{display:none}.seq span:before{content:none}.panel .flips{position:relative}
+.snd{margin-left:auto;width:42px;height:42px;border-radius:13px;background:#fff;box-shadow:0 4px 0 #bccbe6;font-size:1.2rem}.snd+.ring{margin-left:0}
+.all{display:none;margin:14px 0}.all.on{display:block}.all p{background:#fff;border-radius:12px;padding:9px 14px;margin-bottom:8px}.all b{display:block;color:#4b2fd0}
+.top{flex-wrap:nowrap}.goback{white-space:nowrap}body:not([data-view=home]) .top small{display:none}
+.etabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px}.etabs button{font:inherit;line-height:1.35;padding:10px 4px;border:0;border-radius:14px;background:#fff;color:#1b2547;box-shadow:0 5px 0 #c6d3ee;cursor:pointer}.etabs button[aria-pressed=true]{background:#26337a;color:#fff;box-shadow:0 2px 0 #121a47;transform:translateY(3px)}.etabs small{display:block;opacity:.75}.jumps{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}</style></head>
+<body><div class="wrap"><header class="top"><button id="back" class="goback" hidden aria-label="আগের পাতায় ফিরে যাও">‹ ফিরে যাও</button><svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="#f6c662" stroke-width="1.6"><ellipse cx="24" cy="15" rx="13" ry="5"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(60 24 15)"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(120 24 15)"/></g><circle cx="24" cy="15" r="3" fill="#e8734a"/><path d="M5 30q10-4 19 3 9-7 19-3v11q-10-3-19 3-9-6-19-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M24 33v11" stroke="currentColor" stroke-width="2"/></svg><div><b>ACADEX</b><small>GK Weapon</small></div><button class="snd" id="snd" aria-label="সাউন্ড চালু বা বন্ধ">🔊</button><div class="ring" id="ring"><span id="pct">০%</span></div></header>
+<section class="hero"><div><h1>উপমহাদেশে ইংরেজ শাসন</h1><p>বণিকের আগমন থেকে ১৯৪৭: শাসক, আইন, বিদ্রোহ, আন্দোলন আর সাল।</p></div><div class="chain" id="chain"><button style="--c:#d9622b" aria-pressed="false">বণিকদের আগমন</button><button style="--c:#0e9f8a" aria-pressed="false">কোম্পানি শাসন</button><button style="--c:#2f7de0" aria-pressed="false">ব্রিটিশ রাজ</button><button style="--c:#8a6a14" aria-pressed="false">স্বাধীনতার আন্দোলন</button><span id="fact" aria-live="polite">যে পর্ব দেখতে চাও, সেটায় ট্যাপ করো</span><button class="btn" id="open" hidden></button></div></section>
+<main><section class="panel" id="home"><div class="hub"><button class="tile" data-go="p0" style="--c1:#d9622b;--c2:color-mix(in srgb,#d9622b,#000 35%)"><em>ইউরোপীয় আগমন</em><small>১৪৯৮–১৬৬৪</small></button><button class="tile" data-go="p1" style="--c1:#0e9f8a;--c2:color-mix(in srgb,#0e9f8a,#000 35%)"><em>কোম্পানি শাসন</em><small>১৬০০–১৮৫৮</small></button><button class="tile" data-go="p2" style="--c1:#2f7de0;--c2:color-mix(in srgb,#2f7de0,#000 35%)"><em>গভর্নর ও ভাইসরয়</em><small>কে কী করেন</small></button><button class="tile" data-go="p3" style="--c1:#6d4aff;--c2:color-mix(in srgb,#6d4aff,#000 35%)"><em>আইন ও সংস্কার</em><small>১৭৭৩–১৯৩৫</small></button><button class="tile" data-go="p4" style="--c1:#b0471f;--c2:color-mix(in srgb,#b0471f,#000 35%)"><em>বিদ্রোহ</em><small>কৃষক ও আঞ্চলিক</small></button><button class="tile" data-go="p5" style="--c1:#8a6a14;--c2:color-mix(in srgb,#8a6a14,#000 35%)"><em>রাজনৈতিক আন্দোলন</em><small>১৮৮৫–১৯৪২</small></button><button class="tile" data-go="p6" style="--c1:#d9567f;--c2:color-mix(in srgb,#d9567f,#000 35%)"><em>রিভিশন কার্ড</em><small>উল্টে মিলাও</small></button><button class="tile" data-go="p7" style="--c1:#e83e7a;--c2:color-mix(in srgb,#e83e7a,#000 35%)"><em>MCQ প্র্যাকটিস</em><small>মেডিকেল, বিসিএস, ভার্সিটি</small></button></div></section><section class="panel" id="p0" style="--c:#d9622b"><h2 class="sec-title">ইউরোপীয়দের আগমন</h2><p>সমুদ্রপথে বাণিজ্য করতে ইউরোপীয় শক্তিগুলো ধাপে ধাপে উপমহাদেশে আসে। সবার আগে পর্তুগিজরা।</p><div class="cards" style="--c:#d9622b"><article class="rc"><h3>পর্তুগিজ</h3><small>১৪৯৮</small><p>ভাস্কো দা গামা কালিকটে পৌঁছান।</p></article><article class="rc"><h3>ডাচ</h3><small>১৬০২</small><p>ডাচ ইস্ট ইন্ডিয়া কোম্পানি প্রতিষ্ঠা।</p></article><article class="rc"><h3>ইংরেজ</h3><small>১৬০০</small><p>ইস্ট ইন্ডিয়া কোম্পানির রাজকীয় সনদ।</p></article><article class="rc"><h3>ডেনিশ</h3><small>১৬১৬</small><p>ডেনিশ ইস্ট ইন্ডিয়া কোম্পানি প্রতিষ্ঠা।</p></article><article class="rc"><h3>ফরাসি</h3><small>১৬৬৪</small><p>ফরাসি ইস্ট ইন্ডিয়া কোম্পানি প্রতিষ্ঠা।</p></article></div><h3 class="sub">বাংলায় বাণিজ্যকেন্দ্র</h3><div class="cards" style="--c:#d9622b"><article class="rc"><h3>পর্তুগিজ</h3><small>চট্টগ্রাম, হুগলি</small><p>১৪৯৮ সালে ভাস্কো দা গামার আগমন</p></article><article class="rc"><h3>ডাচ</h3><small>চুঁচুড়া</small><p>১৭শ শতকে বাণিজ্য বিস্তার</p></article><article class="rc"><h3>ইংরেজ</h3><small>হুগলি, কলকাতা</small><p>১৬০০ কোম্পানির সনদ; ১৬০৮ হকিন্সের আগমন</p></article><article class="rc"><h3>ডেনিশ</h3><small>শ্রীরামপুর</small><p>১৭শ শতকে বাণিজ্যকেন্দ্র</p></article><article class="rc"><h3>ফরাসি</h3><small>চন্দননগর</small><p>১৬৬৪ কোম্পানি প্রতিষ্ঠা</p></article></div><div class="note gold">১৪৯৮ ভাস্কো দা গামা, ১৬০০ কোম্পানির সনদ, ১৬০৮ হকিন্সের আগমন। তিনটি আলাদা ঘটনা।</div><button class="btn" data-next="1">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p1" style="--c:#0e9f8a"><h2 class="sec-title">কোম্পানি থেকে ব্রিটিশ শাসন</h2><p>বাণিজ্যের সনদ থেকে ব্রিটিশ রাজ, ধাপে ধাপে।</p><div class="cards" style="--c:#0e9f8a"><article class="rc"><h3>১৬০০</h3><p>রানি প্রথম এলিজাবেথ ইস্ট ইন্ডিয়া কোম্পানিকে বাণিজ্যের সনদ দেন।</p></article><article class="rc"><h3>১৬০৮</h3><p>ক্যাপ্টেন উইলিয়াম হকিন্সের সুরাটে আগমন।</p></article><article class="rc"><h3>১৬১৩</h3><p>সুরাটে ইংরেজদের স্থায়ী বাণিজ্যকুঠি স্থাপনের অনুমতি।</p></article><article class="rc"><h3>১৭৫৭</h3><p>পলাশীর যুদ্ধ; বাংলায় কোম্পানির রাজনৈতিক কর্তৃত্বের পথ সুগম।</p></article><article class="rc"><h3>১৭৬৪</h3><p>বক্সারের যুদ্ধ।</p></article><article class="rc"><h3>১৭৬৫</h3><p>বাংলা, বিহার ও উড়িষ্যার দেওয়ানি লাভ।</p></article><article class="rc"><h3>১৭৭৩</h3><p>রেগুলেটিং অ্যাক্ট; বাংলার গভর্নরকে গভর্নর-জেনারেল করা হয়।</p></article><article class="rc"><h3>১৮৫৭</h3><p>সিপাহি বিদ্রোহ / মহাবিদ্রোহ।</p></article><article class="rc"><h3>১৮৫৮</h3><p>কোম্পানি শাসনের অবসান; ব্রিটিশ রাজশাসনের সূচনা।</p></article></div><div class="note gold">১৭৫৭ পলাশী → ১৭৬৪ বক্সার → ১৭৬৫ দেওয়ানি → ১৮৫৭ বিদ্রোহ → ১৮৫৮ ব্রিটিশ রাজ।</div><button class="btn" data-next="2">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p2" style="--c:#2f7de0"><h2 class="sec-title">গভর্নর-জেনারেল ও ভাইসরয়</h2><div class="kings" style="--k:#2f7de0"><div class="top1"><small>মনে রাখার মতো ভাইসরয়</small><b>লর্ড রিপন</b><em>স্থানীয় স্বায়ত্তশাসনের জনক</em></div><div><small>প্রথম গভর্নর-জেনারেল</small><b>ওয়ারেন হেস্টিংস</b><em>১৭৭৩–১৭৮৫</em></div><div><small>শেষ ভাইসরয়</small><b>লর্ড মাউন্টব্যাটেন</b><em>১৯৪৭</em></div></div><div class="cards" style="--c:#2f7de0"><article class="rc"><h3>ওয়ারেন হেস্টিংস</h3><small>১৭৭৩–১৭৮৫</small><p>বাংলার প্রথম গভর্নর-জেনারেল; বিচার ও রাজস্ব সংস্কার।</p></article><article class="rc"><h3>লর্ড কর্নওয়ালিস</h3><small>১৭৮৬–১৭৯৩</small><p>চিরস্থায়ী বন্দোবস্ত (১৭৯৩); পুলিশ ও প্রশাসনিক সংস্কার।</p></article><article class="rc"><h3>লর্ড ওয়েলেসলি</h3><small>১৭৯৮–১৮০৫</small><p>অধীনতামূলক মিত্রতা নীতি।</p></article><article class="rc"><h3>লর্ড উইলিয়াম বেন্টিঙ্ক</h3><small>১৮২৮–১৮৩৫</small><p>১৮২৯ সতীদাহ প্রথা বিলোপ; ইংরেজি শিক্ষানীতির প্রসার।</p></article><article class="rc"><h3>লর্ড ডালহৌসি</h3><small>১৮৪৮–১৮৫৬</small><p>স্বত্ববিলোপ নীতি; রেল, টেলিগ্রাফ ও ডাকব্যবস্থার প্রসার।</p></article><article class="rc"><h3>লর্ড ক্যানিং</h3><small>১৮৫৬–১৮৬২</small><p>শেষ গভর্নর-জেনারেল এবং প্রথম ভাইসরয়।</p></article><article class="rc"><h3>লর্ড রিপন</h3><small>১৮৮০–১৮৮৪</small><p>স্থানীয় স্বায়ত্তশাসনের জনক; ১৮৮২ সালের প্রস্তাব।</p></article><article class="rc"><h3>লর্ড কার্জন</h3><small>১৮৯৯–১৯০৫</small><p>১৯০৫ সালের বঙ্গভঙ্গ।</p></article><article class="rc"><h3>লর্ড মিন্টো দ্বিতীয়</h3><small>১৯০৫–১৯১০</small><p>মর্লে-মিন্টো সংস্কার (১৯০৯)।</p></article><article class="rc"><h3>লর্ড হার্ডিঞ্জ দ্বিতীয়</h3><small>১৯১০–১৯১৬</small><p>১৯১১ বঙ্গভঙ্গ রদ; রাজধানী দিল্লিতে স্থানান্তরের ঘোষণা।</p></article><article class="rc"><h3>লর্ড চেমসফোর্ড</h3><small>১৯১৬–১৯২১</small><p>মন্টেগু-চেমসফোর্ড সংস্কার; ১৯১৯ সালের ভারত শাসন আইন।</p></article><article class="rc"><h3>লর্ড মাউন্টব্যাটেন</h3><small>১৯৪৭</small><p>ব্রিটিশ ভারতের শেষ ভাইসরয়।</p></article></div><div class="note gold">বাংলার প্রথম গভর্নর-জেনারেল ওয়ারেন হেস্টিংস, ভারতের প্রথম গভর্নর-জেনারেল লর্ড উইলিয়াম বেন্টিঙ্ক।</div><button class="btn" data-next="3">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p3" style="--c:#6d4aff"><h2 class="sec-title">আইন ও সংস্কার</h2><div class="cards" style="--c:#6d4aff"><article class="rc"><h3>১৭৭৩</h3><small>রেগুলেটিং অ্যাক্ট</small><p>কোম্পানির শাসন নিয়ন্ত্রণে পার্লামেন্টের পদক্ষেপ; বাংলার গভর্নর-জেনারেল পদ সৃষ্টি।</p></article><article class="rc"><h3>১৭৮৪</h3><small>পিটস ইন্ডিয়া অ্যাক্ট</small><p>কোম্পানির রাজনৈতিক কার্যক্রমে ব্রিটিশ সরকারের নিয়ন্ত্রণ বৃদ্ধি।</p></article><article class="rc"><h3>১৭৯৩</h3><small>চিরস্থায়ী বন্দোবস্ত</small><p>লর্ড কর্নওয়ালিস; ভূমি-রাজস্ব স্থায়ী নির্ধারণ।</p></article><article class="rc"><h3>১৮২৯</h3><small>সতীদাহ প্রথা বিলোপ</small><p>লর্ড উইলিয়াম বেন্টিঙ্কের আমলে নিষিদ্ধ।</p></article><article class="rc"><h3>১৮৩৫</h3><small>ইংরেজি শিক্ষানীতি</small><p>ম্যাকলের মিনিটের প্রভাবে ইংরেজি শিক্ষার প্রসার।</p></article><article class="rc"><h3>১৮৫৬</h3><small>বিধবা বিবাহ আইন</small><p>ঈশ্বরচন্দ্র বিদ্যাসাগরের উদ্যোগের সঙ্গে যুক্ত।</p></article><article class="rc"><h3>১৯০৯</h3><small>মর্লে-মিন্টো সংস্কার</small><p>আইন পরিষদ সম্প্রসারণ ও পৃথক নির্বাচকমণ্ডলী।</p></article><article class="rc"><h3>১৯১৯</h3><small>ভারত শাসন আইন</small><p>মন্টেগু-চেমসফোর্ড সংস্কার; প্রদেশে দ্বৈত শাসন।</p></article><article class="rc"><h3>১৯৩৫</h3><small>ভারত শাসন আইন</small><p>প্রাদেশিক স্বায়ত্তশাসন ও ফেডারেশন পরিকল্পনা।</p></article></div><button class="btn" data-next="4">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p4" style="--c:#b0471f"><h2 class="sec-title">বিদ্রোহ ও প্রতিরোধ</h2><p>কৃষক, শ্রমিক ও আঞ্চলিক প্রতিরোধ। কার্ড উল্টে নেতা আর কারণ দেখো।</p><div class="cards" style="--c:#b0471f"><article class="rc"><h3>ফকির-সন্ন্যাসী বিদ্রোহ</h3><p>১৮শ শতকে বাংলায় কোম্পানির শোষণ ও দুর্ভিক্ষ-পরবর্তী পরিস্থিতিতে প্রতিরোধ গড়ে ওঠে। মজনু শাহ ও ভবানী পাঠকের নাম উল্লেখযোগ্য।</p></article><article class="rc"><h3>চাকমা বিদ্রোহ</h3><p>পার্বত্য চট্টগ্রামে কোম্পানির রাজস্ব ও প্রশাসনিক হস্তক্ষেপের বিরুদ্ধে চাকমা জনগোষ্ঠীর প্রতিরোধ।</p></article><article class="rc"><h3>তিতুমীরের বিদ্রোহ</h3><small>১৮৩১</small><p>প্রকৃত নাম সৈয়দ মীর নিসার আলী। বারাসাত অঞ্চলে জমিদার ও নীলকরদের অত্যাচারের বিরুদ্ধে আন্দোলন। নারিকেলবাড়িয়ায় বাঁশের কেল্লা নির্মাণ করেন।</p></article><article class="rc"><h3>ফরায়েজি আন্দোলন</h3><p>প্রবর্তক হাজী শরীয়তুল্লাহ; দুদু মিয়া আন্দোলনকে বিস্তৃত করেন। ধর্মীয় সংস্কারের পাশাপাশি কৃষকদের ওপর অত্যাচারের বিরুদ্ধেও আন্দোলন পরিচালিত হয়।</p></article><article class="rc"><h3>সাঁওতাল বিদ্রোহ</h3><small>১৮৫৫–১৮৫৬</small><p>সিধু ও কানু মুর্মুর নেতৃত্বে সাঁওতালরা ব্রিটিশ শাসন, মহাজন ও জমিদারদের শোষণের বিরুদ্ধে বিদ্রোহ করেন।</p></article><article class="rc"><h3>নীল বিদ্রোহ</h3><small>১৮৫৯–১৮৬০</small><p>জোরপূর্বক নীলচাষের বিরুদ্ধে কৃষকদের আন্দোলন। দীনবন্ধু মিত্রের ‘নীলদর্পণ’ নাটক নীলচাষিদের দুর্দশা তুলে ধরে।</p></article><article class="rc"><h3>পাবনা কৃষক বিদ্রোহ</h3><small>১৮৭৩–১৮৭৬</small><p>জমিদারদের অবৈধ আবওয়াব ও খাজনা বৃদ্ধির বিরুদ্ধে কৃষকদের সংগঠিত প্রতিরোধ।</p></article><article class="rc"><h3>মুন্ডা উলগুলান</h3><small>১৮৯৯–১৯০০</small><p>বীরসা মুন্ডার নেতৃত্বে জমি ও বনসম্পদের অধিকার এবং ঔপনিবেশিক শোষণের বিরুদ্ধে বিদ্রোহ।</p></article><article class="rc"><h3>চট্টগ্রাম অস্ত্রাগার লুণ্ঠন</h3><small>১৯৩০</small><p>মাস্টারদা সূর্য সেনের নেতৃত্বে বিপ্লবীরা চট্টগ্রাম অস্ত্রাগার আক্রমণ করেন। প্রীতিলতা ওয়াদ্দেদার ও কল্পনা দত্তও বিপ্লবী কর্মকাণ্ডে গুরুত্বপূর্ণ ভূমিকা রাখেন।</p></article></div><button class="btn" data-next="5">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p5" style="--c:#8a6a14"><h2 class="sec-title">রাজনৈতিক আন্দোলন</h2><div class="cards" style="--c:#8a6a14"><article class="rc"><h3>ভারতীয় জাতীয় কংগ্রেস</h3><small>১৮৮৫</small><p>এ. ও. হিউমের উদ্যোগ; প্রথম অধিবেশন বোম্বাইয়ে।</p></article><article class="rc"><h3>বঙ্গভঙ্গ</h3><small>১৯০৫</small><p>লর্ড কার্জন; পূর্ববঙ্গ ও আসাম প্রদেশ গঠন।</p></article><article class="rc"><h3>মুসলিম লীগ</h3><small>১৯০৬</small><p>ঢাকায় প্রতিষ্ঠা; নবাব সলিমুল্লাহর ভূমিকা।</p></article><article class="rc"><h3>বঙ্গভঙ্গ রদ</h3><small>১৯১১</small><p>দিল্লি দরবারে ঘোষণা।</p></article><article class="rc"><h3>লখনউ চুক্তি</h3><small>১৯১৬</small><p>কংগ্রেস ও মুসলিম লীগের সমঝোতা।</p></article><article class="rc"><h3>খিলাফত আন্দোলন</h3><small>১৯১৯–১৯২৪</small><p>মুহাম্মদ আলী ও শওকত আলী।</p></article><article class="rc"><h3>অসহযোগ আন্দোলন</h3><small>১৯২০–১৯২২</small><p>মহাত্মা গান্ধী।</p></article><article class="rc"><h3>আইন অমান্য আন্দোলন</h3><small>১৯৩০</small><p>গান্ধীর লবণ সত্যাগ্রহ ও ডান্ডি অভিযান।</p></article><article class="rc"><h3>লাহোর প্রস্তাব</h3><small>১৯৪০</small><p>এ. কে. ফজলুল হক প্রস্তাব উত্থাপন করেন।</p></article><article class="rc"><h3>ভারত ছাড়ো আন্দোলন</h3><small>১৯৪২</small><p>মহাত্মা গান্ধীর ‘Do or Die’ আহ্বান।</p></article></div><h3 class="sub">বাংলার নবজাগরণ ও সমাজ সংস্কার</h3><div class="cards" style="--c:#8a6a14"><article class="rc"><h3>রাজা রামমোহন রায়</h3><p>ব্রাহ্মসমাজ (১৮২৮); সতীদাহ প্রথা বিলোপ আন্দোলন।</p></article><article class="rc"><h3>ঈশ্বরচন্দ্র বিদ্যাসাগর</h3><p>বিধবা বিবাহ, নারীশিক্ষা ও শিক্ষাসংস্কার।</p></article><article class="rc"><h3>বেগম রোকেয়া</h3><p>নারীশিক্ষা; সাখাওয়াত মেমোরিয়াল স্কুল (১৯১১)।</p></article><article class="rc"><h3>নবাব সলিমুল্লাহ</h3><p>ঢাকায় মুসলিম লীগ প্রতিষ্ঠায় গুরুত্বপূর্ণ ভূমিকা।</p></article><article class="rc"><h3>এ. কে. ফজলুল হক</h3><p>লাহোর প্রস্তাব উত্থাপন (১৯৪০)।</p></article><article class="rc"><h3>মহাত্মা গান্ধী</h3><p>অসহযোগ, আইন অমান্য ও ভারত ছাড়ো আন্দোলন।</p></article></div><button class="btn" data-next="6">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p6" style="--c:#d9567f"><h2 class="sec-title">রিভিশন কার্ড</h2><p class="soft">আগে নিজে উত্তর বলো, তারপর কার্ড উল্টে মিলাও।</p><h3 class="sub">কোন আন্দোলনের নেতা কে?</h3><div class="cards" style="--c:#d9567f"><button class="rc rev"><h3>ফকির-সন্ন্যাসী বিদ্রোহ</h3><p><b hidden>মজনু শাহ, ভবানী পাঠক</b></p></button><button class="rc rev"><h3>তিতুমীরের বিদ্রোহ</h3><p><b hidden>সৈয়দ মীর নিসার আলী</b></p></button><button class="rc rev"><h3>ফরায়েজি আন্দোলন</h3><p><b hidden>হাজী শরীয়তুল্লাহ, দুদু মিয়া</b></p></button><button class="rc rev"><h3>সাঁওতাল বিদ্রোহ</h3><p><b hidden>সিধু ও কানু</b></p></button><button class="rc rev"><h3>নীল বিদ্রোহ</h3><p><b hidden>দিগম্বর বিশ্বাস, বিষ্ণুচরণ বিশ্বাসসহ কৃষক নেতৃবৃন্দ</b></p></button><button class="rc rev"><h3>মুন্ডা উলগুলান</h3><p><b hidden>বীরসা মুন্ডা</b></p></button><button class="rc rev"><h3>চট্টগ্রাম অস্ত্রাগার লুণ্ঠন</h3><p><b hidden>মাস্টারদা সূর্য সেন</b></p></button><button class="rc rev"><h3>খিলাফত আন্দোলন</h3><p><b hidden>মুহাম্মদ আলী ও শওকত আলী</b></p></button><button class="rc rev"><h3>ভারত ছাড়ো আন্দোলন</h3><p><b hidden>মহাত্মা গান্ধী</b></p></button></div><h3 class="sub">কোন সালে কী?</h3><div class="cards" style="--c:#d9622b"><button class="rc rev"><h3>১৪৯৮ সাল</h3><p><b hidden>ভাস্কো দা গামার কালিকটে আগমন</b></p></button><button class="rc rev"><h3>১৬০০ সাল</h3><p><b hidden>ইংরেজ ইস্ট ইন্ডিয়া কোম্পানির সনদ</b></p></button><button class="rc rev"><h3>১৭৫৭ সাল</h3><p><b hidden>পলাশীর যুদ্ধ</b></p></button><button class="rc rev"><h3>১৭৬৪ সাল</h3><p><b hidden>বক্সারের যুদ্ধ</b></p></button><button class="rc rev"><h3>১৭৬৫ সাল</h3><p><b hidden>দেওয়ানি লাভ</b></p></button><button class="rc rev"><h3>১৭৭৩ সাল</h3><p><b hidden>রেগুলেটিং অ্যাক্ট</b></p></button><button class="rc rev"><h3>১৭৯৩ সাল</h3><p><b hidden>চিরস্থায়ী বন্দোবস্ত</b></p></button><button class="rc rev"><h3>১৮২৯ সাল</h3><p><b hidden>সতীদাহ প্রথা বিলোপ</b></p></button><button class="rc rev"><h3>১৮৫৫–৫৬ সাল</h3><p><b hidden>সাঁওতাল বিদ্রোহ</b></p></button><button class="rc rev"><h3>১৮৫৭ সাল</h3><p><b hidden>সিপাহি বিদ্রোহ</b></p></button><button class="rc rev"><h3>১৮৫৮ সাল</h3><p><b hidden>ব্রিটিশ রাজশাসনের সূচনা</b></p></button><button class="rc rev"><h3>১৮৮৫ সাল</h3><p><b hidden>কংগ্রেস প্রতিষ্ঠা</b></p></button><button class="rc rev"><h3>১৯০৫ সাল</h3><p><b hidden>বঙ্গভঙ্গ</b></p></button><button class="rc rev"><h3>১৯০৬ সাল</h3><p><b hidden>মুসলিম লীগ প্রতিষ্ঠা</b></p></button><button class="rc rev"><h3>১৯১১ সাল</h3><p><b hidden>বঙ্গভঙ্গ রদ</b></p></button><button class="rc rev"><h3>১৯৪০ সাল</h3><p><b hidden>লাহোর প্রস্তাব</b></p></button><button class="rc rev"><h3>১৯৪২ সাল</h3><p><b hidden>ভারত ছাড়ো আন্দোলন</b></p></button><button class="rc rev"><h3>১৯৪৭ সাল</h3><p><b hidden>ব্রিটিশ শাসনের অবসান ও দেশভাগ</b></p></button></div><button class="btn alt" id="showall">সব উত্তর একসাথে দেখাও</button><div class="all" id="all"><p>ফকির-সন্ন্যাসী বিদ্রোহ<b>মজনু শাহ, ভবানী পাঠক</b></p><p>তিতুমীরের বিদ্রোহ<b>সৈয়দ মীর নিসার আলী</b></p><p>ফরায়েজি আন্দোলন<b>হাজী শরীয়তুল্লাহ, দুদু মিয়া</b></p><p>সাঁওতাল বিদ্রোহ<b>সিধু ও কানু</b></p><p>নীল বিদ্রোহ<b>দিগম্বর বিশ্বাস, বিষ্ণুচরণ বিশ্বাসসহ কৃষক নেতৃবৃন্দ</b></p><p>মুন্ডা উলগুলান<b>বীরসা মুন্ডা</b></p><p>চট্টগ্রাম অস্ত্রাগার লুণ্ঠন<b>মাস্টারদা সূর্য সেন</b></p><p>খিলাফত আন্দোলন<b>মুহাম্মদ আলী ও শওকত আলী</b></p><p>ভারত ছাড়ো আন্দোলন<b>মহাত্মা গান্ধী</b></p><p>১৪৯৮ সাল<b>ভাস্কো দা গামার কালিকটে আগমন</b></p><p>১৬০০ সাল<b>ইংরেজ ইস্ট ইন্ডিয়া কোম্পানির সনদ</b></p><p>১৭৫৭ সাল<b>পলাশীর যুদ্ধ</b></p><p>১৭৬৪ সাল<b>বক্সারের যুদ্ধ</b></p><p>১৭৬৫ সাল<b>দেওয়ানি লাভ</b></p><p>১৭৭৩ সাল<b>রেগুলেটিং অ্যাক্ট</b></p><p>১৭৯৩ সাল<b>চিরস্থায়ী বন্দোবস্ত</b></p><p>১৮২৯ সাল<b>সতীদাহ প্রথা বিলোপ</b></p><p>১৮৫৫–৫৬ সাল<b>সাঁওতাল বিদ্রোহ</b></p><p>১৮৫৭ সাল<b>সিপাহি বিদ্রোহ</b></p><p>১৮৫৮ সাল<b>ব্রিটিশ রাজশাসনের সূচনা</b></p><p>১৮৮৫ সাল<b>কংগ্রেস প্রতিষ্ঠা</b></p><p>১৯০৫ সাল<b>বঙ্গভঙ্গ</b></p><p>১৯০৬ সাল<b>মুসলিম লীগ প্রতিষ্ঠা</b></p><p>১৯১১ সাল<b>বঙ্গভঙ্গ রদ</b></p><p>১৯৪০ সাল<b>লাহোর প্রস্তাব</b></p><p>১৯৪২ সাল<b>ভারত ছাড়ো আন্দোলন</b></p><p>১৯৪৭ সাল<b>ব্রিটিশ শাসনের অবসান ও দেশভাগ</b></p></div><br><button class="btn" data-next="7">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p7"><h2>MCQ প্র্যাকটিস</h2><p class="soft">পরীক্ষার ধরন ধরে সাজানো প্রস্তুতি সেট। যে প্রশ্নে পরীক্ষার নাম আছে, শুধু সেটিই বিগত বছরের।</p><div id="quiz" aria-live="polite"></div></section></main><footer>ACADEX<br>MASTER THE BASICS || CONQUER THE ADMISSIONS</footer></div>
+<script>
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* tabs + progress */
+const done=new Set(store.get('ax-en-done')||[]);
+function progress(){const p=Math.round(done.size/8*100);$('#ring').style.setProperty('--p',p+'%');$('#pct').textContent=bn(p)+'%'}
+function mark(i){done.add(i);store.set('ax-en-done',[...done]);progress()}
+const HOME='home';
+/* navigation with real history: phone back button, header back button */
+const ids=$$('.panel').map(p=>p.id);let stack=[HOME];
+function render(id){$$('.panel').forEach(p=>p.classList.toggle('on',p.id===id));$$('[data-go]').forEach(b=>b.classList.toggle('on',b.dataset.go===id));$('#back').hidden=stack.length<2;document.body.dataset.view=id;scrollTo({top:0,behavior:'smooth'})}
+function go(id){if(typeof id==='number')id='p'+id;if(id===stack[stack.length-1])return;stack.push(id);try{history.pushState({d:stack.length},'')}catch(e){}render(id)}
+function pop(){if(stack.length>1){stack.pop();render(stack[stack.length-1])}}
+let ownPop=false;
+$('#back').onclick=()=>{try{if(history.state&&history.state.d>1){history.back();return}}catch(e){}pop()};
+addEventListener('popstate',e=>{const d=(e.state&&e.state.d)||1;while(stack.length>d&&stack.length>1)stack.pop();render(stack[stack.length-1])});
+try{history.replaceState({d:1},'')}catch(e){}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+$$('[data-next]').forEach(b=>b.onclick=()=>{const n=+b.dataset.next;mark(n-1);go(n)});
+progress();render(HOME);
+
+
+const steps=$$('#chain button[aria-pressed]'),FACTS=["১৪৯৮: ভাস্কো দা গামা", "১৭৫৭: পলাশী থেকে উত্থান", "১৮৫৮: প্রথম ভাইসরয় ক্যানিং", "১৮৮৫ থেকে ১৯৪৭"],GOTO=[0, 1, 2, 5];
+steps.forEach((b,n)=>b.onclick=()=>{steps.forEach((x,k)=>x.setAttribute('aria-pressed',k==n));$('#fact').textContent=FACTS[n];const o=$('#open');o.hidden=false;o.textContent=b.textContent+' পড়ো';o.onclick=()=>go(GOTO[n])});
+$('#showall').onclick=e=>{e.target.textContent=$('#all').classList.toggle('on')?'উত্তরগুলো লুকাও':'সব উত্তর একসাথে দেখাও'};
+/* flash card decks */
+const decks=[];
+$$('.panel .cards').forEach(rail=>{
+ const color=rail.style.getPropertyValue('--c'),rev=!!rail.querySelector('.rev');
+ const cards=[...rail.children].map(a=>{const h=a.querySelector('h3').textContent,tag=a.querySelector(':scope>small'),p=rev?a.querySelector('b').textContent:a.querySelector('p').textContent;
+  const b=document.createElement('button');b.className='flip';b.setAttribute('aria-pressed','false');
+  b.innerHTML=`<span><span class="side front"><em${rev?' style="font-size:1.45rem"':''}>${h}</em>${tag?`<span>${tag.textContent}</span>`:''}<small>${rev?'উত্তর দেখতে ট্যাপ করো':'বিস্তারিত দেখতে ট্যাপ করো'}</small></span><span class="side back"><b>${rev?'উত্তর':h}</b><span>${p}</span></span></span>`;
+  b.onclick=()=>b.setAttribute('aria-pressed',b.classList.toggle('on'));return b});
+ rail.className='flips';rail.style.setProperty('--c',color);rail.replaceChildren(...cards);
+ const bar=document.createElement('div');bar.className='deckbar';bar.innerHTML='<button class="btn alt" aria-label="আগের কার্ড">‹</button><b></b><button class="btn alt" aria-label="পরের কার্ড">›</button>';rail.after(bar);
+ const [pv,count,nx]=bar.children;if(cards.length<2)bar.hidden=true;
+ let at=0;
+ const flow=()=>{const m=rail.getBoundingClientRect();if(!m.width)return;const c=m.left+m.width/2;let best=1e9;
+  cards.forEach((f,i)=>{const r=f.getBoundingClientRect(),d=(r.left+r.width/2-c)/r.width,k=Math.max(-1,Math.min(1,d));if(Math.abs(d)<best){best=Math.abs(d);at=i}f.style.transform=still?'':`rotateY(${-k*38}deg) scale(${1-Math.abs(k)*.14})`});
+  count.textContent=bn(at+1)+'/'+bn(cards.length)};
+ const to=i=>{const f=cards[Math.max(0,Math.min(cards.length-1,i))];rail.scrollTo({left:f.offsetLeft-(rail.clientWidth-f.offsetWidth)/2,behavior:'smooth'})};
+ pv.onclick=()=>to(at-1);nx.onclick=()=>to(at+1);
+ rail.addEventListener('scroll',flow,{passive:true});decks.push(flow)});
+new MutationObserver(()=>setTimeout(()=>decks.forEach(f=>f()),80)).observe(document.body,{attributes:true,attributeFilter:['data-view']});
+addEventListener('resize',()=>decks.forEach(f=>f()));
+/* map: lon/lat projection */
+const W=586,H=640,K=100,P=(lo,la)=>[((lo-86.6)*.916*K).toFixed(1),((26.9-la)*K).toFixed(1)];
+const path=(pts,z=true)=>'M'+pts.map(p=>P(p[0],p[1]).join(' ')).join('L')+(z?'Z':'');
+const pairs=s=>s.split(' ').map(p=>p.split(',').map(Number));
+const BD=pairs('88.45,26.6 88.7,26.45 88.95,26.42 89.1,26.15 89.35,26.0 89.6,26.22 89.85,26.0 89.83,25.3 90.4,25.15 91.0,25.17 91.65,25.14 92.0,25.18 92.45,25.03 92.48,24.86 92.25,24.9 92.1,24.4 91.95,24.2 91.75,24.22 91.4,24.08 91.17,23.75 91.33,23.1 91.42,23.25 91.55,22.95 91.63,23.0 91.8,23.35 91.95,23.7 92.15,23.72 92.35,23.2 92.45,22.7 92.55,22.1 92.62,21.98 92.6,21.3 92.35,21.4 92.2,21.05 92.33,20.75 92.05,21.2 91.95,21.55 91.9,22.15 91.75,22.35 91.45,22.75 91.2,22.8 90.9,22.55 91.0,22.2 90.7,22.3 90.55,22.6 90.45,22.0 90.2,21.85 89.9,21.95 89.5,21.75 89.1,21.7 89.05,22.2 88.95,22.6 88.85,23.0 88.7,23.25 88.75,23.5 88.55,23.65 88.75,24.05 88.7,24.25 88.3,24.45 88.0,24.7 88.15,24.92 88.45,25.0 88.4,25.2 88.9,25.2 88.8,25.5 88.45,25.6 88.1,25.8 88.15,26.0 88.35,26.2');
+
+$$('.site svg').forEach(s=>{const [x,y]=P(+s.dataset.lo,+s.dataset.la);s.innerHTML=`<path d="${path(BD)}"/><circle class="wave" cx="${x}" cy="${y}" r="20"/><circle cx="${x}" cy="${y}" r="20"/>`});
+const L=['ক','খ','গ','ঘ'];
+const Q=[["সতীদাহ প্রথা বিলোপ করা হয় কত সালে?", "মেডিকেল ভর্তি", ["১৮১৩", "১৮২৯", "১৮৩৫", "১৮৫৬"], 1, "১৮২৯ সালে সতীদাহ নিষিদ্ধ হয়।"], ["সতীদাহ প্রথা বিলোপের সময় গভর্নর-জেনারেল কে ছিলেন?", "মেডিকেল ভর্তি", ["ওয়ারেন হেস্টিংস", "লর্ড বেন্টিঙ্ক", "লর্ড ডালহৌসি", "লর্ড ক্যানিং"], 1, "লর্ড বেন্টিঙ্কের আমলে আইনটি হয়।"], ["বিধবা বিবাহ আইন প্রবর্তনের আন্দোলনে অগ্রণী ভূমিকা রাখেন কে?", "মেডিকেল ভর্তি", ["রাজা রামমোহন রায়", "ঈশ্বরচন্দ্র বিদ্যাসাগর", "বেগম রোকেয়া", "কেশবচন্দ্র সেন"], 1, "বিদ্যাসাগরের উদ্যোগে ১৮৫৬ সালে আইন হয়।"], ["ব্রাহ্মসমাজ প্রতিষ্ঠিত হয় কত সালে?", "মেডিকেল ভর্তি", ["১৮১৫", "১৮২৮", "১৮২৯", "১৮৫৬"], 1, "রাজা রামমোহন রায় ১৮২৮ সালে প্রতিষ্ঠা করেন।"], ["তিতুমীরের প্রকৃত নাম কী?", "মেডিকেল ভর্তি", ["সৈয়দ মীর নিসার আলী", "মীর কাসিম", "মজনু শাহ", "দুদু মিয়া"], 0, "তিতুমীরের প্রকৃত নাম সৈয়দ মীর নিসার আলী।"], ["তিতুমীরের বাঁশের কেল্লা কোথায় ছিল?", "মেডিকেল ভর্তি", ["পাবনা", "নারিকেলবাড়িয়া", "চট্টগ্রাম", "সোনারগাঁও"], 1, "নারিকেলবাড়িয়ায় বাঁশের কেল্লা তৈরি করেন।"], ["নীলদর্পণ নাটকের রচয়িতা কে?", "মেডিকেল ভর্তি", ["বঙ্কিমচন্দ্র", "দীনবন্ধু মিত্র", "মাইকেল মধুসূদন", "রবীন্দ্রনাথ"], 1, "দীনবন্ধু মিত্র নাটকে নীলচাষিদের দুর্দশা তুলে ধরেন।"], ["চট্টগ্রাম অস্ত্রাগার লুণ্ঠনের নেতৃত্ব দেন কে?", "মেডিকেল ভর্তি", ["ক্ষুদিরাম বসু", "মাস্টারদা সূর্য সেন", "বাঘা যতীন", "রাসবিহারী বসু"], 1, "১৯৩০ সালে সূর্য সেনের নেতৃত্বে অভিযান হয়।"], ["ফরায়েজি আন্দোলনের প্রবর্তক কে?", "মেডিকেল ভর্তি", ["দুদু মিয়া", "হাজী শরীয়তুল্লাহ", "তিতুমীর", "মজনু শাহ"], 1, "হাজী শরীয়তুল্লাহ প্রবর্তক, পরে নেতৃত্ব দেন দুদু মিয়া।"], ["সাঁওতাল বিদ্রোহের প্রধান নেতা কারা?", "মেডিকেল ভর্তি", ["সিধু ও কানু", "দুদু মিয়া ও শরীয়তুল্লাহ", "বীরসা ও তিতুমীর", "সূর্য সেন ও প্রীতিলতা"], 0, "১৮৫৫ সালের বিদ্রোহে নেতৃত্ব দেন সিধু ও কানু।"], ["মুন্ডা উলগুলান আন্দোলনের নেতা কে?", "মেডিকেল ভর্তি", ["সিধু", "কানু", "বীরসা মুন্ডা", "তিতুমীর"], 2, "বীরসা মুন্ডা উলগুলানের নেতা।"], ["পলাশীর যুদ্ধ সংঘটিত হয় কত সালে?", "মেডিকেল ভর্তি", ["১৭৫৬", "১৭৫৭", "১৭৬৪", "১৭৬৫"], 1, "১৭৫৭ সালের ২৩ জুন পলাশীর যুদ্ধ হয়।"], ["বঙ্গভঙ্গ কার্যকর হয় কত সালে?", "মেডিকেল ভর্তি", ["১৯০৩", "১৯০৫", "১৯০৬", "১৯১১"], 1, "১৯০৫ সালে লর্ড কার্জন বঙ্গভঙ্গ করেন।"], ["বাংলায় ইউরোপীয় বণিকদের মধ্যে বাণিজ্যের উদ্দেশ্যে প্রথম কারা এসেছিল?", "বিসিএস · ১০ম বিসিএস", ["ইংরেজরা", "ওলন্দাজরা", "ফরাসিরা", "পর্তুগিজরা"], 3, "পর্তুগিজরাই সবার আগে বাণিজ্য করতে আসে।"], ["বাংলা, বিহার ও উড়িষ্যার দেওয়ানি কোম্পানি লাভ করে কত সালে?", "বিসিএস", ["১৭৫৭", "১৭৬৪", "১৭৬৫", "১৭৭৩"], 2, "১৭৬৫ সালে কোম্পানি রাজস্ব আদায়ের অধিকার পায়।"], ["চিরস্থায়ী বন্দোবস্ত প্রবর্তিত হয় কত সালে?", "বিসিএস", ["১৭৭৩", "১৭৮৪", "১৭৯৩", "১৮২৯"], 2, "১৭৯৩ সালে ভূমি-রাজস্ব স্থায়ীভাবে নির্ধারিত হয়।"], ["চিরস্থায়ী বন্দোবস্তের সঙ্গে কার নাম যুক্ত?", "বিসিএস", ["লর্ড রিপন", "লর্ড কর্নওয়ালিস", "লর্ড ডালহৌসি", "লর্ড কার্জন"], 1, "লর্ড কর্নওয়ালিস এটি চালু করেন।"], ["১৮৫৮ সালে প্রথম ভাইসরয় কে হন?", "বিসিএস", ["লর্ড মাউন্টব্যাটেন", "লর্ড ক্যানিং", "লর্ড কার্জন", "লর্ড রিপন"], 1, "১৮৫৮ সালে ক্যানিং প্রথম ভাইসরয় হন।"], ["স্থানীয় স্বায়ত্তশাসনের জনক বলা হয় কাকে?", "বিসিএস", ["লর্ড রিপন", "লর্ড কার্জন", "লর্ড মিন্টো", "লর্ড ওয়েলেসলি"], 0, "১৮৮২ সালের স্থানীয় স্বায়ত্তশাসন প্রস্তাবের জন্য।"], ["বঙ্গভঙ্গ রদ হয় কত সালে?", "বিসিএস", ["১৯০৯", "১৯১০", "১৯১১", "১৯১৯"], 2, "১৯১১ সালের দিল্লি দরবারে রদের ঘোষণা হয়।"], ["মুসলিম লীগ প্রতিষ্ঠিত হয় কত সালে?", "বিসিএস", ["১৮৮৫", "১৯০৫", "১৯০৬", "১৯১১"], 2, "ঢাকায় ১৯০৬ সালের ডিসেম্বরে প্রতিষ্ঠা।"], ["লাহোর প্রস্তাব উত্থাপন করেন কে?", "বিসিএস", ["নবাব সলিমুল্লাহ", "এ. কে. ফজলুল হক", "মোহাম্মদ আলী জিন্নাহ", "খাজা নাজিমুদ্দিন"], 1, "এ. কে. ফজলুল হক প্রস্তাবটি উত্থাপন করেন।"], ["লাহোর প্রস্তাব গৃহীত হয় কত সালে?", "বিসিএস", ["১৯৩৫", "১৯৩৭", "১৯৪০", "১৯৪২"], 2, "১৯৪০ সালের মার্চে লাহোর অধিবেশনে গৃহীত।"], ["মর্লে-মিন্টো সংস্কার হয় কত সালে?", "বিসিএস", ["১৮৯২", "১৯০৫", "১৯০৯", "১৯১৯"], 2, "১৯০৯ সালের সংস্কারে পৃথক নির্বাচন চালু হয়।"], ["ভারত শাসন আইন ১৯১৯ কোন সংস্কারের সঙ্গে যুক্ত?", "বিসিএস", ["মর্লে-মিন্টো", "মন্টেগু-চেমসফোর্ড", "পিটস ইন্ডিয়া", "রেগুলেটিং অ্যাক্ট"], 1, "১৯১৯ সালের আইন এই সংস্কারের ফল।"], ["ভারত ছাড়ো আন্দোলন শুরু হয় কত সালে?", "বিসিএস", ["১৯৩০", "১৯৩৫", "১৯৪০", "১৯৪২"], 3, "১৯৪২ সালের আগস্টে আন্দোলন শুরু হয়।"], ["বাংলার প্রথম গভর্নর-জেনারেল কে?", "বিসিএস", ["লর্ড কর্নওয়ালিস", "ওয়ারেন হেস্টিংস", "লর্ড ওয়েলেসলি", "লর্ড ক্যানিং"], 1, "১৭৭৩ সালের রেগুলেটিং অ্যাক্টে পদটি সৃষ্টি হয়।"], ["মুসলিম লীগ প্রতিষ্ঠিত হয় কোথায়?", "বিসিএস", ["কলকাতা", "লাহোর", "ঢাকা", "দিল্লি"], 2, "১৯০৬ সালে ঢাকায় মুসলিম লীগ গঠিত হয়।"], ["সমুদ্রপথে ভারতে আগত প্রথম ইউরোপীয় নাবিক কে?", "ভার্সিটি ভর্তি", ["বার্থোলোমিউ ডায়াজ", "ভাস্কো দা গামা", "কলম্বাস", "ক্যাপ্টেন হকিন্স"], 1, "ভাস্কো দা গামা ১৪৯৮ সালে সমুদ্রপথে কালিকটে পৌঁছান।"], ["ভাস্কো দা গামা কত সালে কালিকটে পৌঁছান?", "ভার্সিটি ভর্তি", ["১৪৯২", "১৪৯৮", "১৫০২", "১৫১০"], 1, "১৪৯৮ সালে কালিকট বন্দরে পৌঁছান।"], ["ইংরেজ ইস্ট ইন্ডিয়া কোম্পানি প্রতিষ্ঠিত হয় কত সালে?", "ভার্সিটি ভর্তি", ["১৫৯৯", "১৬০০", "১৬০৮", "১৬১৩"], 1, "১৬০০ সালের শেষ দিনে কোম্পানি সনদ পায়।"], ["ইংরেজ ইস্ট ইন্ডিয়া কোম্পানিকে সনদ দেন কে?", "ভার্সিটি ভর্তি", ["রানি ভিক্টোরিয়া", "রানি প্রথম এলিজাবেথ", "জেমস প্রথম", "চার্লস দ্বিতীয়"], 1, "রানি প্রথম এলিজাবেথ বাণিজ্যের সনদ দেন।"], ["ক্যাপ্টেন উইলিয়াম হকিন্স ভারতে আসেন কত সালে?", "ভার্সিটি ভর্তি", ["১৬০০", "১৬০৫", "১৬০৮", "১৬১৩"], 2, "হকিন্স ১৬০৮ সালে সুরাটে আসেন।"], ["বক্সারের যুদ্ধ সংঘটিত হয় কত সালে?", "ভার্সিটি ভর্তি", ["১৭৫৭", "১৭৬০", "১৭৬৪", "১৭৬৫"], 2, "১৭৬৪ সালের বক্সার যুদ্ধে ইংরেজরা জয়ী হয়।"], ["অধীনতামূলক মিত্রতা নীতি প্রবর্তন করেন কে?", "ভার্সিটি ভর্তি", ["লর্ড ওয়েলেসলি", "লর্ড রিপন", "লর্ড কার্জন", "লর্ড মিন্টো"], 0, "ওয়েলেসলি অধীনতামূলক মিত্রতা নীতি চালু করেন।"], ["স্বত্ববিলোপ নীতি কার সঙ্গে যুক্ত?", "ভার্সিটি ভর্তি", ["লর্ড ডালহৌসি", "লর্ড ক্যানিং", "লর্ড রিপন", "লর্ড হার্ডিঞ্জ"], 0, "ডালহৌসি স্বত্ববিলোপ নীতি প্রয়োগ করেন।"], ["১৮৫৭ সালের বিদ্রোহের সময় গভর্নর-জেনারেল কে ছিলেন?", "ভার্সিটি ভর্তি", ["লর্ড ডালহৌসি", "লর্ড ক্যানিং", "লর্ড রিপন", "লর্ড কার্জন"], 1, "১৮৫৭ সালে গভর্নর-জেনারেল ছিলেন ক্যানিং।"], ["ভারতীয় জাতীয় কংগ্রেস প্রতিষ্ঠিত হয় কত সালে?", "ভার্সিটি ভর্তি", ["১৮৫৭", "১৮৮৫", "১৯০৫", "১৯০৬"], 1, "১৮৮৫ সালে বোম্বাইয়ে প্রথম অধিবেশন।"], ["খিলাফত আন্দোলনের সঙ্গে কোন দুই ভাইয়ের নাম যুক্ত?", "ভার্সিটি ভর্তি", ["সিধু-কানু", "আলী ভ্রাতৃদ্বয়", "নেহরু-প্যাটেল", "বসু-দাস"], 1, "মুহাম্মদ আলী ও শওকত আলী খিলাফতের নেতা।"], ["‘Do or Die’ আহ্বান দেন কে?", "ভার্সিটি ভর্তি", ["জওহরলাল নেহরু", "মহাত্মা গান্ধী", "সুভাষচন্দ্র বসু", "মোহাম্মদ আলী জিন্নাহ"], 1, "গান্ধী ‘Do or Die’ আহ্বান জানান।"], ["ঢাকায় মুসলিম লীগ প্রতিষ্ঠায় গুরুত্বপূর্ণ ভূমিকা রাখেন কে?", "ভার্সিটি ভর্তি", ["নবাব সলিমুল্লাহ", "এ. কে. ফজলুল হক", "সোহরাওয়ার্দী", "খাজা নাজিমুদ্দিন"], 0, "নবাব সলিমুল্লাহ লীগ প্রতিষ্ঠায় বড় ভূমিকা রাখেন।"]];
+let set=[],cur=0,ans={},streak=0;
+const quiz=$('#quiz');
+function start(list){set=list;cur=0;ans={};streak=0;show()}
+function inRun(){return !!quiz.querySelector('.qcard,.result')}
+function intro(){const best=store.get('ax-dy-best');quiz.innerHTML=`<div class="start"><h3>${bn(Q.length)}টি গুরুত্বপূর্ণ প্রশ্ন</h3><p class="soft">${best!=null?`তোমার সেরা স্কোর: ${bn(best)}/${bn(Q.length)}`:'তাড়াহুড়ো নেই। ব্যাখ্যা পড়ে পড়ে এগোও।'}</p><p style="margin-top:18px"><button class="btn" id="go">প্র্যাকটিস শুরু</button> <button class="btn alt" id="mix">এলোমেলো ক্রমে</button>${set.length&&Object.keys(ans).length<set.length?' <button class="btn alt" id="resume">আগেরটা চালিয়ে যাও</button>':''}</p></div>`;
+const J=[["মেডিকেল ভর্তি", 0, 13], ["বিসিএস", 13, 15], ["ভার্সিটি ভর্তি", 28, 13]],row=document.createElement('div');row.className='jumps';J.forEach(([n,a,c])=>{const b=document.createElement('button');b.className='btn alt';b.textContent=n+' ('+bn(c)+')';b.onclick=()=>start(Q.map((_,i)=>i).slice(a,a+c));row.append(b)});quiz.querySelector('.start').append(row);
+if($('#resume'))$('#resume').onclick=show;$('#go').onclick=()=>start(Q.map((_,i)=>i));$('#mix').onclick=()=>{const a=Q.map((_,i)=>i);for(let i=a.length-1;i;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}start(a)}}
+function show(){const id=set[cur],[q,s,o,a,x]=Q[id],p=ans[id],has=p!==undefined;
+const right=set.filter(i=>ans[i]===Q[i][3]).length;
+quiz.innerHTML=`<div class="meta"><span>প্রশ্ন ${bn(cur+1)}/${bn(set.length)}</span><span>সঠিক ${bn(right)}${streak>1?` · টানা ${bn(streak)} 🔥`:''}</span></div>
+<div class="dots" style="grid-template-columns:repeat(${set.length},1fr)">${set.map((i,n)=>`<i class="${ans[i]===undefined?'':ans[i]===Q[i][3]?'ok':'no'} ${n==cur?'cur':''}"></i>`).join('')}</div>
+<div class="qcard">${s?`<span class="src">${s}</span>`:''}<h3>${q}</h3>
+${o.map((t,i)=>`<button class="opt ${has?(i==a?'ok':i==p?'no':''):''}" data-i="${i}" ${has?'disabled':''}><k>${L[i]}</k><span>${t}</span><span class="mk">${has?(i==a?'✓':i==p?'✗':''):''}</span></button>`).join('')}
+${has?`<div class="fb"><strong class="${p==a?'g':'r'}">${p==a?'ঠিক হয়েছে!':'ভুল হয়েছে'}</strong><b>সঠিক উত্তর: ${L[a]}. ${o[a]}</b><p>${x}</p></div>`:''}
+<div class="nav"><button class="btn alt" id="prev" ${cur?'':'disabled'}>আগেরটি</button><button class="btn" id="next" ${has?'':'disabled'}>${cur==set.length-1?'ফলাফল দেখো':'পরের প্রশ্ন'}</button></div></div>`;
+quiz.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[id]=+b.dataset.i;if(ans[id]===a){streak++;burst(b)}else{streak=0;navigator.vibrate&&navigator.vibrate(80)}show();const card=quiz.querySelector('.qcard');card.style.animation='none';quiz.querySelector('.fb').scrollIntoView({block:'nearest',behavior:'smooth'})});
+$('#prev').onclick=()=>{cur--;show()};
+$('#next').onclick=()=>{if(cur<set.length-1){cur++;show();quiz.scrollIntoView({behavior:'smooth'})}else finish()}}
+function finish(){const wrong=set.filter(i=>ans[i]!==Q[i][3]),sc=set.length-wrong.length;mark(5);
+if(set.length==Q.length)store.set('ax-dy-best',Math.max(sc,store.get('ax-dy-best')||0));
+quiz.innerHTML=`<div class="result"><div class="big">${bn(sc)}/${bn(set.length)}</div><h3>${wrong.length==0?'অসাধারণ! সব ঠিক।':sc/set.length>=.7?'দারুণ! ভুলগুলো আরেকবার দেখে নাও।':'আরেকবার রিভিশন দিলে আরও ভালো হবে।'}</h3><p style="margin-top:14px">${wrong.length?'<button class="btn" id="redo">ভুলগুলো আবার</button>':''}<button class="btn alt" id="again">নতুন করে শুরু</button></p></div>`;
+if(wrong.length)$('#redo').onclick=()=>start(wrong);$('#again').onclick=intro;quiz.scrollIntoView({behavior:'smooth'})}
+function burst(el){if(still)return;const r=el.getBoundingClientRect();for(let i=0;i<22;i++){const s=document.createElement('i');s.className='spark';s.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/2}px;background:${['#f6c662','#36d6a4','#e8734a','#fff'][i%4]}`;document.body.append(s);s.animate([{transform:'none',opacity:1},{transform:`translate(${(Math.random()-.5)*300}px,${(Math.random()-.7)*220}px) rotate3d(1,1,1,${Math.random()*700}deg)`,opacity:0}],{duration:900,easing:'cubic-bezier(.1,.8,.3,1)'}).onfinish=()=>s.remove()}}
+intro();
+
+/* sound effects (made in the browser, no audio files) */
+let ac,mute=!!store.get('ax-mute');
+function tone(list,type='sine'){if(mute)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();list.forEach(([f,t,d])=>{const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(.18,s+.015);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d+.02)})}catch(e){}}
+const sb=$('#snd'),paint=()=>{sb.textContent=mute?'🔇':'🔊';sb.setAttribute('aria-pressed',!mute)};paint();
+sb.onclick=()=>{mute=!mute;store.set('ax-mute',mute);paint();tone([[660,0,.12]])};
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t||t===sb)return;
+ if(t.classList.contains('opt')){const r=quiz.querySelector('.fb strong');if(r)r.classList.contains('g')?tone([[523,0,.14],[659,.1,.14],[784,.2,.28]]):tone([[220,0,.18],[165,.14,.3]],'triangle')}
+ else if(t.classList.contains('flip'))tone([[420,0,.07],[620,.05,.09]],'triangle');
+ else tone([[520,0,.06]])},false);
+</script></body></html>
