@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141a4a">
+<title>প্রাচীন বাংলার ইতিহাস | ACADEX GK Weapon</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1338;--deep:#171d52;--panel:#20286a;--edge:#3b449a;--text:#eeecff;--soft:#b3b4e6;--clay:#e8734a;--clay2:#a8432a;--gold:#f6c662;--gold2:#b98526;--jade:#36d6a4;--rose:#ff5f7e;--m-sea:#14376b;--m-ind:#3b4a86;--m-oth:#2c356b;--m-bd:#1f9276;--m-bdline:#b9ffe6;--m-line:#8e9be0;--m-riv:#7fd8ff;--m-text:#fff;--m-edge:#0c2450;--m-edge2:#07112c;--head:"Tiro Bangla","Noto Serif Bengali",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(120% 60% at 80% 0,#35287a 0,transparent 60%),radial-gradient(90% 50% at 0 45%,#163d6e 0,transparent 60%),var(--ink);color:var(--text);font-family:"Hind Siliguri","Noto Sans Bengali","Nirmala UI",system-ui,sans-serif;line-height:1.7;min-height:100vh;padding-bottom:96px;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.3}
+h2{font-size:clamp(1.7rem,6vw,2.3rem);margin:8px 0 6px}
+h3{font-size:1.3rem}
+.soft{color:var(--soft)}
+/* header */
+.top{display:flex;align-items:center;gap:10px;padding:16px 0}
+.top b{letter-spacing:.14em;font-size:1.05rem}.top small{display:block;color:var(--soft);font-size:.72rem;line-height:1.2}
+.goback{padding:6px 12px;border-radius:12px;font-weight:700;background:var(--panel);box-shadow:0 4px 0 var(--m-edge2)}.goback[hidden]{display:none}.ring{margin-left:auto;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) var(--p,0%),#2b327a 0);font-size:.72rem;font-weight:700}
+.ring span{width:36px;height:36px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:12px;padding:14px 0 26px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.9rem);text-shadow:0 2px 0 #6b3fa0,0 4px 0 #4a2c7d,0 10px 24px #0008}
+.hero p{margin-top:12px;color:var(--soft);max-width:46ch}
+.stage{text-align:center;cursor:pointer;width:100%}
+.stage svg{height:270px;max-width:100%;overflow:visible}
+.hs{fill:#8f3521}.ht{fill:#e8734a;stroke:#ffd9a0;stroke-width:4;stroke-linejoin:round}
+.hd circle{fill:#fff3c4;opacity:.55;transition:.3s}.hd g.on circle{opacity:1;fill:#fff}
+.hd .wave{fill:none;stroke:#fff;stroke-width:5;opacity:0}.hd g.on .wave{animation:wave 1.4s ease-out infinite}
+@keyframes wave{0%{r:12px;opacity:1}100%{r:60px;opacity:0}}
+.hname{display:block;font:400 2.1rem/1.3 var(--head);margin-top:6px}.hplace{display:block;color:var(--soft);font-size:.95rem;min-height:1.7em}
+/* panels */
+.panel{display:none}.panel.on{display:block;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:perspective(900px) rotateX(-8deg) translateY(18px)}}
+.sec{margin:28px 0}
+/* 3d buttons */
+.btn{display:inline-block;padding:12px 22px;border-radius:14px;font-weight:700;background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 6px 0 var(--gold2),0 12px 20px #0006;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--gold2)}
+.btn.alt{background:var(--panel);color:var(--text);box-shadow:0 6px 0 #11163f,inset 0 0 0 1px var(--edge)}
+.btn:disabled{opacity:.4;cursor:default}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.flip{perspective:900px;text-align:left;display:block;width:100%}
+.flip>span{display:grid;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.flip.on>span{transform:rotateY(180deg)}
+.side{grid-area:1/1;border-radius:20px;padding:20px;min-height:185px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 0 #0b0e2c,0 18px 30px #0005}
+.front{background:linear-gradient(145deg,var(--c1),var(--c2));justify-content:space-between}
+.front em{font-style:normal;font-family:var(--head);font-size:1.9rem;line-height:1.3}
+.back{background:#f5f1ff;color:#191c48;transform:rotateY(180deg);justify-content:center}
+.note{border-radius:18px;background:var(--deep);border:1px solid var(--edge);padding:16px 18px;margin:16px 0}
+.note.gold{background:linear-gradient(135deg,#4a3566,#2a2a6b);border-color:var(--gold2)}
+/* map */
+.mapbox{perspective:1200px;padding:18px 8% 34px;touch-action:pan-y;user-select:none}
+.map{position:relative;width:100%;max-width:470px;margin:auto;aspect-ratio:586/640;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateZ(var(--rz));transition:transform .5s}
+.drag .map{transition:none}
+#svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px;overflow:hidden;font-family:"Hind Siliguri",sans-serif}
+.land{position:absolute;inset:0;border-radius:18px}.under{transform:translateZ(-12px);background:var(--m-edge)}.under2{transform:translateZ(-24px);background:var(--m-edge2);box-shadow:0 30px 45px #0008}
+.sea{fill:var(--m-sea)}.ind{fill:var(--m-ind);stroke:var(--m-line);stroke-width:1.5}.oth{fill:var(--m-oth);stroke:var(--m-line)}.bd{fill:var(--m-bd);stroke:var(--m-bdline);stroke-width:3;stroke-linejoin:round}
+.riv{fill:none;stroke:var(--m-riv);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.blob{fill:#ffcc4d;fill-opacity:.5;stroke:#ffe39a;stroke-width:3;stroke-dasharray:8 6}
+.cn{fill:var(--m-text);font-size:19px;opacity:.75}.cn.sm{font-size:15px}.city{fill:var(--m-text);font-size:16px;font-weight:600}.ct{fill:var(--m-text)}
+.pin{position:absolute;pointer-events:none;transform-style:preserve-3d;width:0;height:0}
+.pin button{pointer-events:auto;position:absolute;left:0;bottom:0;transform-origin:50% 100%;transform:translateX(-50%) rotateZ(var(--urz,8deg)) rotateX(var(--urx,-42deg));display:flex;flex-direction:column;align-items:center;transition:transform .3s}
+.pin b{white-space:nowrap;font-weight:700;font-size:.76rem;background:#f5f1ff;color:#191c48;padding:2px 10px;border-radius:9px;box-shadow:0 3px 0 #9d97cc}
+.pin s{width:4px;height:var(--h,8px);background:linear-gradient(var(--clay),var(--clay2));transition:height .3s}
+.pin.on b{background:var(--gold);box-shadow:0 3px 0 var(--gold2),0 0 22px var(--gold)}
+.pin.on s{height:30px;background:var(--gold)}
+.pin.on{z-index:3}
+.info{scroll-margin-bottom:100px;border-radius:20px;background:linear-gradient(145deg,#2b347f,#1a205a);border:1px solid var(--edge);padding:18px 20px;box-shadow:0 8px 0 #0b0e2c;min-height:170px}
+.info h3{color:var(--gold);font-size:1.7rem}
+.info dt{font-size:.8rem;color:var(--soft);margin-top:8px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tools .btn{padding:7px 15px;font-size:.88rem}
+details{margin-top:18px;background:var(--deep);border:1px solid var(--edge);border-radius:16px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700}
+.row{padding:12px 0;border-top:1px solid var(--edge)}.row:first-of-type{margin-top:10px}.row b{color:var(--gold)}
+/* sites */
+.tilt{transform-style:preserve-3d;transition:transform .15s;border-radius:22px;padding:22px;box-shadow:0 10px 0 #0b0e2c,0 24px 36px #0006;background:linear-gradient(145deg,var(--c1),var(--c2))}
+.tilt h3{font-size:1.8rem;transform:translateZ(35px)}.tilt p{transform:translateZ(18px);margin-top:6px}
+.time{border-left:3px solid var(--gold2);padding-left:20px;margin-left:6px}
+.time>div{position:relative;margin:20px 0}
+.time>div:before{content:"";position:absolute;left:-28px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--ink)}
+/* quiz */
+.start,.qcard,.result{border-radius:26px;background:linear-gradient(160deg,#2c357f,#1a2059);border:1px solid var(--edge);padding:22px 18px;box-shadow:0 10px 0 #0b0e2c,0 30px 45px #0007;margin-bottom:22px}
+.meta{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.92rem;margin-bottom:10px}
+.dots{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-bottom:18px}
+.dots i{height:7px;border-radius:5px;background:#10154a}.dots i.ok{background:var(--jade)}.dots i.no{background:var(--rose)}.dots i.cur{box-shadow:0 0 0 2px var(--gold)}
+.qcard{animation:deal .45s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes deal{from{opacity:0;transform:perspective(900px) rotateY(16deg) translateX(30px)}}
+.src{display:inline-block;font-size:.78rem;color:var(--gold);border:1px solid var(--gold2);border-radius:20px;padding:1px 11px}
+.qcard h3{font-size:1.35rem;margin:12px 0 18px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;margin-bottom:12px;border-radius:15px;background:#343d8e;box-shadow:0 5px 0 #171c52;font-weight:600;transition:transform .12s,background .2s}
+.opt:not(:disabled):hover{transform:translateY(-2px);background:#404aa3}
+.opt:not(:disabled):active{transform:translateY(4px);box-shadow:0 1px 0 #171c52}
+.opt:disabled{cursor:default}
+.opt k{flex:none;width:30px;height:30px;border-radius:9px;background:#161b50;display:grid;place-items:center}
+.opt.ok{background:#12825f;box-shadow:0 5px 0 #08503a}.opt.no{background:#b02a55;box-shadow:0 5px 0 #6e1433;animation:shake .4s}
+.opt .mk{margin-left:auto}
+@keyframes shake{25%{transform:translateX(-8px)}60%{transform:translateX(7px)}}
+.fb{scroll-margin-bottom:100px;border-radius:16px;padding:14px 16px;margin:6px 0 16px;background:#f5f1ff;color:#191c48;animation:in .4s}
+.fb strong{font-size:1.15rem;display:block}.fb .g{color:#0b7554}.fb .r{color:#b21e48}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.result{text-align:center}.big{font-family:var(--head);font-size:4rem;color:var(--gold);text-shadow:0 5px 0 var(--gold2),0 14px 22px #0007}
+.result .btn{margin:8px 4px}
+.spark{position:fixed;width:9px;height:14px;pointer-events:none;z-index:40}
+/* dock */
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:min(94%,520px);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:7px;border-radius:22px;background:#0b0e2cee;border:1px solid var(--edge);box-shadow:0 14px 30px #000a;z-index:30}
+.dock button{padding:9px 2px;border-radius:15px;font-weight:600;font-size:.9rem;color:var(--soft)}
+.dock button.on{background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 4px 0 var(--gold2)}
+footer{text-align:center;color:var(--soft);font-size:.8rem;padding:30px 0 10px}
+@media(max-width:620px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--ink:#e9f1fb;--deep:#fff;--panel:#fff;--edge:#c9d8ee;--text:#14213f;--soft:#52627f;--gold:#ffbf3c;--gold2:#c4850c;--jade:#10a574;--rose:#e0365f;--m-sea:#9fd3f5;--m-ind:#f4e3bd;--m-oth:#e3d8c4;--m-bd:#54c690;--m-bdline:#0d5e3f;--m-line:#a89263;--m-riv:#2388d8;--m-text:#10213a;--m-edge:#4b8fc0;--m-edge2:#2d628c}
+body{background:linear-gradient(#cfe3ff,#eef4fc 420px,#f7f4ff);padding-bottom:30px}
+.hero h1{text-shadow:0 2px 0 #b7c9ee,0 4px 0 #9cb2e2,0 12px 20px #1a337044}
+.hub{display:grid;grid-template-columns:1fr 1fr;gap:18px;perspective:900px;padding:8px 2px 24px}
+.tile{min-height:165px;border-radius:26px;padding:18px;text-align:left;color:#fff;background:linear-gradient(150deg,var(--c1),var(--c2));display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 12px 0 var(--c2),0 26px 30px #1b2b5a44;transform:rotateX(14deg);transition:transform .25s}
+.tile:hover{transform:rotateX(0) translateY(-6px)}.tile:active{transform:translateY(8px);box-shadow:0 3px 0 var(--c2)}
+.tile em{font:400 1.45rem/1.35 var(--head)}.tile small{opacity:.9}
+body:not([data-view=home]) .hero{display:none}
+.ring{background:conic-gradient(#6d4aff var(--p,0%),#cfdaf0 0)}.ring span{background:#fff}
+.note.gold{background:#fff5d8}
+.info,.start,.qcard,.result{background:#fff;box-shadow:0 10px 0 #c3d3ec,0 24px 34px #1b2b5a22}.info h3,.row b,.big{color:#4b2fd0}.big{text-shadow:0 4px 0 #cfc4ff}
+.btn.alt{box-shadow:0 6px 0 #bccbe6,inset 0 0 0 1px var(--edge)}.goback{box-shadow:0 4px 0 #bccbe6}
+.opt{background:#eef2fd;box-shadow:0 5px 0 #c3d0ee}.opt:not(:disabled):hover{background:#e2e9fd}.opt k{background:#fff}.opt.ok{color:#fff}.opt.no{color:#fff}.opt.ok k,.opt.no k{color:#14213f}
+.dots i{background:#d3ddf2}.src{color:#7a5200}.fb{background:#f1edff}.meta{color:var(--text)}
+.flips{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding:26px 14% 34px;perspective:900px}
+.flip{flex:0 0 100%;scroll-snap-align:center;transform-style:preserve-3d}.side{min-height:260px;box-shadow:0 10px 0 #22305a33,0 20px 30px #1b2b5a33}.front{color:#fff}.back.side,.side.back{background:#fff}
+.tilt{color:#fff}
+.sites{display:grid;grid-template-columns:1fr;gap:26px;margin:22px 0 34px}
+@media(min-width:700px){.sites{grid-template-columns:1fr 1fr}}
+.site{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #c3d3ec,0 20px 34px #1b2b5a22;display:flex;flex-direction:column}
+.site header{display:flex;align-items:center;gap:14px;padding:18px 20px;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.site header svg{flex:none;width:86px;height:118px;overflow:visible}
+.site header path{fill:#ffffff38;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.site header circle{fill:#ffdf6b;stroke:#fff;stroke-width:8}
+.site header .wave{fill:none;stroke:#ffdf6b;animation:wave 1.8s ease-out infinite}
+.site h3{font-size:1.75rem}.site header p{opacity:.9}
+.site dl{padding:6px 20px 14px}.site dl div{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:11px 0;border-top:1px solid #e3eaf7}
+.site dl div:first-child{border:0}.site dt{color:var(--soft);font-size:.9rem}.site dd{font-weight:600}
+</style></head>
+<body><div class="wrap">
+<header class="top"><button id="back" class="goback" hidden aria-label="আগের পাতায় ফিরে যাও">‹ ফিরে যাও</button>
+<svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="#f6c662" stroke-width="1.6"><ellipse cx="24" cy="15" rx="13" ry="5"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(60 24 15)"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(120 24 15)"/></g><circle cx="24" cy="15" r="3" fill="#e8734a"/><path d="M5 30q10-4 19 3 9-7 19-3v11q-10-3-19 3-9-6-19-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M24 33v11" stroke="currentColor" stroke-width="2"/></svg>
+<div><b>ACADEX</b><small>GK Weapon</small></div>
+<div class="ring" id="ring" title="অগ্রগতি"><span id="pct">০%</span></div>
+</header>
+
+<section class="hero">
+<div><h1>প্রাচীন বাংলার ইতিহাস</h1><p>জাতির উৎপত্তি, জনপদ, প্রত্ননিদর্শন আর বিগত বছরের প্রশ্ন। মেডিকেল, বিশ্ববিদ্যালয় ভর্তি ও বিসিএস প্রস্তুতির জন্য।</p></div>
+<button class="stage" id="stage" aria-label="পরের জনপদ দেখো"><svg id="hsvg" viewBox="110 15 460 645" aria-hidden="true"></svg><span class="hname" id="hname"></span><span class="hplace" id="hplace"></span></button>
+</section>
+
+<main><section class="panel" id="home"><div class="hub"><button class="tile" data-go="p0" style="--c1:#6d4aff;--c2:#3b22a8"><em>জাতির উৎপত্তি</em><small>৫টি জনগোষ্ঠী</small></button><button class="tile" data-go="p1" style="--c1:#0e9f8a;--c2:#05655c"><em>জনপদ মানচিত্র</em><small>১২টি স্থান</small></button><button class="tile" data-go="p2" style="--c1:#f0743e;--c2:#b23a1c"><em>প্রত্ননিদর্শন</em><small>ও ইতিহাস</small></button><button class="tile" data-go="p3" style="--c1:#e83e7a;--c2:#9c1650"><em>MCQ প্র্যাকটিস</em><small>১৮টি প্রশ্ন</small></button></div></section>
+<section class="panel" id="p0">
+<h2>বাঙালি জাতির উৎপত্তি</h2>
+<p class="soft">প্রাক-আর্য ও আর্য, এই দুই বড় পর্যায়ে বিষয়টি মনে রাখো। পাশে সোয়াইপ করো, ট্যাপ করলে কার্ড উল্টে যাবে।</p>
+<div class="note gold"><b>মনে রাখার ক্রম:</b> নেগ্রিটো → অস্ট্রিক → দ্রাবিড় → ভোটচীনীয় → সংমিশ্রিত বাঙালি জনগোষ্ঠী।<br><small class="soft">আধুনিক নৃতত্ত্বে বিষয়টি আরও জটিল। এটি পরীক্ষামুখী সরল ক্রম।</small></div>
+<div class="flips sec" id="flips"></div>
+<div class="note"><b>পরীক্ষার জন্য:</b> বাঙালি জাতির প্রধান অংশ অস্ট্রিক জনগোষ্ঠী থেকে গড়ে উঠেছে, আর বাংলার আদি অধিবাসীরা ছিলেন অস্ট্রিক ভাষাভাষী।</div>
+<button class="btn" data-next="1">পড়া শেষ, জনপদে যাই</button>
+</section>
+
+<section class="panel" id="p1">
+<h2>প্রাচীন বাংলার জনপদ</h2>
+<p class="soft">মানচিত্রের যেকোনো নামে ট্যাপ করো। আঙুল ডানে-বামে টেনে ঘোরাও।</p>
+<div class="note gold"><b>সবচেয়ে গুরুত্বপূর্ণ:</b> পুণ্ড্র বাংলার সর্বপ্রাচীন জনপদ। রাজধানী পুণ্ড্রনগর (মহাস্থানগড়)।</div>
+<div class="tools"><button class="btn alt" id="flat">২D দৃশ্য</button></div>
+<div class="mapbox" id="mapbox"><div class="map" id="map"><div class="land under2"></div><div class="land under"></div><svg id="svg" viewBox="0 0 586 640" role="img" aria-label="বাংলাদেশ ও পার্শ্ববর্তী ভারতের মানচিত্র"></svg></div></div>
+<div class="info" id="info" aria-live="polite"></div>
+<p class="soft" style="font-size:.8rem;margin-top:14px">আধুনিক মানচিত্রে জনপদের আনুমানিক অবস্থান। রঙিন অংশ সুনির্দিষ্ট সীমানা নয়; জনপদের সীমানা যুগে যুগে বদলেছে।</p>
+<details><summary>সব জনপদ একসাথে রিভিশন</summary><div id="all"></div></details>
+<div class="note"><h3>‘বঙ্গ’ ও ‘বাংলা’ নাম</h3><p>‘বঙ্গ’ নামের প্রাচীন উল্লেখ পাওয়া যায় ঐতরেয় আরণ্যকে। সুলতানি আমলে শামসুদ্দিন ইলিয়াস শাহ বাংলার বিভিন্ন জনপদ একত্র করে ‘বাঙ্গালাহ’ নাম প্রতিষ্ঠা করেন এবং ‘শাহ-ই-বাঙ্গালাহ’ নামে পরিচিত হন।</p></div>
+<button class="btn" data-next="2">জনপদ শেষ, নিদর্শনে যাই</button>
+</section>
+
+<section class="panel" id="p2">
+<h2>প্রত্নতাত্ত্বিক নিদর্শন</h2>
+<div class="sites"><article class="site" style="--c1:#e2653a;--c2:#8d2b55"><header><svg viewBox="115 20 450 615" data-lo="91.13" data-la="23.43" aria-hidden="true"></svg><div><h3>ময়নামতি</h3><p>কুমিল্লা জেলা</p></div></header><dl><div><dt>এলাকা</dt><dd>কোটবাড়ি, লালমাই অঞ্চল</dd></div><div><dt>পরিচিতি</dt><dd>ঐতিহাসিক প্রত্নস্থান</dd></div><div><dt>নিদর্শন</dt><dd>প্রাচীন নগরী ও বৌদ্ধ সভ্যতা</dd></div></dl></article><article class="site" style="--c1:#0f8f78;--c2:#26337a"><header><svg viewBox="115 20 450 615" data-lo="90.82" data-la="24.09" aria-hidden="true"></svg><div><h3>উয়ারী-বটেশ্বর</h3><p>নরসিংদী জেলা</p></div></header><dl><div><dt>এলাকা</dt><dd>বেলাব উপজেলা</dd></div><div><dt>পরিচিতি</dt><dd>পাশাপাশি দুটি গ্রাম</dd></div><div><dt>বয়স</dt><dd>আনুমানিক ২৫০০ বছর</dd></div></dl></article></div>
+<div class="time">
+<div><h3>বৈদিক যুগে ধর্মের বিকাশ</h3><p class="soft">জৈন ও বৌদ্ধ ধর্মের উদ্ভব প্রাচীন ভারতের গুরুত্বপূর্ণ ঘটনা। জৈন ধর্মের প্রবর্তক হিসেবে মহাবীর (২৪তম তীর্থঙ্কর) এবং বৌদ্ধ ধর্মের প্রবর্তক হিসেবে গৌতম বুদ্ধ পরিচিত।</p></div>
+<div><h3>আলেকজান্ডারের ভারত অভিযান</h3><p class="soft">আলেকজান্ডার ছিলেন রাজা দ্বিতীয় ফিলিপের পুত্র। ভারত অভিযানে তিনি রাজা পোরাসের সঙ্গে যুদ্ধ করেন।</p></div>
+</div>
+<button class="btn" data-next="3">এবার প্র্যাকটিস করি</button>
+</section>
+
+<section class="panel" id="p3"><h2>MCQ প্র্যাকটিস</h2><p class="soft sec" style="margin-top:0">একটি করে প্রশ্ন। উত্তর দিলেই ঠিক-ভুল আর ব্যাখ্যা দেখতে পাবে।</p><div id="quiz" aria-live="polite"></div></section>
+</main>
+<footer>ACADEX<br>MASTER THE BASICS || CONQUER THE ADMISSIONS</footer>
+</div>
+
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* tabs + progress */
+const done=new Set(store.get('ax-bn-done')||[]);
+function progress(){const p=done.size*25;$('#ring').style.setProperty('--p',p+'%');$('#pct').textContent=bn(p)+'%'}
+function mark(i){done.add(i);store.set('ax-bn-done',[...done]);progress()}
+const HOME='home';
+/* navigation with real history: phone back button, header back button */
+const ids=$$('.panel').map(p=>p.id);let stack=[HOME];
+function render(id){$$('.panel').forEach(p=>p.classList.toggle('on',p.id===id));$$('[data-go]').forEach(b=>b.classList.toggle('on',b.dataset.go===id));$('#back').hidden=stack.length<2;document.body.dataset.view=id;scrollTo({top:id===HOME?0:$('main').offsetTop-12,behavior:'smooth'})}
+function go(id){if(typeof id==='number')id='p'+id;if(id===stack[stack.length-1])return;stack.push(id);try{history.pushState({d:stack.length},'')}catch(e){}render(id)}
+function pop(){if(stack.length>1){stack.pop();render(stack[stack.length-1])}}
+let ownPop=false;
+$('#back').onclick=()=>{try{if(history.state&&history.state.d>1){history.back();return}}catch(e){}pop()};
+addEventListener('popstate',e=>{const d=(e.state&&e.state.d)||1;while(stack.length>d&&stack.length>1)stack.pop();render(stack[stack.length-1])});
+try{history.replaceState({d:1},'')}catch(e){}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+$$('[data-next]').forEach(b=>b.onclick=()=>{const n=+b.dataset.next;mark(n-1);go(n)});
+progress();render(HOME);
+
+/* origin cards */
+$('#flips').innerHTML=[
+['নেগ্রিটো','প্রাক-আর্য','প্রাচীনতম জনগোষ্ঠী হিসেবে পরিচিত। ধারণা করা হয়, এরা বহু আগে আফ্রিকা থেকে উপমহাদেশে আসে।','#8a4fd0','#43308f'],
+['অস্ট্রিক','প্রাক-আর্য','বাঙালি জাতির প্রধান অংশ গঠনে এদের ভূমিকা সবচেয়ে বেশি। এরা ‘নিষাদ’ নামেও পরিচিত।','#e8734a','#9c2f54'],
+['দ্রাবিড়','প্রাক-আর্য','সিন্ধু সভ্যতার সঙ্গে এদের সম্পর্ক এবং দক্ষিণ ভারতে বিস্তারের কথা আলোচিত।','#1d9a82','#1e4a7d'],
+['ভোটচীনীয়','প্রাক-আর্য (মঙ্গোলীয়)','তিব্বত-চীন অঞ্চল থেকে আগত। উদাহরণ: গারো, ত্রিপুরা, চাকমা, কোচ।','#3577d8','#2c2f86'],
+['আর্য','আর্য পর্যায়','আদি নিবাস ইউরাল পর্বতের দক্ষিণের তৃণভূমি। ভারতবর্ষে আগমন আনুমানিক খ্রিস্টপূর্ব ১৫০০ অব্দে।','#c8922c','#8a3b2c']
+].map(([n,t,d,a,b])=>`<button class="flip" aria-pressed="false"><span><span class="side front" style="--c1:${a};--c2:${b}"><small>${t}</small><em>${n}</em><small>বিস্তারিত দেখতে ট্যাপ করো</small></span><span class="side back"><b>${n}</b><span>${d}</span></span></span></button>`).join('');
+$$('.flip').forEach(f=>f.onclick=()=>f.setAttribute('aria-pressed',f.classList.toggle('on')));
+
+/* coverflow */
+const rail=$('#flips');
+function flow(){const m=rail.getBoundingClientRect(),c=m.left+m.width/2;$$('.flip').forEach(f=>{if(!m.width)return;const r=f.getBoundingClientRect(),d=Math.max(-1,Math.min(1,(r.left+r.width/2-c)/r.width));f.style.transform=still?'':`rotateY(${-d*38}deg) scale(${1-Math.abs(d)*.14})`})}
+rail.addEventListener('scroll',flow,{passive:true});$$('[data-go=p0]').forEach(b=>b.addEventListener('click',()=>setTimeout(flow,60)));
+/* map: lon/lat projection */
+const W=586,H=640,K=100,P=(lo,la)=>[((lo-86.6)*.916*K).toFixed(1),((26.9-la)*K).toFixed(1)];
+const path=(pts,z=true)=>'M'+pts.map(p=>P(p[0],p[1]).join(' ')).join('L')+(z?'Z':'');
+const pairs=s=>s.split(' ').map(p=>p.split(',').map(Number));
+const BD=pairs('88.45,26.6 88.7,26.45 88.95,26.42 89.1,26.15 89.35,26.0 89.6,26.22 89.85,26.0 89.83,25.3 90.4,25.15 91.0,25.17 91.65,25.14 92.0,25.18 92.45,25.03 92.48,24.86 92.25,24.9 92.1,24.4 91.95,24.2 91.75,24.22 91.4,24.08 91.17,23.75 91.33,23.1 91.42,23.25 91.55,22.95 91.63,23.0 91.8,23.35 91.95,23.7 92.15,23.72 92.35,23.2 92.45,22.7 92.55,22.1 92.62,21.98 92.6,21.3 92.35,21.4 92.2,21.05 92.33,20.75 92.05,21.2 91.95,21.55 91.9,22.15 91.75,22.35 91.45,22.75 91.2,22.8 90.9,22.55 91.0,22.2 90.7,22.3 90.55,22.6 90.45,22.0 90.2,21.85 89.9,21.95 89.5,21.75 89.1,21.7 89.05,22.2 88.95,22.6 88.85,23.0 88.7,23.25 88.75,23.5 88.55,23.65 88.75,24.05 88.7,24.25 88.3,24.45 88.0,24.7 88.15,24.92 88.45,25.0 88.4,25.2 88.9,25.2 88.8,25.5 88.45,25.6 88.1,25.8 88.15,26.0 88.35,26.2');
+const SEA=pairs('86.5,20.9 87.0,21.45 87.5,21.6 87.9,21.75 88.1,21.65 88.6,21.6 89.1,21.7 89.5,21.75 89.9,21.95 90.2,21.85 90.45,22.0 90.55,22.6 90.7,22.3 91.0,22.2 90.9,22.55 91.2,22.8 91.45,22.75 91.75,22.35 91.9,22.15 91.95,21.55 92.05,21.2 92.33,20.75 92.5,20.4 86.5,20.4');
+const RIVERS=['86.5,25.3 87.3,25.3 87.9,24.8 88.1,24.45 88.7,24.2 89.3,23.95 89.75,23.75 90.3,23.4 90.65,23.2 90.7,22.7','89.75,26.15 89.75,25.4 89.7,24.6 89.75,23.75','92.45,24.9 91.6,24.85 91.1,24.3 90.65,23.6 90.65,23.2','88.1,24.45 88.2,24.0 88.4,23.4 88.35,22.6 88.0,22.1 88.1,21.65','93.1,26.8 91.7,26.2 90.5,26.0 89.75,25.5'];
+const txt=(t,lo,la,c)=>{const [x,y]=P(lo,la);return `<text x="${x}" y="${y}" class="${c}">${t}</text>`};
+function drawMap(lands){
+ $('#svg').innerHTML=`<rect width="${W}" height="${H}" class="${lands?'sea':'ind'}"/>${lands||`<path class="sea" d="${path(SEA)}"/><path class="bd" d="${path(BD)}"/>`}
+ ${RIVERS.map(r=>`<path class="riv" d="${path(pairs(r),false)}"/>`).join('')}<g id="hl"></g>
+ ${txt('ভারত',86.75,22.9,'cn')}${txt('ভারত',90.7,25.7,'cn')}${txt('নেপাল',86.8,26.75,'cn')}${txt('ভুটান',90,26.78,'cn')}${txt('মিয়ানমার',92.05,20.95,'cn sm')}${txt('বঙ্গোপসাগর',89,21.15,'cn')}
+ ${[['ঢাকা',90.4,23.81],['চট্টগ্রাম',91.8,22.34],['সিলেট',91.87,24.9],['রাজশাহী',88.6,24.37],['খুলনা',89.55,22.82],['কলকাতা',88.36,22.57]].map(([n,a,b])=>{const [x,y]=P(a,b);return `<circle cx="${x}" cy="${y}" r="4" class="ct"/><text x="${+x+7}" y="${+y+5}" class="city">${n}</text>`}).join('')}`;
+ hl(curPin)}
+/* real borders (Natural Earth via world-atlas); the drawn outline stays if offline */
+function decode(t){const {scale:s,translate:tr}=t.transform;
+ const arcs=t.arcs.map(a=>{let x=0,y=0;return a.map(([dx,dy])=>{x+=dx;y+=dy;return [x*s[0]+tr[0],y*s[1]+tr[1]]})});
+ const ring=r=>r.flatMap((i,n)=>{const a=i<0?arcs[~i].slice().reverse():arcs[i];return n?a.slice(1):a});
+ const want={'356':'ind','050':'bd','524':'oth','064':'oth','104':'oth','156':'oth'};
+ return t.objects.countries.geometries.filter(g=>want[g.id]).map(g=>{const polys=g.type==='Polygon'?[g.arcs]:g.arcs;
+  return `<path class="${want[g.id]}" d="${polys.map(p=>p.map(r=>path(ring(r))).join('')).join('')}"/>`}).sort(a=>a.includes('"bd"')?1:-1).join('')}
+let curPin=0;
+const J=[ // name,lon,lat,area,extra,highlight blobs [lon,lat,rx,ry]
+['পুণ্ড্র',89.35,24.96,'বগুড়া (মহাস্থানগড়), রাজশাহী, রংপুর ও দিনাজপুরের অংশবিশেষ','রাজধানী পুণ্ড্রনগর (মহাস্থানগড়)',[[89.1,25.2,.8,.65]]],
+['কামরূপ',91.2,26.3,'রংপুর, জলপাইগুড়ি ও আসামের কামরূপ জেলা','',[[91.3,26.25,.9,.4],[89.1,26.1,.7,.4]]],
+['বরেন্দ্র',88.75,24.55,'বগুড়া, পাবনা ও রাজশাহীর অংশবিশেষ','',[[89,24.5,.75,.5]]],
+['গৌড়',88.13,24.95,'চাঁপাইনবাবগঞ্জ, রাজশাহীর কিছু অংশ, মালদহ, মুর্শিদাবাদ, বর্ধমান ও নদীয়া','রাজধানী কর্ণসুবর্ণ',[[88.1,24.3,.55,1.0]]],
+['কর্ণসুবর্ণ',88.18,24.02,'বর্ধমান, মুর্শিদাবাদ ও আশপাশের অঞ্চল','প্রাচীন নগর, গৌড়ের রাজধানী',[[88.15,24,.35,.3]]],
+['রাঢ়',87.35,23.45,'ভাগীরথী নদীর পশ্চিমাঞ্চল, কলকাতার দক্ষিণ-পশ্চিমাঞ্চল ও বাঁকুড়া','রাজধানী কোটিবর্ষ',[[87.5,23.3,.65,.85]]],
+['দণ্ডভুক্তি',87.15,22.3,'বর্ধমান, মেদিনীপুর ও সংলগ্ন অঞ্চল','',[[87.3,22.4,.6,.45]]],
+['তাম্রলিপ্তি',87.92,21.98,'পশ্চিমবঙ্গের মেদিনীপুর জেলা','',[[87.8,22.15,.45,.4]]],
+['বঙ্গ',89.6,23.3,'কুষ্টিয়া, যশোর, নদীয়া, শান্তিপুর, ঢাকা, ফরিদপুর ও বৃহত্তর ময়মনসিংহ','বিক্রমপুর ও সোনারগাঁও উল্লেখযোগ্য নগর',[[89.4,23.4,.9,.6],[90.3,24.6,.6,.6]]],
+['বিক্রমপুর',90.3,22.95,'মুন্সিগঞ্জ ও পার্শ্ববর্তী অঞ্চল','',[[90.45,23.5,.3,.25]]],
+['হরিকেল',92.0,22.7,'সিলেট, চট্টগ্রাম ও পার্বত্য চট্টগ্রাম','',[[91.85,24.6,.6,.5],[91.95,22.4,.5,.9]]],
+['সমতট',91.3,23.65,'বৃহত্তর কুমিল্লা ও নোয়াখালী অঞ্চল এবং ত্রিপুরা','রাজধানী বড় কামতা',[[91.2,23.2,.45,.55],[91.7,23.7,.45,.45]]]];
+function hl(i){const g=$('#hl');if(g)g.innerHTML=J[i][5].map(([lo,la,rx,ry])=>{const [x,y]=P(lo,la);return `<ellipse cx="${x}" cy="${y}" rx="${rx*.916*K}" ry="${ry*K}" class="blob"/>`}).join('')}
+const map=$('#map');
+function pick(i){curPin=i;$$('.pin').forEach((p,n)=>p.classList.toggle('on',n==i));const j=J[i];hl(i);$('#info').innerHTML=`<h3>${j[0]}</h3><dl><dt>বর্তমান অবস্থান</dt><dd>${j[3]}</dd>${j[4]?`<dt>বিশেষ তথ্য</dt><dd>${j[4]}</dd>`:''}</dl>`}
+J.forEach((j,i)=>{const [x,y]=P(j[1],j[2]),d=document.createElement('div');d.className='pin';d.style.cssText=`left:${x/W*100}%;top:${y/H*100}%`;d.innerHTML=`<button><b>${j[0]}</b><s></s></button>`;d.firstChild.onclick=()=>{pick(i);$('#info').scrollIntoView({block:'nearest',behavior:'smooth'})};map.append(d)});
+drawMap();pick(0);
+fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json').then(r=>r.json()).then(t=>drawMap(decode(t))).catch(()=>{});
+$('#all').innerHTML=J.map(j=>`<div class="row"><b>${j[0]}</b><br>${j[3]}${j[4]?`<br><span class="soft">${j[4]}</span>`:''}</div>`).join('');
+let flat=false,rz=-6,sx=null;const box=$('#mapbox');
+function tilt(){const x=flat?0:36,z=flat?0:rz;for(const [k,v] of [['--rx',x],['--rz',z],['--urx',-x],['--urz',-z]])map.style.setProperty(k,v+'deg')}
+tilt();
+$('#flat').onclick=e=>{flat=!flat;e.target.textContent=flat?'3D দৃশ্য':'2D দৃশ্য';tilt()};
+box.onpointerdown=e=>{if(!e.target.closest('button'))sx=e.clientX};
+addEventListener('pointermove',e=>{if(sx===null||flat)return;box.classList.add('drag');rz=Math.max(-20,Math.min(20,rz+(e.clientX-sx)*.2));sx=e.clientX;tilt()});
+['pointerup','pointercancel'].forEach(t=>addEventListener(t,()=>{sx=null;box.classList.remove('drag')}));
+
+/* hero: the ancient janapadas lighting up on today's map */
+const HJ=[['পুণ্ড্র','আজকের বগুড়া (মহাস্থানগড়)',[[89.35,24.96]]],['বরেন্দ্র','আজকের রাজশাহী অঞ্চল',[[88.7,24.5]]],['গৌড়','আজকের চাঁপাইনবাবগঞ্জ অঞ্চল',[[88.25,24.7]]],['বঙ্গ','আজকের ঢাকা ও ফরিদপুর অঞ্চল',[[90,23.55]]],['সমতট','আজকের কুমিল্লা ও নোয়াখালী',[[91.1,23.35]]],['হরিকেল','আজকের সিলেট ও চট্টগ্রাম',[[91.85,24.8],[91.9,22.35]]]];
+const land=path(BD);
+$('#hsvg').innerHTML=[30,25,20,15,10,5].map(d=>`<path class="hs" d="${land}" transform="translate(0 ${d})"/>`).join('')+`<path class="ht" d="${land}"/><g class="hd">${HJ.map(j=>`<g>${j[2].map(p=>{const [x,y]=P(p[0],p[1]);return `<circle class="wave" cx="${x}" cy="${y}" r="12"/><circle cx="${x}" cy="${y}" r="12"/>`}).join('')}</g>`).join('')}</g>`;
+let hi=0,timer;
+function beat(){$$('.hd>g').forEach((g,n)=>g.classList.toggle('on',n==hi));$('#hname').textContent=HJ[hi][0];$('#hplace').textContent=HJ[hi][1]}
+function auto(){clearInterval(timer);if(!still)timer=setInterval(()=>{hi=(hi+1)%HJ.length;beat()},2200)}
+$('#stage').onclick=()=>{hi=(hi+1)%HJ.length;beat();auto()};
+beat();auto();
+
+/* small locator maps on the site cards */
+$$('.site svg').forEach(s=>{const [x,y]=P(+s.dataset.lo,+s.dataset.la);s.innerHTML=`<path d="${path(BD)}"/><circle class="wave" cx="${x}" cy="${y}" r="20"/><circle cx="${x}" cy="${y}" r="20"/>`});
+
+/* card tilt */
+$$('.tilt').forEach(c=>{const reset=()=>c.style.transform='';c.onpointermove=e=>{if(still)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*14}deg) rotateX(${-y*14}deg)`};c.onpointerleave=c.onpointerup=c.onpointercancel=reset});
+
+/* quiz */
+const L=['ক','খ','গ','ঘ'];
+const Q=[ // question, source, options, answer, explanation
+['সিলেট কোন প্রাচীন জনপদের অন্তর্ভুক্ত ছিল?','MBBS 2023–24',['হরিকেল','বঙ্গ','গৌড়','পুণ্ড্র'],0,'হরিকেল জনপদের বিস্তার ছিল সিলেট, চট্টগ্রাম ও পার্বত্য চট্টগ্রাম অঞ্চলে।'],
+['বাংলার সবচেয়ে প্রাচীন জনপদ কোনটি?','MBBS 2022–23',['হরিকেল','পুণ্ড্র','গৌড়','তাম্রলিপ্তি'],1,'পুণ্ড্র বাংলার সর্বপ্রাচীন জনপদ। এর রাজধানী ছিল পুণ্ড্রনগর (মহাস্থানগড়)।'],
+['হরিকেল জনপদ বর্তমান কোন অঞ্চলের সঙ্গে সম্পর্কিত?','50th BCS, 46th BCS',['সিলেট ও চট্টগ্রাম','ঢাকা ও ময়মনসিংহ','কুমিল্লা ও নোয়াখালী','রাজশাহী ও রংপুর'],0,'হরিকেল পূর্ব বাংলার জনপদ: সিলেট ও চট্টগ্রাম। কুমিল্লা-নোয়াখালী ছিল সমতটে।'],
+['বাংলাদেশের প্রাচীনতম জনপদ/প্রাচীন বসতি হিসেবে কোনটি চিহ্নিত?','',['মহাস্থানগড়','পাহাড়পুর','ময়নামতি','উয়ারী-বটেশ্বর'],0,'মহাস্থানগড়ই প্রাচীন পুণ্ড্রনগর, সর্বপ্রাচীন জনপদ পুণ্ড্রের রাজধানী।'],
+['বাংলার সর্বপ্রাচীন জনপদের নাম কী?','44th, 36th, 43rd BCS',['পুণ্ড্র','তাম্রলিপ্তি','গৌড়','হরিকেল'],0,'সর্বপ্রাচীন জনপদ পুণ্ড্র, যার কেন্দ্র ছিল বগুড়ার মহাস্থানগড়।'],
+['বৃহত্তর ঢাকা জেলা প্রাচীনকালে কোন জনপদের অন্তর্ভুক্ত ছিল?','44th BCS',['সমতট','পুণ্ড্র','বঙ্গ','হরিকেল'],2,'ঢাকা, ফরিদপুর, যশোর, কুষ্টিয়া ও বৃহত্তর ময়মনসিংহ ছিল বঙ্গ জনপদে।'],
+['বাংলার আদি অধিবাসীগণ কোন ভাষাভাষী ছিলেন?','42nd BCS',['বাংলা','সংস্কৃত','হিন্দি','অস্ট্রিক'],3,'বাংলার আদি অধিবাসীরা অস্ট্রিক ভাষাভাষী ছিলেন। এরা ‘নিষাদ’ নামেও পরিচিত।'],
+['বাংলাদেশের সবচেয়ে প্রাচীন বসতি কোনটি?','41st BCS',['ময়নামতি','পুণ্ড্রবর্ধন','পাহাড়পুর','সোনারগাঁও'],1,'প্রদত্ত বিকল্পগুলোর মধ্যে পুণ্ড্রবর্ধনই সবচেয়ে প্রাচীন। এর কেন্দ্র পুণ্ড্রনগর বা মহাস্থানগড়।'],
+['প্রাচীন বাংলার হরিকেল জনপদের অন্তর্ভুক্ত এলাকা কোনটি?','38th, 36th BCS',['রাজশাহী','দিনাজপুর','খুলনা','চট্টগ্রাম'],3,'চট্টগ্রাম, পার্বত্য চট্টগ্রাম ও সিলেট ছিল হরিকেলের অন্তর্ভুক্ত।'],
+['বাঙালি জাতির প্রধান অংশ কোন মূল জাতিগোষ্ঠীর অন্তর্ভুক্ত?','36th, 33rd BCS',['দ্রাবিড়','নেগ্রিটো','ভোটচীনীয়','অস্ট্রিক'],3,'বাঙালি জাতির প্রধান অংশ গঠনে অস্ট্রিক জনগোষ্ঠীর ভূমিকাই মুখ্য।'],
+['প্রাচীন চন্দ্রদ্বীপের বর্তমান নাম কী?','30th BCS, 11th BCS',['মালদ্বীপ','সন্দ্বীপ','সিলেট','বরিশাল'],3,'বর্তমান বরিশাল অঞ্চলের প্রাচীন নাম চন্দ্রদ্বীপ।'],
+['বাঙালি জাতির প্রধান অংশ কোন মূল জাতিগোষ্ঠী থেকে গড়ে উঠেছে?','26th BCS',['দ্রাবিড়','নেগ্রিটো','ভোটচীনীয়','অস্ট্রিক'],3,'অস্ট্রিক জনগোষ্ঠী থেকেই বাঙালি জাতির প্রধান অংশ গড়ে উঠেছে।'],
+['প্রাচীন পুণ্ড্রনগর কোথায় অবস্থিত?','25th, 13th BCS',['ময়নামতি','বিক্রমপুর','মহাস্থানগড়','পাহাড়পুর'],2,'বগুড়ার মহাস্থানগড়ই প্রাচীন পুণ্ড্রনগর।'],
+['বর্তমান ঢাকা জেলা প্রাচীনকালে কোন জনপদের অন্তর্ভুক্ত ছিল?','24th BCS',['সমতট','পুণ্ড্র','বঙ্গ','হরিকেল'],2,'ঢাকা ছিল বঙ্গ জনপদের অংশ।'],
+['নিচের কোনটি বাংলার প্রাচীন জনপদ?','ঢাকা বিশ্ববিদ্যালয় B ইউনিট, 2021–22',['চন্দ্রদ্বীপ','ময়নামতি','হরিকেল','পাটলিপুত্র'],2,'হরিকেল একটি সুপরিচিত জনপদ। ময়নামতি প্রত্নস্থল, আর পাটলিপুত্র বাংলার বাইরের নগর।'],
+['‘বঙ্গ’ শব্দের প্রথম উল্লেখ দেখা যায়—','ঢাকা বিশ্ববিদ্যালয় C ইউনিট, 2021–22',['চর্যাপদের ভাষায়','ঋগ্বেদের ঐতরেয় আরণ্যকে','রামায়ণের প্রথম পরিচ্ছেদে','‘বাংলা ও বাঙালির ইতিহাস’ গ্রন্থে'],1,'‘বঙ্গ’ নামের প্রাচীনতম উল্লেখ পাওয়া যায় ঋগ্বেদের ঐতরেয় আরণ্যকে।'],
+['বাংলার প্রাচীন নগর কর্ণসুবর্ণের অবস্থান ছিল—','ঢাকা বিশ্ববিদ্যালয় B ইউনিট, 2017–18',['কুমিল্লায়','মুর্শিদাবাদে','রাজশাহীতে','বগুড়ায়'],1,'কর্ণসুবর্ণ ছিল মুর্শিদাবাদ অঞ্চলে। এটি গৌড়ের রাজধানী।'],
+['রাঢ় জনপদের রাজধানী কোনটি?','জাহাঙ্গীরনগর বিশ্ববিদ্যালয়, 2024–25',['কর্ণসুবর্ণ','কোটিবর্ষ','পুণ্ড্রনগর','সোনারগাঁও'],1,'রাঢ়ের রাজধানী কোটিবর্ষ। কর্ণসুবর্ণ ছিল গৌড়ের রাজধানী।']];
+let set=[],cur=0,ans={},streak=0;
+const quiz=$('#quiz');
+function start(list){set=list;cur=0;ans={};streak=0;show()}
+function inRun(){return !!quiz.querySelector('.qcard,.result')}
+function intro(){const best=store.get('ax-bn-best');quiz.innerHTML=`<div class="start"><h3>${bn(Q.length)}টি বিগত বছরের প্রশ্ন</h3><p class="soft">${best!=null?`তোমার সেরা স্কোর: ${bn(best)}/${bn(Q.length)}`:'তাড়াহুড়ো নেই। ব্যাখ্যা পড়ে পড়ে এগোও।'}</p><p style="margin-top:18px"><button class="btn" id="go">প্র্যাকটিস শুরু</button> <button class="btn alt" id="mix">এলোমেলো ক্রমে</button>${set.length&&Object.keys(ans).length<set.length?' <button class="btn alt" id="resume">আগেরটা চালিয়ে যাও</button>':''}</p></div>`;
+if($('#resume'))$('#resume').onclick=show;$('#go').onclick=()=>start(Q.map((_,i)=>i));$('#mix').onclick=()=>{const a=Q.map((_,i)=>i);for(let i=a.length-1;i;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}start(a)}}
+function show(){const id=set[cur],[q,s,o,a,x]=Q[id],p=ans[id],has=p!==undefined;
+const right=set.filter(i=>ans[i]===Q[i][3]).length;
+quiz.innerHTML=`<div class="meta"><span>প্রশ্ন ${bn(cur+1)}/${bn(set.length)}</span><span>সঠিক ${bn(right)}${streak>1?` · টানা ${bn(streak)} 🔥`:''}</span></div>
+<div class="dots" style="grid-template-columns:repeat(${set.length},1fr)">${set.map((i,n)=>`<i class="${ans[i]===undefined?'':ans[i]===Q[i][3]?'ok':'no'} ${n==cur?'cur':''}"></i>`).join('')}</div>
+<div class="qcard">${s?`<span class="src">${s}</span>`:''}<h3>${q}</h3>
+${o.map((t,i)=>`<button class="opt ${has?(i==a?'ok':i==p?'no':''):''}" data-i="${i}" ${has?'disabled':''}><k>${L[i]}</k><span>${t}</span><span class="mk">${has?(i==a?'✓':i==p?'✗':''):''}</span></button>`).join('')}
+${has?`<div class="fb"><strong class="${p==a?'g':'r'}">${p==a?'ঠিক হয়েছে!':'ভুল হয়েছে'}</strong><b>সঠিক উত্তর: ${L[a]}. ${o[a]}</b><p>${x}</p></div>`:''}
+<div class="nav"><button class="btn alt" id="prev" ${cur?'':'disabled'}>আগেরটি</button><button class="btn" id="next" ${has?'':'disabled'}>${cur==set.length-1?'ফলাফল দেখো':'পরের প্রশ্ন'}</button></div></div>`;
+quiz.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[id]=+b.dataset.i;if(ans[id]===a){streak++;burst(b)}else{streak=0;navigator.vibrate&&navigator.vibrate(80)}show();const card=quiz.querySelector('.qcard');card.style.animation='none';quiz.querySelector('.fb').scrollIntoView({block:'nearest',behavior:'smooth'})});
+$('#prev').onclick=()=>{cur--;show()};
+$('#next').onclick=()=>{if(cur<set.length-1){cur++;show();quiz.scrollIntoView({behavior:'smooth'})}else finish()}}
+function finish(){const wrong=set.filter(i=>ans[i]!==Q[i][3]),sc=set.length-wrong.length;mark(3);
+if(set.length==Q.length)store.set('ax-bn-best',Math.max(sc,store.get('ax-bn-best')||0));
+quiz.innerHTML=`<div class="result"><div class="big">${bn(sc)}/${bn(set.length)}</div><h3>${wrong.length==0?'অসাধারণ! সব ঠিক।':sc/set.length>=.7?'দারুণ! ভুলগুলো আরেকবার দেখে নাও।':'আরেকবার রিভিশন দিলে আরও ভালো হবে।'}</h3><p style="margin-top:14px">${wrong.length?'<button class="btn" id="redo">ভুলগুলো আবার</button>':''}<button class="btn alt" id="again">নতুন করে শুরু</button></p></div>`;
+if(wrong.length)$('#redo').onclick=()=>start(wrong);$('#again').onclick=intro;quiz.scrollIntoView({behavior:'smooth'})}
+function burst(el){if(still)return;const r=el.getBoundingClientRect();for(let i=0;i<22;i++){const s=document.createElement('i');s.className='spark';s.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/2}px;background:${['#f6c662','#36d6a4','#e8734a','#fff'][i%4]}`;document.body.append(s);s.animate([{transform:'none',opacity:1},{transform:`translate(${(Math.random()-.5)*300}px,${(Math.random()-.7)*220}px) rotate3d(1,1,1,${Math.random()*700}deg)`,opacity:0}],{duration:900,easing:'cubic-bezier(.1,.8,.3,1)'}).onfinish=()=>s.remove()}}
+intro();
+</script>
+</body></html>
