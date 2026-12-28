@@ -1,326 +1,499 @@
 <!doctype html>
-<html lang="en">
+<html lang="bn">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ACADEX | GK Weapon</title><meta name="description" content="ACADEX GK Weapon: Bangladesh affairs, international affairs and admission GK for medical admission.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081626">
+<title>ACADEX | GK Weapon</title>
+<meta name="description" content="ACADEX GK Weapon — medical admission general knowledge topic library, practice and study resources.">
 <link rel="stylesheet" href="style.css">
+
 <style>
-/* GK Weapon dashboard (scoped with gk- prefix) */
-.gk-dash{padding:28px;margin:24px 0;border-radius:18px;background:linear-gradient(135deg,#081626,#102b45);border:1px solid #d4af3755;box-shadow:0 12px 32px rgba(8,22,38,.10);color:#fff}
-.gk-dash h2{color:#fff;margin:0 0 8px}
-.gk-dash p{color:#c9d4df;line-height:1.7;margin:0 0 16px}
+/* =========================================================
+   ACADEX GK WEAPON — PREMIUM NAVY & GOLD DASHBOARD
+   Page-specific styles; keeps the shared site stylesheet.
+========================================================= */
+:root{
+  --gk-navy:#081626;
+  --gk-navy-2:#10243a;
+  --gk-navy-3:#142d47;
+  --gk-gold:#d4af37;
+  --gk-ivory:#fafaf8;
+  --gk-muted:#aebbc9;
+  --gk-line:rgba(212,175,55,.22);
+}
+.gk-page{padding-bottom:42px}
+.gk-hero{
+  position:relative;overflow:hidden;
+  padding:clamp(28px,6vw,54px);
+  margin:22px 0 26px;
+  border-radius:22px;
+  color:#fff;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(212,175,55,.17),transparent 28%),
+    radial-gradient(circle at 5% 100%,rgba(61,217,197,.08),transparent 30%),
+    linear-gradient(135deg,#081626 0%,#102b45 58%,#0a1a2b 100%);
+  border:1px solid rgba(212,175,55,.34);
+  box-shadow:0 18px 48px rgba(8,22,38,.2);
+}
+.gk-hero:after{
+  content:"";position:absolute;width:210px;height:210px;border:1px solid rgba(212,175,55,.13);
+  border-radius:50%;right:-75px;bottom:-125px;box-shadow:0 0 0 24px rgba(212,175,55,.025),0 0 0 48px rgba(212,175,55,.02);
+  pointer-events:none;
+}
+.gk-eyebrow,.library-eyebrow{
+  color:var(--gk-gold);font-size:10px;font-weight:850;letter-spacing:2.5px;text-transform:uppercase
+}
+.gk-hero h1{color:#fff;font-size:clamp(30px,6vw,48px);line-height:1.12;margin:12px 0}
+.gk-hero .gk-hero-copy{max-width:650px;color:#c9d4df;font-size:14px;line-height:1.85;margin:0}
+.gk-hero-line{width:54px;height:3px;background:var(--gk-gold);border-radius:9px;margin:20px 0}
+.gk-dash{
+  padding:clamp(20px,4vw,30px);margin:0 0 30px;border-radius:18px;
+  background:linear-gradient(135deg,#0d2034,#132e49);
+  border:1px solid rgba(212,175,55,.3);box-shadow:0 12px 32px rgba(8,22,38,.12);color:#fff
+}
+.gk-dash-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.gk-dash h2{color:#fff;margin:0 0 8px;font-size:clamp(19px,4vw,25px)}
+.gk-dash p{color:#c9d4df;line-height:1.75;margin:0 0 17px;font-size:13px}
+.gk-dash-mark{color:var(--gk-gold);font-size:10px;font-weight:800;letter-spacing:1.5px;white-space:nowrap}
 .gk-actions{display:flex;flex-wrap:wrap;gap:10px}
-.gk-btn{display:inline-block;padding:13px 22px;border-radius:9px;background:#d4af37;color:#081626;text-decoration:none;font-weight:800}
-.gk-btn.ghost{background:transparent;color:#d4af37;border:1px solid #d4af37}
-.gk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:18px}
-.gk-stat{padding:12px;border-radius:10px;background:#ffffff12;border:1px solid #d4af3733}
-.gk-stat b{display:block;color:#d4af37;font-size:15px}
-.gk-stat span{color:#aebdcb;font-size:12px}
-.gk-topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.gk-topic{padding:20px;border-radius:14px;background:#fff;border:1px solid #d4af3755;box-shadow:0 8px 22px rgba(8,22,38,.08);color:#081626}
-.gk-topic .symbol{font-size:28px}
-.gk-topic h3{margin:8px 0 6px;color:#081626}
-.gk-topic ul{margin:0;padding-left:18px;color:#3b4b5c;line-height:1.7;font-size:14px}
-.gk-badge{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#d4af3726;color:#7a5f0c}
-.gk-upcoming{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.gk-up{padding:20px;border-radius:14px;background:#f6f8fb;border:1px dashed #d4af37;color:#081626}
-.gk-up h3{margin:8px 0 6px}
-.gk-up p{margin:0;color:#3b4b5c;font-size:14px;line-height:1.6}
+.gk-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 17px;border-radius:9px;background:var(--gk-gold);color:#081626;
+  text-decoration:none;font-size:12px;font-weight:850;border:1px solid var(--gk-gold);transition:.2s ease
+}
+.gk-btn:hover{transform:translateY(-2px);box-shadow:0 7px 18px rgba(212,175,55,.18)}
+.gk-btn.ghost{background:transparent;color:var(--gk-gold)}
+.gk-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.gk-stat{padding:12px 14px;border-radius:11px;background:rgba(255,255,255,.055);border:1px solid rgba(212,175,55,.18)}
+.gk-stat b{display:block;color:var(--gk-gold);font-size:16px;margin-bottom:3px}
+.gk-stat span{color:#aebdcb;font-size:11px}
+.gk-library{padding-top:12px;padding-bottom:38px}
+.library-heading{margin-bottom:22px}
+.library-heading h2{color:var(--gk-navy);font-size:clamp(23px,5vw,31px);margin:8px 0 6px}
+.library-heading p{color:#657386;font-size:13px;margin:0}
+.gk-search-box{
+  display:flex;align-items:center;gap:11px;background:#fff;border:1px solid #d9e0e7;
+  border-radius:13px;padding:13px 15px;margin:20px 0 24px;
+  box-shadow:0 7px 22px rgba(8,22,38,.055);transition:.2s ease
+}
+.gk-search-box:focus-within{border-color:var(--gk-gold);box-shadow:0 0 0 3px rgba(212,175,55,.12)}
+.gk-search-icon{font-size:23px;color:#a17d17;line-height:1}
+.gk-search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#10243a;font-size:13px}
+.gk-search-box input::placeholder{color:#8995a3}
+.gk-search-clear{border:0;background:#f2f4f6;color:#526174;border-radius:7px;padding:6px 9px;font-size:11px;cursor:pointer}
+.library-info{display:flex;justify-content:space-between;gap:10px;color:#8793a1;font-size:9px;letter-spacing:1.4px;font-weight:850;margin-bottom:11px}
+.gk-category-list{display:flex;flex-direction:column;gap:11px}
+.gk-category{
+  background:linear-gradient(135deg,#fff,#fbfcfd);border:1px solid #e1e6eb;
+  border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(8,22,38,.045);
+  transition:border-color .2s,box-shadow .2s
+}
+.gk-category[open]{border-color:rgba(212,175,55,.75);box-shadow:0 9px 25px rgba(8,22,38,.075)}
+.gk-category summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:13px;
+  padding:15px 16px;min-height:72px;-webkit-tap-highlight-color:transparent
+}
+.gk-category summary::-webkit-details-marker{display:none}
+.gk-category summary:focus-visible{outline:2px solid var(--gk-gold);outline-offset:-3px}
+.category-icon{
+  width:42px;height:42px;flex-shrink:0;display:grid;place-items:center;border-radius:12px;
+  background:rgba(212,175,55,.13);font-size:21px
+}
+.category-name{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.category-name strong{color:#10243a;font-size:14px;font-weight:850}
+.category-name small{color:#7d8997;font-size:11px}
+.category-count{font-size:9px;color:#8a6b14;background:#f7f0d9;border:1px solid #eee1b6;border-radius:20px;padding:5px 8px;white-space:nowrap;font-weight:800}
+.category-arrow{color:#9a781c;font-size:20px;transition:transform .22s}
+.gk-category[open] .category-arrow{transform:rotate(180deg)}
+.gk-topic-list{border-top:1px solid #edf0f3;padding:8px 13px 13px}
+.topic-group-label{
+  color:#9b791c;font-size:9px;font-weight:900;letter-spacing:1.1px;
+  padding:12px 7px 7px;text-transform:uppercase
+}
+.gk-topic-link{
+  display:flex;align-items:center;gap:11px;text-decoration:none;color:#26384b;
+  padding:12px 9px;border-bottom:1px solid #edf0f3;border-radius:8px;transition:background .18s
+}
+.gk-topic-link:last-child{border-bottom:0}
+.gk-topic-link:hover,.gk-topic-link:active{background:#fbf7e9}
+.topic-number{color:#a48222;font-size:10px;font-weight:900;min-width:23px}
+.topic-title{flex:1;font-size:12px;font-weight:650;line-height:1.5}
+.topic-action{color:#a48222;font-size:16px}
+.topic-coming{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  padding:11px 8px;color:#647386;font-size:12px;border-bottom:1px solid #edf0f3
+}
+.topic-coming:last-child{border-bottom:0}
+.topic-coming span{
+  color:#9b791c;background:#f8f1dc;border:1px solid #eee3bf;padding:4px 7px;
+  border-radius:5px;font-size:8px;font-weight:900;letter-spacing:.5px;white-space:nowrap
+}
+.gk-no-result{text-align:center;padding:35px 15px;color:#24384d;background:#fff;border:1px dashed #d8dee5;border-radius:14px;margin-top:12px}
+.gk-no-result[hidden]{display:none}
+.gk-no-result>span{display:block;font-size:30px;margin-bottom:10px}
+.gk-no-result strong{font-size:14px}
+.gk-no-result p{color:#8290a0;font-size:12px;margin:7px 0 0}
+.gk-section-title{margin:28px 0 14px}
+.gk-section-title h2{font-size:21px;margin:0 0 6px;color:#10243a}
+.gk-section-title p{font-size:12px;color:#788596;margin:0}
+.gk-video-card{
+  background:#fff;border:1px solid #e2e7ec;border-radius:15px;padding:17px;
+  box-shadow:0 8px 22px rgba(8,22,38,.055);max-width:620px
+}
+.gk-video-card h3{margin:0 0 5px;color:#10243a;font-size:16px}
+.gk-video-card p{margin:0 0 12px;color:#718093;font-size:12px}
+.gk-video-frame{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#081626}
+.gk-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gk-watch{display:inline-block;margin-top:12px;padding:10px 14px;background:#081626;color:#d4af37;border-radius:8px;text-decoration:none;font-size:11px;font-weight:800}
+@media(max-width:560px){
+  .gk-hero{margin:14px 0 20px;border-radius:16px}
+  .gk-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .gk-stat{padding:10px 8px}
+  .gk-stat b{font-size:13px}
+  .gk-stat span{font-size:9px}
+  .gk-category summary{padding:13px 11px;gap:10px}
+  .category-icon{width:38px;height:38px;font-size:19px}
+  .category-name strong{font-size:12px}
+  .category-count{font-size:8px;padding:4px 6px}
+  .gk-topic-list{padding-left:9px;padding-right:9px}
+  .topic-title{font-size:11px}
+  .library-info{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .gk-btn,.gk-category,.category-arrow,.gk-topic-link{transition:none}
+}
 </style>
 </head>
-<body>
-<header><div class="container">
-  <div class="brand"><a class="logo" href="index.html">ACADEX</a><div class="tagline">MASTER THE BASICS. CONQUER THE ADMISSIONS.</div></div>
-  <nav><a href="index.html">Home</a>
-<a href="biology.html">Biology</a>
-<a href="chemistry.html">Chemistry</a>
-<a href="physics.html">Physics</a>
-<a href="gk.html">GK Weapon</a>
-<a href="english.html">English</a></nav>
-</div></header>
-<main class="container">
-  <section class="hero"><div class="eyebrow">ACADEX SUBJECT HUB</div><h1>🌍 GK Weapon</h1><p class="intro">Bangladesh • International Affairs • Admission GK</p></section>
 
-  <!-- GK DASHBOARD -->
-  <section class="section" id="gk-dashboard">
-    <div class="gk-dash">
-      <h2>🎯 GK Weapon Dashboard</h2>
-      <p>মেডিকেল ভর্তি পরীক্ষার GK এক জায়গায়: টপিক পড়ো, MCQ প্র্যাকটিস করো, ভুলগুলো ঝালাই করো।</p>
-      <div class="gk-actions">
-        <a class="gk-btn" href="gk-mcq.html">GK MCQ Practice শুরু করো</a>
-        <a class="gk-btn ghost" href="#gk-topics">টপিক দেখো</a>
-        <a class="gk-btn ghost" href="#pdfs">PDF Books</a>
+<body>
+<header>
+  <div class="container">
+    <div class="brand">
+      <a class="logo" href="index.html">ACADEX</a>
+      <div class="tagline">MASTER THE BASICS. CONQUER THE ADMISSIONS.</div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="biology.html">Biology</a>
+      <a href="chemistry.html">Chemistry</a>
+      <a href="physics.html">Physics</a>
+      <a href="gk.html" aria-current="page">GK Weapon</a>
+      <a href="english.html">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container gk-page">
+
+  <!-- HERO -->
+  <section class="gk-hero">
+    <div class="gk-eyebrow">ACADEX SUBJECT HUB • GENERAL KNOWLEDGE</div>
+    <h1>🌍 GK Weapon</h1>
+    <div class="gk-hero-line"></div>
+    <p class="gk-hero-copy">
+      Bangladesh Affairs • International Affairs • Science • Geography • Literature
+      <br>ভর্তি পরীক্ষার গুরুত্বপূর্ণ সাধারণ জ্ঞান—একটি গোছানো লাইব্রেরিতে।
+    </p>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="gk-dash" id="gk-dashboard">
+    <div class="gk-dash-head">
+      <div>
+        <div class="gk-eyebrow">YOUR KNOWLEDGE COMMAND CENTRE</div>
+        <h2>🎯 GK Weapon Dashboard</h2>
+        <p>টপিক পড়ো, MCQ অনুশীলন করো, নিজের প্রস্তুতিকে আরও শক্তিশালী করো।</p>
       </div>
-      <div class="gk-stats">
-        <div class="gk-stat"><b>6 বিভাগ</b><span>Topic categories</span></div>
-        <div class="gk-stat"><b>2 মোড</b><span>Practice &amp; Exam</span></div>
-        <div class="gk-stat"><b>Free</b><span>সবার জন্য উন্মুক্ত</span></div>
-      </div>
+      <div class="gk-dash-mark">LEARN • PRACTICE • MASTER</div>
+    </div>
+
+    <div class="gk-actions">
+      <a class="gk-btn" href="gk-mcq.html">GK MCQ Practice শুরু করো ↗</a>
+      <a class="gk-btn ghost" href="#gk-topics">টপিক লাইব্রেরি ↓</a>
+      <a class="gk-btn ghost" href="#videos">Video Library ↗</a>
+    </div>
+
+    <div class="gk-stats">
+      <div class="gk-stat"><b>৭টি বিভাগ</b><span>Topic categories</span></div>
+      <div class="gk-stat"><b>১৬টি টপিক</b><span>Published study pages</span></div>
+      <div class="gk-stat"><b>Free</b><span>সবার জন্য উন্মুক্ত</span></div>
     </div>
   </section>
 
-  
+  <!-- TOPIC LIBRARY -->
+  <section class="section gk-library" id="gk-topics">
+    <div class="library-heading">
+      <div class="library-eyebrow">ACADEX • KNOWLEDGE HUB</div>
+      <h2>📚 GK Topic Library</h2>
+      <p>একটি বিভাগ বেছে নাও, পছন্দের টপিক খুলে পড়া শুরু করো।</p>
+    </div>
 
-<!-- PREMIUM GK TOPIC LIBRARY -->
-<section class="section gk-library" id="gk-topics">
+    <label class="gk-search-box" for="gkTopicSearch">
+      <span class="gk-search-icon" aria-hidden="true">⌕</span>
+      <input type="search" id="gkTopicSearch"
+        placeholder="টপিক খুঁজুন... যেমন: ভাষা আন্দোলন, মুক্তিযুদ্ধ"
+        autocomplete="off">
+      <button class="gk-search-clear" id="gkSearchClear" type="button">Clear</button>
+    </label>
 
-  <div class="library-heading">
-    <div class="library-eyebrow">ACADEX • KNOWLEDGE HUB</div>
-    <h2>📚 GK Topic Library</h2>
-    <p>Explore. Learn. Revise. Conquer.</p>
-  </div>
+    <div class="library-info">
+      <span>EXPLORE BY CATEGORY</span>
+      <span>16 PUBLISHED TOPICS</span>
+    </div>
 
-  <!-- SEARCH -->
-  <div class="gk-search-box">
-    <span>⌕</span>
-    <input
-      type="search"
-      id="gkTopicSearch"
-      placeholder="টপিক খুঁজুন... যেমন: ভাষা আন্দোলন"
-      autocomplete="off"
-    >
-    <span class="search-label">SEARCH</span>
-  </div>
+    <div class="gk-category-list" id="gkCategoryList">
 
-  <div class="library-info">
-    <span>EXPLORE BY CATEGORY</span>
-    <span>TOPIC COLLECTION</span>
-  </div>
+      <!-- 01 BANGLADESH AFFAIRS -->
+      <details class="gk-category" open>
+        <summary>
+          <span class="category-icon">🇧🇩</span>
+          <span class="category-name">
+            <strong>Bangladesh Affairs</strong>
+            <small>বাংলাদেশ বিষয়াবলি</small>
+          </span>
+          <span class="category-count">13 TOPICS</span>
+          <span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
 
-  <div class="gk-category-list" id="gkCategoryList">
+          <div class="topic-group-label">ঐতিহাসিক বাংলাদেশ</div>
 
-    <!-- 01 BANGLADESH AFFAIRS -->
-    <details class="gk-category" open>
-      <summary>
-        <span class="category-icon">🇧🇩</span>
-        <span class="category-name">
-          <strong>Bangladesh Affairs</strong>
-          <small>বাংলাদেশ বিষয়াবলি</small>
-        </span>
-        <span class="category-arrow">⌄</span>
-      </summary>
+          <a class="gk-topic-link" href="acadex-ancient-bengal-design-2-atlas.html">
+            <span class="topic-number">01</span><span class="topic-title">প্রাচীন বাংলার জনপদ</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-ancient-bengal-dynasties-flashcard.html">
+            <span class="topic-number">02</span><span class="topic-title">প্রাচীন বাংলার রাজবংশ</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-muslim-rule-in-india-flashcard.html">
+            <span class="topic-number">03</span><span class="topic-title">ভারতবর্ষে মুসলিম শাসন</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-banglay-muslim-shashon-flashcard.html">
+            <span class="topic-number">04</span><span class="topic-title">বাংলায় মুসলিম শাসন</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-mughal-nawab-english-flashcard.html">
+            <span class="topic-number">05</span><span class="topic-title">মুঘল ও নবাবি আমল</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-english-rule-3d-onepage.html">
+            <span class="topic-number">06</span><span class="topic-title">ব্রিটিশ শাসনামল</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-pakistan-3d-onepage.html">
+            <span class="topic-number">07</span><span class="topic-title">পাকিস্তান শাসনামল</span><span class="topic-action">↗</span>
+          </a>
 
-      <div class="gk-topic-list">
+          <div class="topic-group-label">বাংলাদেশ পরিচিতি ও গুরুত্বপূর্ণ তথ্য</div>
 
-        <div class="topic-group-label">ঐতিহাসিক বাংলাদেশ</div>
+          <a class="gk-topic-link" href="acadex-bangladesh-porichiti-3d.html">
+            <span class="topic-number">08</span><span class="topic-title">বাংলাদেশ পরিচিতি</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-jonosonkhya-nrigoshthi-3d.html">
+            <span class="topic-number">09</span><span class="topic-title">জনসংখ্যা ও নৃগোষ্ঠী</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-gurutvopurno-bektitto-3d.html">
+            <span class="topic-number">10</span><span class="topic-title">গুরুত্বপূর্ণ ব্যক্তিত্ব</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-swadhinota-poroborti-3d.html">
+            <span class="topic-number">11</span><span class="topic-title">স্বাধীনতা-পরবর্তী বাংলাদেশ</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-gurutvopurno-dibos-3d.html">
+            <span class="topic-number">12</span><span class="topic-title">গুরুত্বপূর্ণ দিবস</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-prothom-brihottomo-khudrotomo-3d.html">
+            <span class="topic-number">13</span><span class="topic-title">প্রথম, বৃহত্তম ও ক্ষুদ্রতম</span><span class="topic-action">↗</span>
+          </a>
 
-        <a class="gk-topic-link" href="acadex-ancient-bengal-design-2-atlas.html">
-          <span class="topic-number">01</span>
-          <span class="topic-title">প্রাচীন বাংলার জনপদ</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <a class="gk-topic-link" href="acadex-ancient-bengal-dynasties-flashcard.html">
-          <span class="topic-number">02</span>
-          <span class="topic-title">প্রাচীন বাংলার রাজবংশ</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <a class="gk-topic-link" href="acadex-muslim-rule-in-india-flashcard.html">
-          <span class="topic-number">03</span>
-          <span class="topic-title">ভারতবর্ষে মুসলিম শাসন</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <a class="gk-topic-link" href="acadex-banglay-muslim-shashon-flashcard.html">
-          <span class="topic-number">04</span>
-          <span class="topic-title">বাংলায় মুসলিম শাসন</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <a class="gk-topic-link" href="acadex-mughal-nawab-english-flashcard.html">
-          <span class="topic-number">05</span>
-          <span class="topic-title">মুঘল ও নবাবি আমল</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <a class="gk-topic-link" href="acadex-english-rule-3d-onepage.html">
-          <span class="topic-number">06</span>
-          <span class="topic-title">ব্রিটিশ শাসনামল</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <a class="gk-topic-link" href="acadex-pakistan-3d-onepage.html">
-          <span class="topic-number">07</span>
-          <span class="topic-title">পাকিস্তান শাসনামল</span>
-          <span class="topic-action">↗</span>
-        </a>
-
-        <div class="topic-group-label">অন্যান্য বাংলাদেশ বিষয়াবলি</div>
-
-        <div class="topic-coming">
-          সংবিধান ও রাষ্ট্রব্যবস্থা
-          <span>UPCOMING</span>
+          <div class="topic-group-label">আরও আসছে</div>
+          <div class="topic-coming">সংবিধান ও রাষ্ট্রব্যবস্থা <span>UPCOMING</span></div>
+          <div class="topic-coming">অর্থনীতি ও উন্নয়ন <span>UPCOMING</span></div>
+          <div class="topic-coming">জেলা, নদী ও ভৌগোলিক তথ্য <span>UPCOMING</span></div>
         </div>
-        <div class="topic-coming">
-          অর্থনীতি ও উন্নয়ন
-          <span>UPCOMING</span>
+      </details>
+
+      <!-- 02 INTERNATIONAL -->
+      <details class="gk-category">
+        <summary>
+          <span class="category-icon">🌐</span>
+          <span class="category-name"><strong>International Affairs</strong><small>আন্তর্জাতিক বিষয়াবলি</small></span>
+          <span class="category-count">IN DEVELOPMENT</span><span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
+          <div class="topic-coming">জাতিসংঘ ও আন্তর্জাতিক সংস্থা <span>UPCOMING</span></div>
+          <div class="topic-coming">দেশ, রাজধানী ও মুদ্রা <span>UPCOMING</span></div>
+          <div class="topic-coming">চলমান বিশ্ব ঘটনা <span>UPCOMING</span></div>
+          <div class="topic-coming">চুক্তি ও সম্মেলন <span>UPCOMING</span></div>
         </div>
-        <div class="topic-coming">
-          জেলা, নদী ও ভৌগোলিক তথ্য
-          <span>UPCOMING</span>
+      </details>
+
+      <!-- 03 SCIENCE -->
+      <details class="gk-category">
+        <summary>
+          <span class="category-icon">🔬</span>
+          <span class="category-name"><strong>Science &amp; Technology</strong><small>বিজ্ঞান ও প্রযুক্তি</small></span>
+          <span class="category-count">IN DEVELOPMENT</span><span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
+          <div class="topic-coming">আবিষ্কার ও আবিষ্কারক <span>UPCOMING</span></div>
+          <div class="topic-coming">দৈনন্দিন বিজ্ঞান <span>UPCOMING</span></div>
+          <div class="topic-coming">মহাকাশ ও মহাকাশ গবেষণা <span>UPCOMING</span></div>
+          <div class="topic-coming">স্বাস্থ্য ও চিকিৎসা-সংক্রান্ত GK <span>UPCOMING</span></div>
         </div>
+      </details>
 
-      </div>
-    </details>
-
-    <!-- 02 INTERNATIONAL -->
-    <details class="gk-category">
-      <summary>
-        <span class="category-icon">🌐</span>
-        <span class="category-name">
-          <strong>International Affairs</strong>
-          <small>আন্তর্জাতিক বিষয়াবলি</small>
-        </span>
-        <span class="category-arrow">⌄</span>
-      </summary>
-
-      <div class="gk-topic-list">
-        <div class="topic-coming">জাতিসংঘ ও আন্তর্জাতিক সংস্থা <span>UPCOMING</span></div>
-        <div class="topic-coming">দেশ, রাজধানী ও মুদ্রা <span>UPCOMING</span></div>
-        <div class="topic-coming">চলমান বিশ্ব ঘটনা <span>UPCOMING</span></div>
-        <div class="topic-coming">চুক্তি ও সম্মেলন <span>UPCOMING</span></div>
-      </div>
-    </details>
-
-    <!-- 03 SCIENCE -->
-    <details class="gk-category">
-      <summary>
-        <span class="category-icon">🔬</span>
-        <span class="category-name">
-          <strong>Science & Technology</strong>
-          <small>বিজ্ঞান ও প্রযুক্তি</small>
-        </span>
-        <span class="category-arrow">⌄</span>
-      </summary>
-
-      <div class="gk-topic-list">
-        <div class="topic-coming">আবিষ্কার ও আবিষ্কারক <span>UPCOMING</span></div>
-        <div class="topic-coming">দৈনন্দিন বিজ্ঞান <span>UPCOMING</span></div>
-        <div class="topic-coming">মহাকাশ ও মহাকাশ গবেষণা <span>UPCOMING</span></div>
-        <div class="topic-coming">স্বাস্থ্য ও চিকিৎসা-সংক্রান্ত GK <span>UPCOMING</span></div>
-      </div>
-    </details>
-
-    <!-- 04 GEOGRAPHY -->
-    <details class="gk-category">
-      <summary>
-        <span class="category-icon">🗺️</span>
-        <span class="category-name">
-          <strong>Geography</strong>
-          <small>ভূগোল ও পরিবেশ</small>
-        </span>
-        <span class="category-arrow">⌄</span>
-      </summary>
-
-      <div class="gk-topic-list">
-        <div class="topic-coming">মহাদেশ, মহাসাগর ও পর্বত <span>UPCOMING</span></div>
-        <div class="topic-coming">নদী, হ্রদ ও মরুভূমি <span>UPCOMING</span></div>
-        <div class="topic-coming">জলবায়ু ও প্রাকৃতিক সম্পদ <span>UPCOMING</span></div>
-        <div class="topic-coming">বাংলাদেশের ভৌগোলিক অবস্থান <span>UPCOMING</span></div>
-      </div>
-    </details>
-
-    <!-- 05 LITERATURE -->
-    <details class="gk-category">
-      <summary>
-        <span class="category-icon">📖</span>
-        <span class="category-name">
-          <strong>Literature</strong>
-          <small>সাহিত্য ও সংস্কৃতি</small>
-        </span>
-        <span class="category-arrow">⌄</span>
-      </summary>
-
-      <div class="gk-topic-list">
-        <div class="topic-coming">বাংলা সাহিত্যিক ও তাঁদের রচনা <span>UPCOMING</span></div>
-        <div class="topic-coming">বিশ্বসাহিত্য <span>UPCOMING</span></div>
-        <div class="topic-coming">পুরস্কারপ্রাপ্ত সাহিত্যকর্ম <span>UPCOMING</span></div>
-        <div class="topic-coming">উক্তি ও ছদ্মনাম <span>UPCOMING</span></div>
-      </div>
-    </details>
-
-    <!-- 06 AWARDS -->
-    <details class="gk-category">
-      <summary>
-        <span class="category-icon">🏅</span>
-        <span class="category-name">
-          <strong>Awards & Recognition</strong>
-          <small>পুরস্কার ও সম্মাননা</small>
-        </span>
-        <span class="category-arrow">⌄</span>
-      </summary>
-
-      <div class="gk-topic-list">
-        <div class="topic-coming">নোবেল পুরস্কার <span>UPCOMING</span></div>
-        <div class="topic-coming">একুশে পদক ও স্বাধীনতা পুরস্কার <span>UPCOMING</span></div>
-        <div class="topic-coming">আন্তর্জাতিক সম্মাননা <span>UPCOMING</span></div>
-        <div class="topic-coming">খেলাধুলার পুরস্কার <span>UPCOMING</span></div>
-      </div>
-    </details>
-
-  </div>
-
-  <div class="gk-no-result" id="gkNoResult" hidden>
-    <span>🔎</span>
-    <strong>কোনো টপিক পাওয়া যায়নি</strong>
-    <p>অন্য কোনো শব্দ দিয়ে খুঁজে দেখুন।</p>
-  </div>
-
-</section>
-
-  <!-- END ACADEX GK MCQ PRACTICE -->
-
-  <section class="section" id="videos"><h2>▶️ YouTube Video Library</h2><p class="intro">Watch selected ACADEX study videos.</p><div class="grid">
-      <article class="card">
-        <div class="symbol">▶️</div><h3>GK Weapon</h3>
-        <p>ACADEX video resource.</p>
-        <div style="position:relative;padding-top:56.25%;margin:12px 0;border-radius:10px;overflow:hidden">
-          <iframe src="https://www.youtube.com/embed/QRQGggVnhkA" title="GK Weapon" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <!-- 04 GEOGRAPHY -->
+      <details class="gk-category">
+        <summary>
+          <span class="category-icon">🗺️</span>
+          <span class="category-name"><strong>Geography</strong><small>ভূগোল ও পরিবেশ</small></span>
+          <span class="category-count">1 TOPIC</span><span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
+          <a class="gk-topic-link" href="acadex-bhuprokriti-3d.html">
+            <span class="topic-number">01</span><span class="topic-title">বাংলাদেশের ভূপ্রকৃতি</span><span class="topic-action">↗</span>
+          </a>
+          <div class="topic-group-label">আরও আসছে</div>
+          <div class="topic-coming">মহাদেশ, মহাসাগর ও পর্বত <span>UPCOMING</span></div>
+          <div class="topic-coming">নদী, হ্রদ ও মরুভূমি <span>UPCOMING</span></div>
+          <div class="topic-coming">জলবায়ু ও প্রাকৃতিক সম্পদ <span>UPCOMING</span></div>
+          <div class="topic-coming">বাংলাদেশের ভৌগোলিক অবস্থান <span>UPCOMING</span></div>
         </div>
-        <a class="button small" href="https://www.youtube.com/watch?v=QRQGggVnhkA" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
-      </article></div></section>
+      </details>
+
+      <!-- 05 LITERATURE -->
+      <details class="gk-category">
+        <summary>
+          <span class="category-icon">📖</span>
+          <span class="category-name"><strong>Literature</strong><small>সাহিত্য ও সংস্কৃতি</small></span>
+          <span class="category-count">IN DEVELOPMENT</span><span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
+          <div class="topic-coming">বাংলা সাহিত্যিক ও তাঁদের রচনা <span>UPCOMING</span></div>
+          <div class="topic-coming">বিশ্বসাহিত্য <span>UPCOMING</span></div>
+          <div class="topic-coming">পুরস্কারপ্রাপ্ত সাহিত্যকর্ম <span>UPCOMING</span></div>
+          <div class="topic-coming">উক্তি ও ছদ্মনাম <span>UPCOMING</span></div>
+        </div>
+      </details>
+
+      <!-- 06 AWARDS -->
+      <details class="gk-category">
+        <summary>
+          <span class="category-icon">🏅</span>
+          <span class="category-name"><strong>Awards &amp; Recognition</strong><small>পুরস্কার ও সম্মাননা</small></span>
+          <span class="category-count">IN DEVELOPMENT</span><span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
+          <div class="topic-coming">নোবেল পুরস্কার <span>UPCOMING</span></div>
+          <div class="topic-coming">একুশে পদক ও স্বাধীনতা পুরস্কার <span>UPCOMING</span></div>
+          <div class="topic-coming">আন্তর্জাতিক সম্মাননা <span>UPCOMING</span></div>
+          <div class="topic-coming">খেলাধুলার পুরস্কার <span>UPCOMING</span></div>
+        </div>
+      </details>
+
+      <!-- 07 LIBERATION WAR -->
+      <details class="gk-category">
+        <summary>
+          <span class="category-icon">✊</span>
+          <span class="category-name"><strong>Liberation War</strong><small>মহান মুক্তিযুদ্ধ</small></span>
+          <span class="category-count">2 TOPICS</span><span class="category-arrow">⌄</span>
+        </summary>
+        <div class="gk-topic-list">
+          <div class="topic-group-label">মুক্তিযুদ্ধের ইতিহাস ও বীরত্ব</div>
+              let totalMatches = 0;
+
+    <a class="gk-topic-link" href="acadex-muktijuddho-birotto-smriti-3d.html">
+            <span class="topic-number">01</span><span class="topic-title">মুক্তিযুদ্ধের বীরত্ব ও স্মৃতি</span><span class="topic-action">↗</span>
+          </a>
+          <a class="gk-topic-link" href="acadex-muktijuddho-11-sector-3d.html">
+            <span class="topic-number">02</span><span class="topic-title">মুক্তিযুদ্ধের ১১ সেক্টর</span><span class="topic-action">↗</span>
+          </a>
+        </div>
+      </details>
+
+    </div>
+
+    <div class="gk-no-result" id="gkNoResult" hidden>
+      <span>🔎</span>
+      <strong>কোনো টপিক পাওয়া যায়নি</strong>
+      <p>অন্য কোনো শব্দ দিয়ে খুঁজে দেখুন।</p>
+    </div>
+  </section>
+
+  <!-- VIDEO LIBRARY -->
+  <section class="section" id="videos">
+    <div class="gk-section-title">
+      <div class="library-eyebrow">WATCH • UNDERSTAND • REVISE</div>
+      <h2>▶️ YouTube Video Library</h2>
+      <p>Selected ACADEX study videos.</p>
+    </div>
+    <article class="gk-video-card">
+      <h3>🎯 GK Weapon</h3>
+      <p>সাধারণ জ্ঞান প্রস্তুতির জন্য ACADEX ভিডিও রিসোর্স।</p>
+      <div class="gk-video-frame">
+        <iframe src="https://www.youtube.com/embed/QRQGggVnhkA"
+          title="ACADEX GK Weapon" loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <a class="gk-watch" href="https://www.youtube.com/watch?v=QRQGggVnhkA"
+        target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+    </article>
+  </section>
+
 </main>
-<footer><div class="container"><strong>ACADEX</strong> · Master the Basics. Conquer the Admissions.<br>Free study resources for medical admission aspirants.</div></footer>
+
+<footer>
+  <div class="container">
+    <strong>ACADEX</strong> · Master the Basics. Conquer the Admissions.
+    <br>Free study resources for medical admission aspirants.
+  </div>
+</footer>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const search = document.getElementById("gkTopicSearch");
-  const categories = document.querySelectorAll(".gk-category");
+  const clear = document.getElementById("gkSearchClear");
+  const categories = Array.from(document.querySelectorAll(".gk-category"));
   const noResult = document.getElementById("gkNoResult");
 
-  if (!search) return;
+  if (!search || !noResult) return;
 
-  search.addEventListener("input", function () {
-    const query = this.value.trim().toLowerCase();
-    let found = false;
+  function filterTopics() {
+    const query = search.value.trim().toLocaleLowerCase();
+    let totalMatches = 0;
 
     categories.forEach(function (category) {
-      const items = category.querySelectorAll(
-        ".gk-topic-link, .topic-coming"
-      );
-
-      let categoryFound = false;
+      const items = Array.from(category.querySelectorAll(".gk-topic-link, .topic-coming"));
+      let categoryMatches = 0;
 
       items.forEach(function (item) {
-        const match = item.textContent.toLowerCase().includes(query);
-        item.style.display = match ? "flex" : "none";
-
-        if (match) {
-          categoryFound = true;
-          found = true;
-        }
+        const matches = !query || item.textContent.toLocaleLowerCase().includes(query);
+        item.hidden = !matches;
+        if (matches) categoryMatches++;
       });
 
-      category.style.display = categoryFound ? "" : "none";
+      const visible = categoryMatches > 0;
+      category.hidden = !visible;
 
-      if (query && categoryFound) {
-        category.open = true;
-      }
+      if (query && visible) category.open = true;
+      if (!query) category.open = category.hasAttribute("data-default-open");
+
+      totalMatches += categoryMatches;
     });
 
-    noResult.hidden = found;
+    noResult.hidden = totalMatches > 0;
+  }
+
+  // Preserve one initially expanded category after clearing search.
+  categories.forEach(function (category) {
+    if (category.open) category.setAttribute("data-default-open", "true");
+  });
+
+  search.addEventListener("input", filterTopics);
+  clear.addEventListener("click", function () {
+    search.value = "";
+    filterTopics();
+    search.focus();
   });
 });
 </script>
-</body></html>
+</body>
+</html>
