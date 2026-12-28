@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141a4a">
+<title>গুরুত্বপূর্ণ দিবসসমূহ | ACADEX GK Weapon</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1338;--deep:#171d52;--panel:#20286a;--edge:#3b449a;--text:#eeecff;--soft:#b3b4e6;--clay:#e8734a;--clay2:#a8432a;--gold:#f6c662;--gold2:#b98526;--jade:#36d6a4;--rose:#ff5f7e;--m-sea:#14376b;--m-ind:#3b4a86;--m-oth:#2c356b;--m-bd:#1f9276;--m-bdline:#b9ffe6;--m-line:#8e9be0;--m-riv:#7fd8ff;--m-text:#fff;--m-edge:#0c2450;--m-edge2:#07112c;--head:"Tiro Bangla","Noto Serif Bengali",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(120% 60% at 80% 0,#35287a 0,transparent 60%),radial-gradient(90% 50% at 0 45%,#163d6e 0,transparent 60%),var(--ink);color:var(--text);font-family:"Hind Siliguri","Noto Sans Bengali","Nirmala UI",system-ui,sans-serif;line-height:1.7;min-height:100vh;padding-bottom:96px;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.3}
+h2{font-size:clamp(1.7rem,6vw,2.3rem);margin:8px 0 6px}
+h3{font-size:1.3rem}
+.soft{color:var(--soft)}
+/* header */
+.top{display:flex;align-items:center;gap:10px;padding:16px 0}
+.top b{letter-spacing:.14em;font-size:1.05rem}.top small{display:block;color:var(--soft);font-size:.72rem;line-height:1.2}
+.goback{padding:6px 12px;border-radius:12px;font-weight:700;background:var(--panel);box-shadow:0 4px 0 var(--m-edge2)}.goback[hidden]{display:none}.ring{margin-left:auto;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) var(--p,0%),#2b327a 0);font-size:.72rem;font-weight:700}
+.ring span{width:36px;height:36px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:12px;padding:14px 0 26px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.9rem);text-shadow:0 2px 0 #6b3fa0,0 4px 0 #4a2c7d,0 10px 24px #0008}
+.hero p{margin-top:12px;color:var(--soft);max-width:46ch}
+.stage{text-align:center;cursor:pointer;width:100%}
+.stage svg{height:270px;max-width:100%;overflow:visible}
+.hs{fill:#8f3521}.ht{fill:#e8734a;stroke:#ffd9a0;stroke-width:4;stroke-linejoin:round}
+.hd circle{fill:#fff3c4;opacity:.55;transition:.3s}.hd g.on circle{opacity:1;fill:#fff}
+.hd .wave{fill:none;stroke:#fff;stroke-width:5;opacity:0}.hd g.on .wave{animation:wave 1.4s ease-out infinite}
+@keyframes wave{0%{r:12px;opacity:1}100%{r:60px;opacity:0}}
+.hname{display:block;font:400 2.1rem/1.3 var(--head);margin-top:6px}.hplace{display:block;color:var(--soft);font-size:.95rem;min-height:1.7em}
+/* panels */
+.panel{display:none}.panel.on{display:block;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:perspective(900px) rotateX(-8deg) translateY(18px)}}
+.sec{margin:28px 0}
+/* 3d buttons */
+.btn{display:inline-block;padding:12px 22px;border-radius:14px;font-weight:700;background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 6px 0 var(--gold2),0 12px 20px #0006;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--gold2)}
+.btn.alt{background:var(--panel);color:var(--text);box-shadow:0 6px 0 #11163f,inset 0 0 0 1px var(--edge)}
+.btn:disabled{opacity:.4;cursor:default}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.flip{perspective:900px;text-align:left;display:block;width:100%}
+.flip>span{display:grid;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.flip.on>span{transform:rotateY(180deg)}
+.side{grid-area:1/1;border-radius:20px;padding:20px;min-height:185px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 0 #0b0e2c,0 18px 30px #0005}
+.front{background:linear-gradient(145deg,var(--c1),var(--c2));justify-content:space-between}
+.front em{font-style:normal;font-family:var(--head);font-size:1.9rem;line-height:1.3}
+.back{background:#f5f1ff;color:#191c48;transform:rotateY(180deg);justify-content:center}
+.note{border-radius:18px;background:var(--deep);border:1px solid var(--edge);padding:16px 18px;margin:16px 0}
+.note.gold{background:linear-gradient(135deg,#4a3566,#2a2a6b);border-color:var(--gold2)}
+/* map */
+.mapbox{perspective:1200px;padding:18px 8% 34px;touch-action:pan-y;user-select:none}
+.map{position:relative;width:100%;max-width:470px;margin:auto;aspect-ratio:586/640;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateZ(var(--rz));transition:transform .5s}
+.drag .map{transition:none}
+#svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px;overflow:hidden;font-family:"Hind Siliguri",sans-serif}
+.land{position:absolute;inset:0;border-radius:18px}.under{transform:translateZ(-12px);background:var(--m-edge)}.under2{transform:translateZ(-24px);background:var(--m-edge2);box-shadow:0 30px 45px #0008}
+.sea{fill:var(--m-sea)}.ind{fill:var(--m-ind);stroke:var(--m-line);stroke-width:1.5}.oth{fill:var(--m-oth);stroke:var(--m-line)}.bd{fill:var(--m-bd);stroke:var(--m-bdline);stroke-width:3;stroke-linejoin:round}
+.riv{fill:none;stroke:var(--m-riv);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.blob{fill:#ffcc4d;fill-opacity:.5;stroke:#ffe39a;stroke-width:3;stroke-dasharray:8 6}
+.cn{fill:var(--m-text);font-size:19px;opacity:.75}.cn.sm{font-size:15px}.city{fill:var(--m-text);font-size:16px;font-weight:600}.ct{fill:var(--m-text)}
+.pin{position:absolute;pointer-events:none;transform-style:preserve-3d;width:0;height:0}
+.pin button{pointer-events:auto;position:absolute;left:0;bottom:0;transform-origin:50% 100%;transform:translateX(-50%) rotateZ(var(--urz,8deg)) rotateX(var(--urx,-42deg));display:flex;flex-direction:column;align-items:center;transition:transform .3s}
+.pin b{white-space:nowrap;font-weight:700;font-size:.76rem;background:#f5f1ff;color:#191c48;padding:2px 10px;border-radius:9px;box-shadow:0 3px 0 #9d97cc}
+.pin s{width:4px;height:var(--h,8px);background:linear-gradient(var(--clay),var(--clay2));transition:height .3s}
+.pin.on b{background:var(--gold);box-shadow:0 3px 0 var(--gold2),0 0 22px var(--gold)}
+.pin.on s{height:30px;background:var(--gold)}
+.pin.on{z-index:3}
+.info{scroll-margin-bottom:100px;border-radius:20px;background:linear-gradient(145deg,#2b347f,#1a205a);border:1px solid var(--edge);padding:18px 20px;box-shadow:0 8px 0 #0b0e2c;min-height:170px}
+.info h3{color:var(--gold);font-size:1.7rem}
+.info dt{font-size:.8rem;color:var(--soft);margin-top:8px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tools .btn{padding:7px 15px;font-size:.88rem}
+details{margin-top:18px;background:var(--deep);border:1px solid var(--edge);border-radius:16px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700}
+.row{padding:12px 0;border-top:1px solid var(--edge)}.row:first-of-type{margin-top:10px}.row b{color:var(--gold)}
+/* sites */
+.tilt{transform-style:preserve-3d;transition:transform .15s;border-radius:22px;padding:22px;box-shadow:0 10px 0 #0b0e2c,0 24px 36px #0006;background:linear-gradient(145deg,var(--c1),var(--c2))}
+.tilt h3{font-size:1.8rem;transform:translateZ(35px)}.tilt p{transform:translateZ(18px);margin-top:6px}
+.time{border-left:3px solid var(--gold2);padding-left:20px;margin-left:6px}
+.time>div{position:relative;margin:20px 0}
+.time>div:before{content:"";position:absolute;left:-28px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--ink)}
+/* quiz */
+.start,.qcard,.result{border-radius:26px;background:linear-gradient(160deg,#2c357f,#1a2059);border:1px solid var(--edge);padding:22px 18px;box-shadow:0 10px 0 #0b0e2c,0 30px 45px #0007;margin-bottom:22px}
+.meta{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.92rem;margin-bottom:10px}
+.dots{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-bottom:18px}
+.dots i{height:7px;border-radius:5px;background:#10154a}.dots i.ok{background:var(--jade)}.dots i.no{background:var(--rose)}.dots i.cur{box-shadow:0 0 0 2px var(--gold)}
+.qcard{animation:deal .45s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes deal{from{opacity:0;transform:perspective(900px) rotateY(16deg) translateX(30px)}}
+.src{display:inline-block;font-size:.78rem;color:var(--gold);border:1px solid var(--gold2);border-radius:20px;padding:1px 11px}
+.qcard h3{font-size:1.35rem;margin:12px 0 18px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;margin-bottom:12px;border-radius:15px;background:#343d8e;box-shadow:0 5px 0 #171c52;font-weight:600;transition:transform .12s,background .2s}
+.opt:not(:disabled):hover{transform:translateY(-2px);background:#404aa3}
+.opt:not(:disabled):active{transform:translateY(4px);box-shadow:0 1px 0 #171c52}
+.opt:disabled{cursor:default}
+.opt k{flex:none;width:30px;height:30px;border-radius:9px;background:#161b50;display:grid;place-items:center}
+.opt.ok{background:#12825f;box-shadow:0 5px 0 #08503a}.opt.no{background:#b02a55;box-shadow:0 5px 0 #6e1433;animation:shake .4s}
+.opt .mk{margin-left:auto}
+@keyframes shake{25%{transform:translateX(-8px)}60%{transform:translateX(7px)}}
+.fb{scroll-margin-bottom:100px;border-radius:16px;padding:14px 16px;margin:6px 0 16px;background:#f5f1ff;color:#191c48;animation:in .4s}
+.fb strong{font-size:1.15rem;display:block}.fb .g{color:#0b7554}.fb .r{color:#b21e48}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.result{text-align:center}.big{font-family:var(--head);font-size:4rem;color:var(--gold);text-shadow:0 5px 0 var(--gold2),0 14px 22px #0007}
+.result .btn{margin:8px 4px}
+.spark{position:fixed;width:9px;height:14px;pointer-events:none;z-index:40}
+/* dock */
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:min(94%,520px);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:7px;border-radius:22px;background:#0b0e2cee;border:1px solid var(--edge);box-shadow:0 14px 30px #000a;z-index:30}
+.dock button{padding:9px 2px;border-radius:15px;font-weight:600;font-size:.9rem;color:var(--soft)}
+.dock button.on{background:linear-gradient(#ffdb8a,var(--gold));color:#2a1a05;box-shadow:0 4px 0 var(--gold2)}
+footer{text-align:center;color:var(--soft);font-size:.8rem;padding:30px 0 10px}
+@media(max-width:620px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--ink:#e9f1fb;--deep:#fff;--panel:#fff;--edge:#c9d8ee;--text:#14213f;--soft:#52627f;--gold:#ffbf3c;--gold2:#c4850c;--jade:#10a574;--rose:#e0365f;--m-sea:#9fd3f5;--m-ind:#f4e3bd;--m-oth:#e3d8c4;--m-bd:#54c690;--m-bdline:#0d5e3f;--m-line:#a89263;--m-riv:#2388d8;--m-text:#10213a;--m-edge:#4b8fc0;--m-edge2:#2d628c}
+body{background:linear-gradient(#cfe3ff,#eef4fc 420px,#f7f4ff);padding-bottom:30px}
+.hero h1{text-shadow:0 2px 0 #b7c9ee,0 4px 0 #9cb2e2,0 12px 20px #1a337044}
+.hub{display:grid;grid-template-columns:1fr 1fr;gap:18px;perspective:900px;padding:8px 2px 24px}
+.tile{min-height:165px;border-radius:26px;padding:18px;text-align:left;color:#fff;background:linear-gradient(150deg,var(--c1),var(--c2));display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 12px 0 var(--c2),0 26px 30px #1b2b5a44;transform:rotateX(14deg);transition:transform .25s}
+.tile:hover{transform:rotateX(0) translateY(-6px)}.tile:active{transform:translateY(8px);box-shadow:0 3px 0 var(--c2)}
+.tile em{font:400 1.45rem/1.35 var(--head)}.tile small{opacity:.9}
+body:not([data-view=home]) .hero{display:none}
+.ring{background:conic-gradient(#6d4aff var(--p,0%),#cfdaf0 0)}.ring span{background:#fff}
+.note.gold{background:#fff5d8}
+.info,.start,.qcard,.result{background:#fff;box-shadow:0 10px 0 #c3d3ec,0 24px 34px #1b2b5a22}.info h3,.row b,.big{color:#4b2fd0}.big{text-shadow:0 4px 0 #cfc4ff}
+.btn.alt{box-shadow:0 6px 0 #bccbe6,inset 0 0 0 1px var(--edge)}.goback{box-shadow:0 4px 0 #bccbe6}
+.opt{background:#eef2fd;box-shadow:0 5px 0 #c3d0ee}.opt:not(:disabled):hover{background:#e2e9fd}.opt k{background:#fff}.opt.ok{color:#fff}.opt.no{color:#fff}.opt.ok k,.opt.no k{color:#14213f}
+.dots i{background:#d3ddf2}.src{color:#7a5200}.fb{background:#f1edff}.meta{color:var(--text)}
+.flips{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding:26px 14% 34px;perspective:900px}
+.flip{flex:0 0 100%;scroll-snap-align:center;transform-style:preserve-3d}.side{min-height:260px;box-shadow:0 10px 0 #22305a33,0 20px 30px #1b2b5a33}.front{color:#fff}.back.side,.side.back{background:#fff}
+.tilt{color:#fff}
+.sites{display:grid;grid-template-columns:1fr;gap:26px;margin:22px 0 34px}
+@media(min-width:700px){.sites{grid-template-columns:1fr 1fr}}
+.site{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #c3d3ec,0 20px 34px #1b2b5a22;display:flex;flex-direction:column}
+.site header{display:flex;align-items:center;gap:14px;padding:18px 20px;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.site header svg{flex:none;width:86px;height:118px;overflow:visible}
+.site header path{fill:#ffffff38;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.site header circle{fill:#ffdf6b;stroke:#fff;stroke-width:8}
+.site header .wave{fill:none;stroke:#ffdf6b;animation:wave 1.8s ease-out infinite}
+.site h3{font-size:1.75rem}.site header p{opacity:.9}
+.site dl{padding:6px 20px 14px}.site dl div{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:11px 0;border-top:1px solid #e3eaf7}
+.site dl div:first-child{border:0}.site dt{color:var(--soft);font-size:.9rem}.site dd{font-weight:600}
+
+.tile.wide{grid-column:1/-1;min-height:120px}
+.chain{display:block;width:100%;text-align:center;perspective:800px;padding:8px 0}
+.chain i{display:block;font-style:normal;font-weight:600;margin:0 auto 7px;padding:5px 10px;border-radius:12px;width:58%;color:#fff;background:var(--c);box-shadow:0 5px 0 #0003;opacity:.45;transform:rotateX(14deg);transition:.35s}
+.chain i.on{width:86%;opacity:1;font-size:1.3rem;box-shadow:0 8px 0 #0003,0 14px 24px var(--c)}
+.chain span{display:block;margin-top:12px;color:var(--soft);min-height:3.4em}
+.cards{display:grid;gap:18px;margin:18px 0 28px}@media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+.rc{background:#fff;border-radius:22px;padding:16px 18px;box-shadow:0 7px 0 #c3d3ec,0 16px 28px #1b2b5a1c;border-top:6px solid var(--c)}
+.rc h3{font-size:1.35rem}.rc small{display:inline-block;background:#eef2fd;border-radius:20px;padding:0 10px;color:var(--soft);font-weight:600}.rc p{margin-top:6px}
+.seq{display:flex;flex-wrap:wrap;gap:12px 9px;margin:14px 0 26px;counter-reset:s}
+.seq span{counter-increment:s;background:#fff;border-radius:12px;padding:5px 12px;font-weight:600;box-shadow:0 5px 0 var(--c)}
+.seq span:before{content:counter(s,bengali) ". ";color:var(--soft)}
+.sub{margin:24px 0 4px}.sec-title{color:var(--c)}
+.note.gold{margin:20px 0}
+.panel>.btn{margin-top:8px}
+.site header div{min-width:0}
+
+.chain button[aria-pressed]{display:block;width:74%;margin:0 auto 11px;padding:8px;border-radius:13px;font-weight:700;font-size:1.05rem;color:#fff;background:var(--c);box-shadow:0 7px 0 color-mix(in srgb,var(--c),#000 35%);transition:transform .12s,box-shadow .12s,width .25s}
+.chain button[aria-pressed]:active,.chain button[aria-pressed=true]{transform:translateY(6px);box-shadow:0 1px 0 color-mix(in srgb,var(--c),#000 35%),0 0 0 4px #fff,0 0 0 7px var(--c)}
+.chain button[aria-pressed=true]{width:92%;font-size:1.25rem}
+.kings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 18px}
+.kings div{background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 5px 0 var(--k);text-align:center}
+.kings small{display:block;color:var(--soft);font-weight:600}.kings b{font:400 1.25rem/1.4 var(--head)}.kings em{display:block;font-style:normal;font-size:.8rem;color:var(--soft);line-height:1.5}
+.kings .top1{grid-column:1/-1;background:linear-gradient(135deg,#ffe08a,#ffbf3c);box-shadow:0 6px 0 #c4850c}.kings .top1 *{color:#2a1a05}.kings .top1 b{font-size:1.6rem}
+.seq span[data-tag]{background:#fff3cc}.seq span[data-tag]:after{content:attr(data-tag);display:inline-block;margin-left:7px;font-size:.72rem;background:var(--c);color:#fff;border-radius:20px;padding:0 8px}
+
+.panel .flips{display:flex;margin:4px -16px 0;padding:14px 11% 26px}
+.flips .side{min-height:250px;text-align:center;justify-content:center;gap:12px}
+.flips .front{background:linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c),#000 45%));color:#fff}
+.flips .front em{font:400 2rem/1.35 var(--head)}.flips .back{background:#fff;border:3px solid var(--c);font-size:1.08rem}
+.deckbar{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 30px}.deckbar .btn{padding:8px 18px}.deckbar b{min-width:64px;text-align:center}
+.deckbar[hidden]{display:none}.seq span:before{content:none}.panel .flips{position:relative}
+.snd{margin-left:auto;width:42px;height:42px;border-radius:13px;background:#fff;box-shadow:0 4px 0 #bccbe6;font-size:1.2rem}.snd+.ring{margin-left:0}
+.all{display:none;margin:14px 0}.all.on{display:block}.all p{background:#fff;border-radius:12px;padding:9px 14px;margin-bottom:8px}.all b{display:block;color:#4b2fd0}
+.top{flex-wrap:nowrap}.goback{white-space:nowrap}body:not([data-view=home]) .top small{display:none}
+
+.hero.days{display:block;text-align:center}.hero.days h1{margin-bottom:4px}
+.desk{perspective:900px;margin:14px auto 0;max-width:380px;padding:0 6px}.cal{position:relative;transform:rotateX(4deg);touch-action:pan-y;user-select:none}
+.back1,.back2{position:absolute;left:10px;right:10px;bottom:-8px;height:40px;background:#fff;border-radius:0 0 18px 18px;box-shadow:0 6px 14px #1b254733}.back2{left:20px;right:20px;bottom:-15px;background:#dfe6f5}
+.rings{position:absolute;left:0;right:0;top:-10px;display:flex;justify-content:space-evenly;z-index:3;pointer-events:none}.rings i{width:9px;height:26px;border-radius:6px;background:linear-gradient(90deg,#8b93ab,#eef1f8,#7b829a);box-shadow:0 2px 3px #0005}
+.page{position:relative;z-index:1;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px #1b254740;transform-origin:top;text-align:left}.page.flip{animation:flip .55s cubic-bezier(.3,.9,.4,1)}@keyframes flip{from{transform:rotateX(-92deg);filter:brightness(.7)}}
+.mh{background:var(--c);color:#fff;text-align:center;padding:18px 8px 10px;font-size:26px;font-weight:700;line-height:1.3}.mh small{display:block;font-size:13px;font-weight:500;opacity:.9}
+.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:14px 12px 16px}.dg button{font:700 19px/1.1 'Hind Siliguri',sans-serif;min-height:50px;border:0;border-radius:12px;background:#eef2fb;color:#1b2547;box-shadow:0 4px 0 #c3d0ea;cursor:pointer}.dg button[aria-pressed=true]{background:var(--c);color:#fff;transform:translateY(3px);box-shadow:0 1px 0 #0006}.dg button.wide2{font-size:15px}.dg button.today{outline:3px solid #ffc531}
+.chips{display:flex;gap:10px;justify-content:center;margin-top:28px}
+.ms{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:400px;margin:14px auto 0}.ms button{font:600 14px/1.2 'Hind Siliguri',sans-serif;padding:8px 2px;border:0;border-radius:10px;background:#fff;color:#1b2547;box-shadow:0 3px 0 #c3d3ec;cursor:pointer}.ms button[aria-pressed=true]{background:#1b2547;color:#fff}
+.info{max-width:560px;margin:14px auto;text-align:left;background:#fff;border-radius:22px;padding:16px 18px;border-top:8px solid var(--c,#2f67c9);box-shadow:0 14px 34px #1b254726;min-height:118px}.info.pop{animation:pop .45s}@keyframes pop{from{transform:translateY(18px) rotateX(18deg);opacity:0}}
+.info h3{margin:4px 0 0;font-size:20px;color:var(--c,#2f67c9);line-height:1.35}.info p{margin:6px 0 0}.info small{color:#64708c;font-weight:600}
+.years{border-left:4px solid var(--c);margin:12px 0 22px 8px;padding-left:16px}.years>div{position:relative;background:#fff;border-radius:16px;padding:10px 14px;margin-bottom:12px;box-shadow:0 5px 0 #c3d3ec}.years>div:before{content:'';position:absolute;left:-28px;top:16px;width:12px;height:12px;border-radius:50%;background:#fff;border:4px solid var(--c)}.years b{color:var(--c);font-size:1.1rem}
+.mj{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.mj .btn{padding-left:2px;padding-right:2px}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.hg div{background:#fff;border-radius:18px;padding:12px;box-shadow:0 6px 0 #bfe0d5;border-top:6px solid #0f8a6b}.hg b{display:block;font-size:1.15rem;color:#0f8a6b}.hg h4{margin:2px 0;font-size:15px;line-height:1.35}.hg small{display:block;color:#64708c;line-height:1.4}
+.vs{display:flex;align-items:stretch;gap:8px;margin:14px 0}.vs>div{flex:1;background:#fff;border-radius:16px;padding:10px;text-align:center;box-shadow:0 6px 0 #c3d3ec}.vs>div:last-child{box-shadow:0 6px 0 #eac3ca}.vs b{display:block;color:#2f67c9;font-size:1.1rem}.vs>div:last-child b{color:#c8324a}.vs small{display:block;line-height:1.35}.vs i{align-self:center;font-style:normal;font-size:12px;font-weight:700;color:#64708c}
+.flags{display:flex;gap:12px}.flags figure{flex:1;margin:0;text-align:center}.fl{aspect-ratio:5/3;background:#006a4e;position:relative;border-radius:6px;box-shadow:0 8px 14px #1b254740}.fl span{position:absolute;left:45%;top:50%;height:66.7%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#f42a41}.fl.old span:after{content:'';position:absolute;inset:18% 22%;background:#ffc531;clip-path:polygon(22% 0,38% 18%,55% 14%,52% 34%,90% 32%,76% 50%,88% 92%,70% 74%,58% 96%,45% 68%,22% 72%,30% 48%,12% 30%,28% 26%)}.flags figcaption{margin-top:6px;font-weight:700}.flags small{display:block;font-weight:500;color:#64708c}
+.jumps{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+@media(prefers-reduced-motion:reduce){.info.pop,.page.flip{animation:none}}
+</style></head>
+<body><div class="wrap"><header class="top"><button id="back" class="goback" hidden aria-label="আগের পাতায় ফিরে যাও">‹ ফিরে যাও</button><svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="#f6c662" stroke-width="1.6"><ellipse cx="24" cy="15" rx="13" ry="5"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(60 24 15)"/><ellipse cx="24" cy="15" rx="13" ry="5" transform="rotate(120 24 15)"/></g><circle cx="24" cy="15" r="3" fill="#e8734a"/><path d="M5 30q10-4 19 3 9-7 19-3v11q-10-3-19 3-9-6-19-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M24 33v11" stroke="currentColor" stroke-width="2"/></svg><div><b>ACADEX</b><small>GK Weapon</small></div><button class="snd" id="snd" aria-label="সাউন্ড চালু বা বন্ধ">🔊</button><div class="ring" id="ring"><span id="pct">০%</span></div></header>
+<section class="hero days"><h1>গুরুত্বপূর্ণ দিবসসমূহ</h1><p>ক্যালেন্ডারের তারিখে ট্যাপ করো। পাতা উল্টাতে পাশে সোয়াইপ করো।</p><div class="desk"><div class="cal" id="cal"><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="back2"></div><div class="back1"></div><div class="page" id="page"></div></div></div><div class="chips"><button class="btn alt" id="pv" aria-label="আগের মাস">‹ আগের মাস</button><button class="btn" id="nx">পরের মাস ›</button></div><div class="ms" id="ms"><button data-m="0">জানুয়ারি</button><button data-m="1">ফেব্রুয়ারি</button><button data-m="2">মার্চ</button><button data-m="3">এপ্রিল</button><button data-m="4">মে</button><button data-m="5">জুন</button><button data-m="6">জুলাই</button><button data-m="7">আগস্ট</button><button data-m="8">সেপ্টেম্বর</button><button data-m="9">অক্টোবর</button><button data-m="10">নভেম্বর</button><button data-m="11">ডিসেম্বর</button></div><div class="info" id="info" aria-live="polite"></div></section>
+<main><section class="panel" id="home"><div class="hub"><button class="tile" data-go="p0" style="--c1:#2f67c9;--c2:color-mix(in srgb,#2f67c9,#000 35%)"><em>বারো মাসের দিবস</em><small>এক তালিকায়</small></button><button class="tile" data-go="p1" style="--c1:#0f8a6b;--c2:color-mix(in srgb,#0f8a6b,#000 35%)"><em>স্বাস্থ্য দিবস</em><small>মেডিকেল ফোকাস</small></button><button class="tile" data-go="p2" style="--c1:#8a4fd0;--c2:color-mix(in srgb,#8a4fd0,#000 35%)"><em>ইতিহাস ও পতাকা</em><small>১৯৭১-এর ধারাক্রম</small></button><button class="tile" data-go="p3" style="--c1:#c8324a;--c2:color-mix(in srgb,#c8324a,#000 35%)"><em>গুলিয়ে যায় যেগুলো</em><small>পাশাপাশি তুলনা</small></button><button class="tile" data-go="p4" style="--c1:#b9651b;--c2:color-mix(in srgb,#b9651b,#000 35%)"><em>নতুন পরিবর্তন</em><small>পরিপত্র ২০২৬</small></button><button class="tile" data-go="p5" style="--c1:#d9567f;--c2:color-mix(in srgb,#d9567f,#000 35%)"><em>রিভিশন কার্ড</em><small>উল্টে মিলাও</small></button><button class="tile wide" data-go="p6" style="--c1:#0f6b78;--c2:color-mix(in srgb,#0f6b78,#000 35%)"><em>MCQ প্র্যাকটিস</em><small>১৫টি প্রশ্ন</small></button></div></section><section class="panel" id="p0" style="--c:#2f67c9"><h2 class="sec-title">বারো মাসের দিবস</h2><p>মাসের নামে ট্যাপ করে সরাসরি সেই মাসে যাও।</p><div class="mj"><button class="btn alt" data-mj="0">জানুয়ারি</button><button class="btn alt" data-mj="1">ফেব্রুয়ারি</button><button class="btn alt" data-mj="2">মার্চ</button><button class="btn alt" data-mj="3">এপ্রিল</button><button class="btn alt" data-mj="4">মে</button><button class="btn alt" data-mj="5">জুন</button><button class="btn alt" data-mj="6">জুলাই</button><button class="btn alt" data-mj="7">আগস্ট</button><button class="btn alt" data-mj="8">সেপ্টেম্বর</button><button class="btn alt" data-mj="9">অক্টোবর</button><button class="btn alt" data-mj="10">নভেম্বর</button><button class="btn alt" data-mj="11">ডিসেম্বর</button></div><div id="mm0"><h3 class="sub">জানুয়ারি</h3><div class="years" style="--c:#2f67c9"><div><b>১ জানুয়ারি</b><p>পাঠ্যপুস্তক উৎসব ও ইংরেজি নববর্ষ</p></div><div><b>২ জানুয়ারি</b><p>জাতীয় সমাজসেবা দিবস</p></div><div><b>২০ জানুয়ারি</b><p>শহিদ আসাদ দিবস</p></div><div><b>২৩ জানুয়ারি</b><p>জাতীয় প্রশিক্ষণ দিবস</p></div><div><b>২৪ জানুয়ারি</b><p>গণঅভ্যুত্থান দিবস</p></div><div><b>২৭ জানুয়ারি</b><p>সলঙ্গা বিদ্রোহ দিবস</p></div></div></div><div id="mm1"><h3 class="sub">ফেব্রুয়ারি</h3><div class="years" style="--c:#c8324a"><div><b>২ ফেব্রুয়ারি</b><p>জাতীয় জনসংখ্যা দিবস (পরীক্ষার উত্তর)</p></div><div><b>৪ ফেব্রুয়ারি</b><p>বিশ্ব ক্যানসার দিবস</p></div><div><b>১৪ ফেব্রুয়ারি</b><p>সুন্দরবন দিবস</p></div><div><b>১৮ ফেব্রুয়ারি</b><p>শহিদ জোহা স্মরণ দিবস (রাবি)</p></div><div><b>২১ ফেব্রুয়ারি</b><p>শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস</p></div><div><b>২৫ ফেব্রুয়ারি</b><p>জাতীয় শহিদ সেনা দিবস</p></div><div><b>২৮ ফেব্রুয়ারি</b><p>ডায়াবেটিস সচেতনতা দিবস</p></div></div></div><div id="mm2"><h3 class="sub">মার্চ</h3><div class="years" style="--c:#0f8a6b"><div><b>১ মার্চ</b><p>জাতীয় বীমা দিবস</p></div><div><b>২ মার্চ</b><p>জাতীয় পতাকা উত্তোলন দিবস</p></div><div><b>৬ মার্চ</b><p>জাতীয় পাট দিবস</p></div><div><b>৮ মার্চ</b><p>আন্তর্জাতিক নারী দিবস</p></div><div><b>১০ মার্চ</b><p>জাতীয় দুর্যোগ প্রস্তুতি দিবস</p></div><div><b>২৫ মার্চ</b><p>গণহত্যা দিবস</p></div><div><b>২৬ মার্চ</b><p>স্বাধীনতা ও জাতীয় দিবস</p></div></div></div><div id="mm3"><h3 class="sub">এপ্রিল</h3><div class="years" style="--c:#b9651b"><div><b>৩ এপ্রিল</b><p>জাতীয় চলচ্চিত্র দিবস</p></div><div><b>৬ এপ্রিল</b><p>জাতীয় ক্রীড়া দিবস</p></div><div><b>৭ এপ্রিল</b><p>বিশ্ব স্বাস্থ্য দিবস</p></div><div><b>২৮ এপ্রিল</b><p>কর্মক্ষেত্রে নিরাপত্তা ও স্বাস্থ্য দিবস</p></div></div></div><div id="mm4"><h3 class="sub">মে</h3><div class="years" style="--c:#d9567f"><div><b>১৫ মে</b><p>আন্তর্জাতিক পরিবার দিবস</p></div><div><b>২১ মে</b><p>জাতীয় চা দিবস</p></div><div><b>২৮ মে</b><p>নিরাপদ মাতৃত্ব দিবস</p></div><div><b>৩১ মে</b><p>বিশ্ব তামাকমুক্ত দিবস</p></div></div></div><div id="mm5"><h3 class="sub">জুন</h3><div class="years" style="--c:#3d8b40"><div><b>৫ জুন</b><p>বিশ্ব পরিবেশ দিবস</p></div><div><b>৭ জুন</b><p>ছয় দফা দিবস</p></div><div><b>১৪ জুন</b><p>বিশ্ব রক্তদাতা দিবস</p></div><div><b>২৩ জুন</b><p>পলাশী দিবস</p></div></div></div><div id="mm6"><h3 class="sub">জুলাই</h3><div class="years" style="--c:#8a4fd0"><div><b>১ জুলাই</b><p>ঢাকা বিশ্ববিদ্যালয় দিবস</p></div><div><b>৬ জুলাই</b><p>জাতীয় পল্লী উন্নয়ন দিবস</p></div><div><b>১১ জুলাই</b><p>বিশ্ব জনসংখ্যা দিবস</p></div><div><b>১৬ জুলাই</b><p>জুলাই শহিদ দিবস</p></div></div></div><div id="mm7"><h3 class="sub">আগস্ট</h3><div class="years" style="--c:#c8324a"><div><b>৫ আগস্ট</b><p>জুলাই গণঅভ্যুত্থান দিবস</p></div><div><b>৯ আগস্ট</b><p>জাতীয় জ্বালানি নিরাপত্তা দিবস</p></div><div><b>৩০ আগস্ট</b><p>আন্তর্জাতিক গুম প্রতিরোধ দিবস</p></div></div></div><div id="mm8"><h3 class="sub">সেপ্টেম্বর</h3><div class="years" style="--c:#1f87b5"><div><b>৮ সেপ্টেম্বর</b><p>আন্তর্জাতিক সাক্ষরতা দিবস</p></div><div><b>১৫ সেপ্টেম্বর</b><p>আন্তর্জাতিক গণতন্ত্র দিবস</p></div><div><b>১৭ সেপ্টেম্বর</b><p>শিক্ষা দিবস</p></div><div><b>২৪ সেপ্টেম্বর</b><p>মীনা দিবস</p></div><div><b>৩০ সেপ্টেম্বর</b><p>জাতীয় কন্যাশিশু দিবস</p></div></div></div><div id="mm9"><h3 class="sub">অক্টোবর</h3><div class="years" style="--c:#0f6b78"><div><b>২ অক্টোবর</b><p>জাতীয় উৎপাদনশীলতা দিবস</p></div><div><b>৫ অক্টোবর</b><p>বিশ্ব শিক্ষক দিবস</p></div><div><b>৬ অক্টোবর</b><p>জন্ম ও মৃত্যু নিবন্ধন দিবস</p></div><div><b>১৫ অক্টোবর</b><p>বিশ্ব হাত ধোয়া দিবস</p></div><div><b>২২ অক্টোবর</b><p>জাতীয় নিরাপদ সড়ক দিবস</p></div></div></div><div id="mm10"><h3 class="sub">নভেম্বর</h3><div class="years" style="--c:#a0651a"><div><b>১ নভেম্বর</b><p>জাতীয় যুব দিবস</p></div><div><b>২ নভেম্বর</b><p>স্বেচ্ছায় রক্তদান ও মরণোত্তর চক্ষুদান দিবস</p></div><div><b>৩ নভেম্বর</b><p>জেলহত্যা দিবস</p></div><div><b>৭ নভেম্বর</b><p>জাতীয় বিপ্লব ও সংহতি দিবস</p></div><div><b>১০ নভেম্বর</b><p>শহিদ নূর হোসেন দিবস</p></div><div><b>১ম শনি</b><p>জাতীয় সমবায় দিবস</p></div><div><b>১ অগ্র.</b><p>জাতীয় কৃষি দিবস</p></div><div><b>২১ নভেম্বর</b><p>সশস্ত্র বাহিনী দিবস</p></div><div><b>৩০ নভেম্বর</b><p>জাতীয় আয়কর দিবস</p></div></div></div><div id="mm11"><h3 class="sub">ডিসেম্বর</h3><div class="years" style="--c:#0b7a52"><div><b>১ ডিসেম্বর</b><p>বিশ্ব এইডস দিবস</p></div><div><b>৩ ডিসেম্বর</b><p>আন্তর্জাতিক প্রতিবন্ধী ব্যক্তি দিবস</p></div><div><b>৪ ডিসেম্বর</b><p>জাতীয় বস্ত্র দিবস</p></div><div><b>৯ ডিসেম্বর</b><p>বেগম রোকেয়া দিবস ও দুর্নীতিবিরোধী দিবস</p></div><div><b>১০ ডিসেম্বর</b><p>বিশ্ব মানবাধিকার দিবস</p></div><div><b>১৪ ডিসেম্বর</b><p>শহিদ বুদ্ধিজীবী দিবস</p></div><div><b>১৬ ডিসেম্বর</b><p>বিজয় দিবস</p></div></div></div><button class="btn" data-next="1">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p1" style="--c:#0f8a6b"><h2 class="sec-title">স্বাস্থ্য ও জনস্বাস্থ্য দিবস</h2><p class="soft">মেডিকেল ভর্তির জন্য তারিখ আর উদ্দেশ্য একসাথে পড়ো।</p><div class="hg"><div><b>২ ফেব্রুয়ারি</b><h4>জাতীয় জনসংখ্যা দিবস (পরীক্ষার উত্তর)</h4><small>একই তারিখে নিরাপদ খাদ্য দিবস</small></div><div><b>৪ ফেব্রুয়ারি</b><h4>বিশ্ব ক্যানসার দিবস</h4><small>প্রতিরোধ ও দ্রুত শনাক্তকরণ</small></div><div><b>২৮ ফেব্রুয়ারি</b><h4>ডায়াবেটিস সচেতনতা দিবস</h4><small>প্রতিরোধ ও সচেতনতা</small></div><div><b>৭ এপ্রিল</b><h4>বিশ্ব স্বাস্থ্য দিবস</h4><small>WHO প্রতিষ্ঠার স্মরণ</small></div><div><b>২৮ এপ্রিল</b><h4>কর্মক্ষেত্রে নিরাপত্তা ও স্বাস্থ্য দিবস</h4><small>পেশাগত রোগ ও দুর্ঘটনা প্রতিরোধ</small></div><div><b>২৮ মে</b><h4>নিরাপদ মাতৃত্ব দিবস</h4><small>মাতৃস্বাস্থ্য ও নিরাপদ প্রসব</small></div><div><b>৩১ মে</b><h4>বিশ্ব তামাকমুক্ত দিবস</h4><small>তামাক নিয়ন্ত্রণ</small></div><div><b>১৪ জুন</b><h4>বিশ্ব রক্তদাতা দিবস</h4><small>স্বেচ্ছায় নিরাপদ রক্তদান</small></div><div><b>১১ জুলাই</b><h4>বিশ্ব জনসংখ্যা দিবস</h4><small>জনসংখ্যা ও উন্নয়ন</small></div><div><b>১৫ অক্টোবর</b><h4>বিশ্ব হাত ধোয়া দিবস</h4><small>সংক্রমণ প্রতিরোধ</small></div><div><b>২ নভেম্বর</b><h4>স্বেচ্ছায় রক্তদান ও মরণোত্তর চক্ষুদান দিবস</h4><small>রক্ত ও চক্ষুদান</small></div><div><b>১ ডিসেম্বর</b><h4>বিশ্ব এইডস দিবস</h4><small>HIV প্রতিরোধ ও বৈষম্যহীনতা</small></div></div><button class="btn" data-next="2">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p2" style="--c:#8a4fd0"><h2 class="sec-title">ইতিহাস ও জাতীয় পতাকা</h2><h3 class="sub">১৯৭১-এর ধারাক্রম</h3><div class="years" style="--c:#8a4fd0"><div><b>২ মার্চ</b><p>ঢাকা বিশ্ববিদ্যালয়ের কলাভবন প্রাঙ্গণে প্রথম পতাকা উত্তোলন</p></div><div><b>৭ মার্চ</b><p>বঙ্গবন্ধুর ঐতিহাসিক ভাষণ; ইউনেস্কোর মেমোরি অফ দ্য ওয়ার্ল্ড রেজিস্টারে অন্তর্ভুক্ত</p></div><div><b>২৫ মার্চ</b><p>গণহত্যা শুরু</p></div><div><b>২৬ মার্চ</b><p>স্বাধীনতার ঘোষণা</p></div><div><b>১৭ এপ্রিল</b><p>মেহেরপুরের বৈদ্যনাথতলায় মুজিবনগর সরকারের শপথ</p></div><div><b>২১ নভেম্বর</b><p>তিন বাহিনীর সম্মিলিত অভিযান</p></div><div><b>১৪ ডিসেম্বর</b><p>বুদ্ধিজীবী হত্যা</p></div><div><b>১৬ ডিসেম্বর</b><p>বিজয়</p></div></div><h3 class="sub">জাতীয় পতাকা</h3><div class="flags"><figure><div class="fl old"><span></span></div><figcaption>২ মার্চ ১৯৭১<small>লাল বৃত্তে মানচিত্র</small></figcaption></figure><figure><div class="fl"><span></span></div><figcaption>১৭ জানুয়ারি ১৯৭২<small>বর্তমান নকশা গৃহীত</small></figcaption></figure></div><button class="btn" data-next="3">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p3" style="--c:#c8324a"><h2 class="sec-title">যে তারিখে বেশি ভুল হয়</h2><div class="vs"><div><b>২ মার্চ ১৯৭১</b><small>পতাকা প্রথম উত্তোলন</small></div><i>বনাম</i><div><b>১৭ জানুয়ারি ১৯৭২</b><small>পতাকা গৃহীত</small></div></div><div class="vs"><div><b>২৬ মার্চ</b><small>স্বাধীনতা ও জাতীয় দিবস</small></div><i>বনাম</i><div><b>১৬ ডিসেম্বর</b><small>বিজয় দিবস</small></div></div><div class="vs"><div><b>২৫ মার্চ</b><small>গণহত্যা দিবস</small></div><i>বনাম</i><div><b>১৪ ডিসেম্বর</b><small>বুদ্ধিজীবী দিবস</small></div></div><div class="vs"><div><b>৭ এপ্রিল</b><small>বিশ্ব স্বাস্থ্য দিবস</small></div><i>বনাম</i><div><b>৩১ মে</b><small>তামাকমুক্ত দিবস</small></div></div><div class="vs"><div><b>১৫ অক্টোবর</b><small>হাত ধোয়া দিবস</small></div><i>বনাম</i><div><b>৫ জুন</b><small>পরিবেশ দিবস</small></div></div><div class="vs"><div><b>১০ ডিসেম্বর</b><small>মানবাধিকার দিবস</small></div><i>বনাম</i><div><b>৯ ডিসেম্বর</b><small>দুর্নীতিবিরোধী দিবস</small></div></div><div class="vs"><div><b>১৬ জুলাই</b><small>জুলাই শহিদ দিবস</small></div><i>বনাম</i><div><b>৫ আগস্ট</b><small>জুলাই গণঅভ্যুত্থান দিবস</small></div></div><div class="vs"><div><b>২১ নভেম্বর</b><small>সশস্ত্র বাহিনী দিবস</small></div><i>বনাম</i><div><b>৭ নভেম্বর</b><small>বিপ্লব ও সংহতি দিবস</small></div></div><button class="btn" data-next="4">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p4" style="--c:#b9651b"><h2 class="sec-title">সাম্প্রতিক পরিবর্তন</h2><p>১১ অক্টোবর ২০২৬-এর সরকারি পরিপত্র অনুযায়ী। পুরনো বইয়ে আগের তথ্য থাকতে পারে।</p><div class="cards" style="--c:#b9651b"><article class="rc"><h3>জাতীয় চা দিবস</h3><p>৪ জুনের বদলে এখন ২১ মে</p></article><article class="rc"><h3>৭ নভেম্বর</h3><p>জাতীয় বিপ্লব ও সংহতি দিবস, সরকারি ছুটি</p></article><article class="rc"><h3>৬ জুলাই</h3><p>জাতীয় পল্লী উন্নয়ন দিবস যুক্ত</p></article><article class="rc"><h3>২ ফেব্রুয়ারি</h3><p>তালিকায় নিরাপদ খাদ্য দিবস; জনসংখ্যা দিবস ১১ জুলাই</p></article><article class="rc"><h3>২ মার্চ</h3><p>তালিকায় জাতীয় ভোটার দিবস; পতাকা উত্তোলন ইতিহাস হিসেবে পড়ো</p></article><article class="rc"><h3>৭ মার্চ ও ১৫ আগস্ট</h3><p>সরকারি দিবসের তালিকায় নেই</p></article></div><div class="note gold">পরীক্ষায় পুরনো প্রশ্ন এলে প্রশ্নের সাল আর অপশন দেখে উত্তর দাও।</div><button class="btn" data-next="5">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p5" style="--c:#d9567f"><h2 class="sec-title">রিভিশন কার্ড</h2><p class="soft">আগে নিজে তারিখ বলো, তারপর কার্ড উল্টে মিলাও।</p><div class="cards" style="--c:#d9567f"><button class="rc rev"><h3>বিশ্ব স্বাস্থ্য দিবস</h3><p><b hidden>৭ এপ্রিল</b></p></button><button class="rc rev"><h3>বিশ্ব তামাকমুক্ত দিবস</h3><p><b hidden>৩১ মে</b></p></button><button class="rc rev"><h3>হাত ধোয়া দিবস</h3><p><b hidden>১৫ অক্টোবর</b></p></button><button class="rc rev"><h3>মানবাধিকার দিবস</h3><p><b hidden>১০ ডিসেম্বর</b></p></button><button class="rc rev"><h3>দুর্নীতিবিরোধী দিবস</h3><p><b hidden>৯ ডিসেম্বর</b></p></button><button class="rc rev"><h3>পতাকা প্রথম উত্তোলন</h3><p><b hidden>২ মার্চ</b></p></button><button class="rc rev"><h3>পতাকা গৃহীত</h3><p><b hidden>১৭ জানুয়ারি</b></p></button><button class="rc rev"><h3>কৃষি দিবস</h3><p><b hidden>১ অগ্রহায়ণ</b></p></button><button class="rc rev"><h3>গুম প্রতিরোধ দিবস</h3><p><b hidden>৩০ আগস্ট</b></p></button><button class="rc rev"><h3>গণতন্ত্র দিবস</h3><p><b hidden>১৫ সেপ্টেম্বর</b></p></button><button class="rc rev"><h3>সশস্ত্র বাহিনী দিবস</h3><p><b hidden>২১ নভেম্বর</b></p></button><button class="rc rev"><h3>জাতীয় চা দিবস</h3><p><b hidden>২১ মে</b></p></button></div><button class="btn alt" id="showall">সব উত্তর একসাথে দেখাও</button><div class="all" id="all"><p>বিশ্ব স্বাস্থ্য দিবস<b>৭ এপ্রিল</b></p><p>বিশ্ব তামাকমুক্ত দিবস<b>৩১ মে</b></p><p>হাত ধোয়া দিবস<b>১৫ অক্টোবর</b></p><p>মানবাধিকার দিবস<b>১০ ডিসেম্বর</b></p><p>দুর্নীতিবিরোধী দিবস<b>৯ ডিসেম্বর</b></p><p>পতাকা প্রথম উত্তোলন<b>২ মার্চ</b></p><p>পতাকা গৃহীত<b>১৭ জানুয়ারি</b></p><p>কৃষি দিবস<b>১ অগ্রহায়ণ</b></p><p>গুম প্রতিরোধ দিবস<b>৩০ আগস্ট</b></p><p>গণতন্ত্র দিবস<b>১৫ সেপ্টেম্বর</b></p><p>সশস্ত্র বাহিনী দিবস<b>২১ নভেম্বর</b></p><p>জাতীয় চা দিবস<b>২১ মে</b></p></div><br><button class="btn" data-next="6">পড়া শেষ, পরেরটায় যাই</button></section><section class="panel" id="p6"><h2>MCQ প্র্যাকটিস</h2><p class="soft">উত্তর দিলেই ঠিক-ভুল আর ব্যাখ্যা দেখতে পাবে।</p><div id="quiz" aria-live="polite"></div></section></main><footer>ACADEX<br>MASTER THE BASICS || CONQUER THE ADMISSIONS</footer></div>
+<script>
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* tabs + progress */
+const done=new Set(store.get('ax-days-done')||[]);
+function progress(){const p=Math.round(done.size/7*100);$('#ring').style.setProperty('--p',p+'%');$('#pct').textContent=bn(p)+'%'}
+function mark(i){done.add(i);store.set('ax-days-done',[...done]);progress()}
+const HOME='home';
+/* navigation with real history: phone back button, header back button */
+const ids=$$('.panel').map(p=>p.id);let stack=[HOME];
+function render(id){$$('.panel').forEach(p=>p.classList.toggle('on',p.id===id));$$('[data-go]').forEach(b=>b.classList.toggle('on',b.dataset.go===id));$('#back').hidden=stack.length<2;document.body.dataset.view=id;scrollTo({top:0,behavior:'smooth'})}
+function go(id){if(typeof id==='number')id='p'+id;if(id===stack[stack.length-1])return;stack.push(id);try{history.pushState({d:stack.length},'')}catch(e){}render(id)}
+function pop(){if(stack.length>1){stack.pop();render(stack[stack.length-1])}}
+let ownPop=false;
+$('#back').onclick=()=>{try{if(history.state&&history.state.d>1){history.back();return}}catch(e){}pop()};
+addEventListener('popstate',e=>{const d=(e.state&&e.state.d)||1;while(stack.length>d&&stack.length>1)stack.pop();render(stack[stack.length-1])});
+try{history.replaceState({d:1},'')}catch(e){}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+$$('[data-next]').forEach(b=>b.onclick=()=>{const n=+b.dataset.next;mark(n-1);go(n)});
+progress();render(HOME);
+
+
+/* 3D desk calendar */
+const CM=[[["১", "পাঠ্যপুস্তক উৎসব ও ইংরেজি নববর্ষ", "নতুন বই ও নতুন শিক্ষাবর্ষ", "o"], ["২", "জাতীয় সমাজসেবা দিবস", "সমাজকল্যাণ ও সামাজিক নিরাপত্তা", "o"], ["২০", "শহিদ আসাদ দিবস", "১৯৬৯-এর গণঅভ্যুত্থান", "n"], ["২৩", "জাতীয় প্রশিক্ষণ দিবস", "দক্ষতা ও মানবসম্পদ", "o"], ["২৪", "গণঅভ্যুত্থান দিবস", "১৯৬৯-এর স্মৃতি", "n"], ["২৭", "সলঙ্গা বিদ্রোহ দিবস", "ব্রিটিশবিরোধী আন্দোলন", "n"]], [["২", "জাতীয় জনসংখ্যা দিবস (পরীক্ষার উত্তর)", "একই তারিখে নিরাপদ খাদ্য দিবস", "h"], ["৪", "বিশ্ব ক্যানসার দিবস", "প্রতিরোধ ও দ্রুত শনাক্তকরণ", "h"], ["১৪", "সুন্দরবন দিবস", "জীববৈচিত্র্য সংরক্ষণ", "o"], ["১৮", "শহিদ জোহা স্মরণ দিবস (রাবি)", "ড. শামসুজ্জোহা, ১৯৬৯", "n"], ["২১", "শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস", "ইউনেস্কো ঘোষণা ১৯৯৯, পালন ২০০০ থেকে", "n"], ["২৫", "জাতীয় শহিদ সেনা দিবস", "২০০৯-এর পিলখানা হত্যাকাণ্ড", "n"], ["২৮", "ডায়াবেটিস সচেতনতা দিবস", "প্রতিরোধ ও সচেতনতা", "h"]], [["১", "জাতীয় বীমা দিবস", "আর্থিক সুরক্ষা", "o"], ["২", "জাতীয় পতাকা উত্তোলন দিবস", "১৯৭১, ঢাকা বিশ্ববিদ্যালয়", "n"], ["৬", "জাতীয় পাট দিবস", "পাটশিল্প ও রপ্তানি", "o"], ["৮", "আন্তর্জাতিক নারী দিবস", "অধিকার ও সমতা", "o"], ["১০", "জাতীয় দুর্যোগ প্রস্তুতি দিবস", "ঝুঁকি হ্রাস ও প্রস্তুতি", "o"], ["২৫", "গণহত্যা দিবস", "১৯৭১-এর কালরাত", "n"], ["২৬", "স্বাধীনতা ও জাতীয় দিবস", "স্বাধীনতার ঘোষণা", "n"]], [["৩", "জাতীয় চলচ্চিত্র দিবস", "চলচ্চিত্রশিল্প", "o"], ["৬", "জাতীয় ক্রীড়া দিবস", "খেলাধুলা ও সক্ষমতা", "o"], ["৭", "বিশ্ব স্বাস্থ্য দিবস", "WHO প্রতিষ্ঠার স্মরণ", "h"], ["২৮", "কর্মক্ষেত্রে নিরাপত্তা ও স্বাস্থ্য দিবস", "পেশাগত রোগ ও দুর্ঘটনা প্রতিরোধ", "h"]], [["১৫", "আন্তর্জাতিক পরিবার দিবস", "পরিবারের কল্যাণ", "o"], ["২১", "জাতীয় চা দিবস", "আগে ছিল ৪ জুন", "o"], ["২৮", "নিরাপদ মাতৃত্ব দিবস", "মাতৃস্বাস্থ্য ও নিরাপদ প্রসব", "h"], ["৩১", "বিশ্ব তামাকমুক্ত দিবস", "তামাক নিয়ন্ত্রণ", "h"]], [["৫", "বিশ্ব পরিবেশ দিবস", "দূষণ নিয়ন্ত্রণ ও জলবায়ু", "o"], ["৭", "ছয় দফা দিবস", "১৯৬৬-এর আন্দোলন", "n"], ["১৪", "বিশ্ব রক্তদাতা দিবস", "স্বেচ্ছায় নিরাপদ রক্তদান", "h"], ["২৩", "পলাশী দিবস", "১৭৫৭-এর যুদ্ধ", "n"]], [["১", "ঢাকা বিশ্ববিদ্যালয় দিবস", "১৯২১-এ যাত্রা শুরু", "n"], ["৬", "জাতীয় পল্লী উন্নয়ন দিবস", "২০২৬-এ সরকারি তালিকায় যুক্ত", "o"], ["১১", "বিশ্ব জনসংখ্যা দিবস", "জনসংখ্যা ও উন্নয়ন", "h"], ["১৬", "জুলাই শহিদ দিবস", "২০২৪, আবু সাঈদ শহিদ হন", "n"]], [["৫", "জুলাই গণঅভ্যুত্থান দিবস", "২০২৪-এর ছাত্র-জনতার অভ্যুত্থান", "n"], ["৯", "জাতীয় জ্বালানি নিরাপত্তা দিবস", "জ্বালানি সম্পদ", "o"], ["৩০", "আন্তর্জাতিক গুম প্রতিরোধ দিবস", "গুমের শিকারদের স্মরণ", "o"]], [["৮", "আন্তর্জাতিক সাক্ষরতা দিবস", "শিক্ষার অধিকার", "o"], ["১৫", "আন্তর্জাতিক গণতন্ত্র দিবস", "গণতান্ত্রিক অংশগ্রহণ", "o"], ["১৭", "শিক্ষা দিবস", "১৯৬২-এর শিক্ষা আন্দোলন", "n"], ["২৪", "মীনা দিবস", "শিশু অধিকার ও শিক্ষা", "o"], ["৩০", "জাতীয় কন্যাশিশু দিবস", "সুরক্ষা ও সমান সুযোগ", "o"]], [["২", "জাতীয় উৎপাদনশীলতা দিবস", "দক্ষতা বৃদ্ধি", "o"], ["৫", "বিশ্ব শিক্ষক দিবস", "শিক্ষকদের অবদান", "o"], ["৬", "জন্ম ও মৃত্যু নিবন্ধন দিবস", "আইনগত নিবন্ধন", "o"], ["১৫", "বিশ্ব হাত ধোয়া দিবস", "সংক্রমণ প্রতিরোধ", "h"], ["২২", "জাতীয় নিরাপদ সড়ক দিবস", "দুর্ঘটনা প্রতিরোধ", "o"]], [["১", "জাতীয় যুব দিবস", "যুব দক্ষতা ও উন্নয়ন", "o"], ["২", "স্বেচ্ছায় রক্তদান ও মরণোত্তর চক্ষুদান দিবস", "রক্ত ও চক্ষুদান", "h"], ["৩", "জেলহত্যা দিবস", "১৯৭৫, জাতীয় চার নেতা", "n"], ["৭", "জাতীয় বিপ্লব ও সংহতি দিবস", "২০২৬ থেকে আবার সরকারি ছুটি", "n"], ["১০", "শহিদ নূর হোসেন দিবস", "স্বৈরাচারবিরোধী আন্দোলন", "n"], ["১ম শনি", "জাতীয় সমবায় দিবস", "নভেম্বরের প্রথম শনিবার", "o"], ["১ অগ্র.", "জাতীয় কৃষি দিবস", "১ অগ্রহায়ণ, নভেম্বরের মাঝামাঝি", "o"], ["২১", "সশস্ত্র বাহিনী দিবস", "তিন বাহিনীর সম্মিলিত অভিযান, ১৯৭১", "n"], ["৩০", "জাতীয় আয়কর দিবস", "কর সচেতনতা", "o"]], [["১", "বিশ্ব এইডস দিবস", "HIV প্রতিরোধ ও বৈষম্যহীনতা", "h"], ["৩", "আন্তর্জাতিক প্রতিবন্ধী ব্যক্তি দিবস", "অধিকার ও অন্তর্ভুক্তি", "o"], ["৪", "জাতীয় বস্ত্র দিবস", "বস্ত্র ও পোশাকশিল্প", "o"], ["৯", "বেগম রোকেয়া দিবস ও দুর্নীতিবিরোধী দিবস", "নারীজাগরণ; জাতিসংঘ কনভেনশন ২০০৩", "n"], ["১০", "বিশ্ব মানবাধিকার দিবস", "১৯৪৮-এর ঘোষণাপত্র", "o"], ["১৪", "শহিদ বুদ্ধিজীবী দিবস", "১৯৭১", "n"], ["১৬", "বিজয় দিবস", "১৯৭১-এর চূড়ান্ত বিজয়", "n"]]],CN=["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"],CC=["#2f67c9", "#c8324a", "#0f8a6b", "#b9651b", "#d9567f", "#3d8b40", "#8a4fd0", "#c8324a", "#1f87b5", "#0f6b78", "#a0651a", "#0b7a52"];
+const now=new Date(),bd=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);let cm=now.getMonth(),cx=null,cmoved=false;
+const num=s=>/^[০-৯]+$/.test(s);
+function cday(k,quiet){const d=CM[cm][k],b=$('#info');b.style.setProperty('--c',CC[cm]);$$('.dg button').forEach((x,i)=>x.setAttribute('aria-pressed',i===k));
+ b.innerHTML=`<small>${num(d[0])?d[0]+' '+CN[cm]:d[0]==='১ম শনি'?'নভেম্বরের প্রথম শনিবার':'১ অগ্রহায়ণ'}</small><h3>${d[1]}</h3><p>${d[2]}</p>`;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');if(!quiet)tone([[440+k*30,0,.09],[660+k*30,.07,.13]])}
+function cmonth(m,quiet){cm=(m+12)%12;const p=$('#page');p.style.setProperty('--c',CC[cm]);
+ p.innerHTML=`<div class="mh">${CN[cm]}<small>${bd(CM[cm].length)}টি গুরুত্বপূর্ণ দিবস</small></div><div class="dg">${CM[cm].map((d,k)=>`<button class="${num(d[0])?'':'wide2'}${cm===now.getMonth()&&d[0]===bd(now.getDate())?' today':''}" data-k="${k}" aria-label="${d[1]}">${d[0]}</button>`).join('')}</div>`;
+ $$('.dg button').forEach(b=>b.onclick=()=>{if(!cmoved)cday(+b.dataset.k)});$$('#ms button').forEach((b,i)=>b.setAttribute('aria-pressed',i===cm));
+ p.classList.remove('flip');void p.offsetWidth;p.classList.add('flip');let k=0;if(cm===now.getMonth()){const i=CM[cm].findIndex(d=>num(d[0])&&+d[0].replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c))>=now.getDate());if(i>=0)k=i}cday(k,true);if(!quiet)tone([[300,0,.07],[520,.05,.1]],'triangle')}
+$('#pv').onclick=()=>cmonth(cm-1);$('#nx').onclick=()=>cmonth(cm+1);$$('#ms button').forEach((b,i)=>b.onclick=()=>cmonth(i));
+const cal=$('#cal');cal.onpointerdown=e=>{cx=e.clientX;cmoved=false};cal.onpointermove=e=>{if(cx===null)return;const d=e.clientX-cx;if(Math.abs(d)>50){cmoved=true;cmonth(cm+(d<0?1:-1));cx=null}};cal.onpointerup=cal.onpointercancel=cal.onpointerleave=()=>cx=null;
+cmonth(cm,true);
+$$('[data-mj]').forEach(b=>b.onclick=()=>$('#mm'+b.dataset.mj).scrollIntoView({behavior:'smooth'}));
+$('#showall').onclick=e=>{e.target.textContent=$('#all').classList.toggle('on')?'উত্তরগুলো লুকাও':'সব উত্তর একসাথে দেখাও'};
+/* flash card decks */
+const decks=[];
+$$('.panel .cards').forEach(rail=>{
+ const color=rail.style.getPropertyValue('--c'),rev=!!rail.querySelector('.rev');
+ const cards=[...rail.children].map(a=>{const h=a.querySelector('h3').textContent,tag=a.querySelector(':scope>small'),p=rev?a.querySelector('b').textContent:a.querySelector('p').textContent;
+  const b=document.createElement('button');b.className='flip';b.setAttribute('aria-pressed','false');
+  b.innerHTML=`<span><span class="side front"><em${rev?' style="font-size:1.45rem"':''}>${h}</em>${tag?`<span>${tag.textContent}</span>`:''}<small>${rev?'উত্তর দেখতে ট্যাপ করো':'বিস্তারিত দেখতে ট্যাপ করো'}</small></span><span class="side back"><b>${rev?'উত্তর':h}</b><span>${p}</span></span></span>`;
+  b.onclick=()=>b.setAttribute('aria-pressed',b.classList.toggle('on'));return b});
+ rail.className='flips';rail.style.setProperty('--c',color);rail.replaceChildren(...cards);
+ const bar=document.createElement('div');bar.className='deckbar';bar.innerHTML='<button class="btn alt" aria-label="আগের কার্ড">‹</button><b></b><button class="btn alt" aria-label="পরের কার্ড">›</button>';rail.after(bar);
+ const [pv,count,nx]=bar.children;if(cards.length<2)bar.hidden=true;
+ let at=0;
+ const flow=()=>{const m=rail.getBoundingClientRect();if(!m.width)return;const c=m.left+m.width/2;let best=1e9;
+  cards.forEach((f,i)=>{const r=f.getBoundingClientRect(),d=(r.left+r.width/2-c)/r.width,k=Math.max(-1,Math.min(1,d));if(Math.abs(d)<best){best=Math.abs(d);at=i}f.style.transform=still?'':`rotateY(${-k*38}deg) scale(${1-Math.abs(k)*.14})`});
+  count.textContent=bn(at+1)+'/'+bn(cards.length)};
+ const to=i=>{const f=cards[Math.max(0,Math.min(cards.length-1,i))];rail.scrollTo({left:f.offsetLeft-(rail.clientWidth-f.offsetWidth)/2,behavior:'smooth'})};
+ pv.onclick=()=>to(at-1);nx.onclick=()=>to(at+1);
+ rail.addEventListener('scroll',flow,{passive:true});decks.push(flow)});
+new MutationObserver(()=>setTimeout(()=>decks.forEach(f=>f()),80)).observe(document.body,{attributes:true,attributeFilter:['data-view']});
+addEventListener('resize',()=>decks.forEach(f=>f()));
+const L=['ক','খ','গ','ঘ'];
+const Q=[["কত তারিখে সর্বপ্রথম বাংলাদেশের জাতীয় পতাকা উত্তোলিত হয়?", "MBBS 21–22, 36th BCS", ["২ মার্চ, ১৯৭১", "৭ মার্চ, ১৯৭১", "২৩ মার্চ, ১৯৭১", "২৫ মার্চ, ১৯৭১"], 0, "২ মার্চ ১৯৭১ ঢাকা বিশ্ববিদ্যালয়ের কলাভবন প্রাঙ্গণে প্রথমবার স্বাধীন বাংলাদেশের পতাকা উত্তোলন করা হয়।"], ["নিচের কোন তারিখটি ‘বিশ্ব তামাকমুক্ত দিবস’ রূপে পালিত হয়?", "MBBS 18–19", ["৭ এপ্রিল", "১ জুলাই", "৩১ মে", "৪ ফেব্রুয়ারি"], 2, "৩১ মে—বিশ্ব তামাকমুক্ত দিবস। WHO তামাক ব্যবহারের স্বাস্থ্যঝুঁকি সম্পর্কে সচেতনতা বাড়াতে দিবসটি পালন করে।"], ["‘বিশ্ব হাত ধোয়া দিবস’ কবে পালিত হয়?", "BDS 2018–19", ["১৫ নভেম্বর", "১৫ জানুয়ারি", "১৭ অক্টোবর", "১৫ অক্টোবর"], 3, "১৫ অক্টোবর—বিশ্ব হাত ধোয়া দিবস। সাবান দিয়ে সঠিকভাবে হাত ধোয়ার অভ্যাস সংক্রমণ প্রতিরোধে গুরুত্বপূর্ণ।"], ["‘বিশ্ব স্বাস্থ্য দিবস’ পালিত হয়—", "MBBS 2014–15", ["৭ ডিসেম্বর", "১ এপ্রিল", "৭ এপ্রিল", "১ ডিসেম্বর"], 2, "৭ এপ্রিল—বিশ্ব স্বাস্থ্য দিবস। ১৯৪৮ সালে WHO প্রতিষ্ঠার স্মরণে ১৯৫০ সাল থেকে দিবসটি পালিত হচ্ছে।"], ["‘আন্তর্জাতিক দুর্নীতিবিরোধী দিবস’ কোন তারিখে?", "MBBS 13–14", ["৯ ডিসেম্বর", "১৯ ডিসেম্বর", "৯ নভেম্বর", "২০ ডিসেম্বর"], 0, "৯ ডিসেম্বর—আন্তর্জাতিক দুর্নীতিবিরোধী দিবস। জাতিসংঘের দুর্নীতিবিরোধী কনভেনশন ২০০৩ সালে গৃহীত হয়।"], ["প্রতিবছর কোন তারিখে বাংলাদেশের জাতীয় জনসংখ্যা দিবস পালন করা হয়?", "42nd BCS", ["২ ফেব্রুয়ারি", "৮ ফেব্রুয়ারি", "৮ মার্চ", "৭ এপ্রিল"], 0, "পরীক্ষার উত্তর ২ ফেব্রুয়ারি। তবে ২০২৬-এর পরিপত্রে এই তারিখে নিরাপদ খাদ্য দিবস আছে, আর জনসংখ্যা দিবস পালিত হয় বিশ্ব দিবসের সঙ্গে ১১ জুলাই।"], ["বাংলাদেশের জাতীয় পতাকা কবে গৃহীত হয়?", "36th BCS", ["১৭ জানুয়ারি, ১৯৭২", "২৬ মার্চ, ১৯৭১", "১৬ ডিসেম্বর, ১৯৭১", "২১ ফেব্রুয়ারি, ১৯৭২"], 0, "১৭ জানুয়ারি ১৯৭২—স্বাধীন বাংলাদেশের বর্তমান জাতীয় পতাকার নকশা আনুষ্ঠানিকভাবে গৃহীত হয়।"], ["বাংলাদেশের জাতীয় দিবস কবে?", "33rd, 24th BCS", ["১৬ই ডিসেম্বর", "৭ই মার্চ", "২৬শে মার্চ", "১৭ই এপ্রিল"], 2, "২৬ মার্চ—বাংলাদেশের স্বাধীনতা ও জাতীয় দিবস। ১৬ ডিসেম্বর বিজয় দিবস; দুটি তারিখ গুলিয়ে ফেলবে না।"], ["মানবাধিকার দিবস কবে পালিত হয়?", "26th BCS", ["২৬ জুন", "১ আগস্ট", "১১ মে", "১০ ডিসেম্বর"], 3, "১০ ডিসেম্বর—বিশ্ব মানবাধিকার দিবস। ১৯৪৮ সালের এই দিনে জাতিসংঘের সাধারণ পরিষদ সর্বজনীন মানবাধিকার ঘোষণাপত্র গ্রহণ করে।"], ["বাংলাদেশে শহিদ বুদ্ধিজীবী দিবস হিসেবে পালিত হয় কোন তারিখটি?", "19th, 13th & 11th BCS", ["১৪ ডিসেম্বর", "২১ নভেম্বর", "৭ নভেম্বর", "২৫ মার্চ"], 0, "১৪ ডিসেম্বর—শহিদ বুদ্ধিজীবী দিবস। ১৯৭১ সালে বিজয়ের প্রাক্কালে বুদ্ধিজীবীদের হত্যা করা হয়।"], ["জুলাই গণঅভ্যুত্থান দিবস—", "DU 25–26", ["১ জুলাই", "১৬ জুলাই", "৩ আগস্ট", "৫ আগস্ট"], 3, "৫ আগস্ট জুলাই গণঅভ্যুত্থান দিবস। ১৬ জুলাই জুলাই শহিদ দিবস।"], ["বাংলাদেশে ‘কৃষি দিবস’ পালিত হয় কবে?", "DU (B) 15–16", ["১লা আষাঢ়", "১লা বৈশাখ", "১লা অগ্রহায়ণ", "১লা পৌষ"], 2, "১ অগ্রহায়ণ—বাংলাদেশে জাতীয় কৃষি দিবস হিসেবে পালিত হয়।"], ["আন্তর্জাতিক গুম প্রতিরোধ দিবস পালিত হয় কত তারিখে?", "RU 25–26", ["৩০ আগস্ট", "৩০ সেপ্টেম্বর", "৩০ নভেম্বর", "৩০ ডিসেম্বর"], 0, "৩০ আগস্ট—International Day of the Victims of Enforced Disappearances।"], ["আন্তর্জাতিক গণতন্ত্র দিবস কোন তারিখে পালিত হয়?", "RU 25–26", ["২৬ ফেব্রুয়ারি", "২৮ জুলাই", "১৫ সেপ্টেম্বর", "১০ নভেম্বর"], 2, "১৫ সেপ্টেম্বর—International Day of Democracy।"], ["বাংলাদেশের সশস্ত্র বাহিনী দিবস কত তারিখ?", "CoU 24–25", ["২১ নভেম্বর", "২৮ নভেম্বর", "২১ ডিসেম্বর", "২৬ ডিসেম্বর"], 0, "২১ নভেম্বর ১৯৭১ সেনা, নৌ ও বিমানবাহিনী সম্মিলিত অভিযান শুরু করে।"]];
+let set=[],cur=0,ans={},streak=0;
+const quiz=$('#quiz');
+function start(list){set=list;cur=0;ans={};streak=0;show()}
+function inRun(){return !!quiz.querySelector('.qcard,.result')}
+function intro(){const best=store.get('ax-days-best');quiz.innerHTML=`<div class="start"><h3>${bn(Q.length)}টি বিগত বছরের প্রশ্ন</h3><p class="soft">${best!=null?`তোমার সেরা স্কোর: ${bn(best)}/${bn(Q.length)}`:'তাড়াহুড়ো নেই। ব্যাখ্যা পড়ে পড়ে এগোও।'}</p><p style="margin-top:18px"><button class="btn" id="go">প্র্যাকটিস শুরু</button> <button class="btn alt" id="mix">এলোমেলো ক্রমে</button>${set.length&&Object.keys(ans).length<set.length?' <button class="btn alt" id="resume">আগেরটা চালিয়ে যাও</button>':''}</p></div>`;
+const J=[["মেডিকেল", [0, 1, 2, 3, 4]], ["বিসিএস", [0, 5, 6, 7, 8, 9]], ["ভার্সিটি", [10, 11, 12, 13, 14]]],row=document.createElement('div');row.className='jumps';J.forEach(([n,ids])=>{const b=document.createElement('button');b.className='btn alt';b.textContent=n+' ('+bn(ids.length)+')';b.onclick=()=>start(ids);row.append(b)});quiz.querySelector('.start').append(row);
+if($('#resume'))$('#resume').onclick=show;$('#go').onclick=()=>start(Q.map((_,i)=>i));$('#mix').onclick=()=>{const a=Q.map((_,i)=>i);for(let i=a.length-1;i;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}start(a)}}
+function show(){const id=set[cur],[q,s,o,a,x]=Q[id],p=ans[id],has=p!==undefined;
+const right=set.filter(i=>ans[i]===Q[i][3]).length;
+quiz.innerHTML=`<div class="meta"><span>প্রশ্ন ${bn(cur+1)}/${bn(set.length)}</span><span>সঠিক ${bn(right)}${streak>1?` · টানা ${bn(streak)} 🔥`:''}</span></div>
+<div class="dots" style="grid-template-columns:repeat(${set.length},1fr)">${set.map((i,n)=>`<i class="${ans[i]===undefined?'':ans[i]===Q[i][3]?'ok':'no'} ${n==cur?'cur':''}"></i>`).join('')}</div>
+<div class="qcard">${s?`<span class="src">${s}</span>`:''}<h3>${q}</h3>
+${o.map((t,i)=>`<button class="opt ${has?(i==a?'ok':i==p?'no':''):''}" data-i="${i}" ${has?'disabled':''}><k>${L[i]}</k><span>${t}</span><span class="mk">${has?(i==a?'✓':i==p?'✗':''):''}</span></button>`).join('')}
+${has?`<div class="fb"><strong class="${p==a?'g':'r'}">${p==a?'ঠিক হয়েছে!':'ভুল হয়েছে'}</strong><b>সঠিক উত্তর: ${L[a]}. ${o[a]}</b><p>${x}</p></div>`:''}
+<div class="nav"><button class="btn alt" id="prev" ${cur?'':'disabled'}>আগেরটি</button><button class="btn" id="next" ${has?'':'disabled'}>${cur==set.length-1?'ফলাফল দেখো':'পরের প্রশ্ন'}</button></div></div>`;
+quiz.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[id]=+b.dataset.i;if(ans[id]===a){streak++;burst(b)}else{streak=0;navigator.vibrate&&navigator.vibrate(80)}show();const card=quiz.querySelector('.qcard');card.style.animation='none';quiz.querySelector('.fb').scrollIntoView({block:'nearest',behavior:'smooth'})});
+$('#prev').onclick=()=>{cur--;show()};
+$('#next').onclick=()=>{if(cur<set.length-1){cur++;show();quiz.scrollIntoView({behavior:'smooth'})}else finish()}}
+function finish(){const wrong=set.filter(i=>ans[i]!==Q[i][3]),sc=set.length-wrong.length;mark(6);
+if(set.length==Q.length)store.set('ax-days-best',Math.max(sc,store.get('ax-days-best')||0));
+quiz.innerHTML=`<div class="result"><div class="big">${bn(sc)}/${bn(set.length)}</div><h3>${wrong.length==0?'অসাধারণ! সব ঠিক।':sc/set.length>=.7?'দারুণ! ভুলগুলো আরেকবার দেখে নাও।':'আরেকবার রিভিশন দিলে আরও ভালো হবে।'}</h3><p style="margin-top:14px">${wrong.length?'<button class="btn" id="redo">ভুলগুলো আবার</button>':''}<button class="btn alt" id="again">নতুন করে শুরু</button></p></div>`;
+if(wrong.length)$('#redo').onclick=()=>start(wrong);$('#again').onclick=intro;quiz.scrollIntoView({behavior:'smooth'})}
+function burst(el){if(still)return;const r=el.getBoundingClientRect();for(let i=0;i<22;i++){const s=document.createElement('i');s.className='spark';s.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/2}px;background:${['#f6c662','#36d6a4','#e8734a','#fff'][i%4]}`;document.body.append(s);s.animate([{transform:'none',opacity:1},{transform:`translate(${(Math.random()-.5)*300}px,${(Math.random()-.7)*220}px) rotate3d(1,1,1,${Math.random()*700}deg)`,opacity:0}],{duration:900,easing:'cubic-bezier(.1,.8,.3,1)'}).onfinish=()=>s.remove()}}
+intro();
+
+/* sound effects (made in the browser, no audio files) */
+let ac,mute=!!store.get('ax-mute');
+function tone(list,type='sine'){if(mute)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();list.forEach(([f,t,d])=>{const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(.18,s+.015);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d+.02)})}catch(e){}}
+const sb=$('#snd'),paint=()=>{sb.textContent=mute?'🔇':'🔊';sb.setAttribute('aria-pressed',!mute)};paint();
+sb.onclick=()=>{mute=!mute;store.set('ax-mute',mute);paint();tone([[660,0,.12]])};
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t||t===sb)return;
+ if(t.classList.contains('opt')){const r=quiz.querySelector('.fb strong');if(r)r.classList.contains('g')?tone([[523,0,.14],[659,.1,.14],[784,.2,.28]]):tone([[220,0,.18],[165,.14,.3]],'triangle')}
+ else if(t.classList.contains('flip'))tone([[420,0,.07],[620,.05,.09]],'triangle');
+ else tone([[520,0,.06]])},false);
+</script></body></html>
